@@ -1,9 +1,15 @@
 {
   "source": "Google Business Profile",
   "profile_url": "https://search.google.com/local/reviews?placeid=ChIJETR1IheGoY4R18q6hxA3eCs",
-  "count": 35,
+  "count": 36,
   "rating": 5.0,
   "newest": [
+    {
+      "name": "Abhishek P.",
+      "stars": 5,
+      "date": "2026-12-01",
+      "text": "Installed a full home filtration system with Kayla and Jean Paul. Amazing team. Very knowledgeable. I booked my order late evening and they scheduled delivery and installation at 8.30 am next day. I was lucky to get a cancellation slot and everything was installed, tested and demonstrated.\nVery clean job.\nLeft the site the way they found it.\n\nHighly recommended to support this small business rather than the big names."
+    },
     {
       "name": "Mani T.",
       "stars": 5,
@@ -69,12 +75,6 @@
       "stars": 5,
       "date": "2026-08-03",
       "text": "Very accommodating in terms of scheduling & options of systems available. Had a pleasure of meeting Jean-Paul with vast knowledge & the patience to explain how things works etc. very impressive detail for clean job & mindfulness of the piping around it. Thank you for setting the system up for us. Would definitely recommend filters for you if you want a practical professional.."
-    },
-    {
-      "name": "Katerina K.",
-      "stars": 5,
-      "date": "2026-07-19",
-      "text": "We recently had a five-stage alkaline water filtration system installed by Filters For You in the back staff room at Haus of Omorfia, and the entire experience was exceptional from start to finish.\n\nJean Paul delivered outstanding customer service throughout the process. His professionalism, knowledge, and genuine care made everything effortless, taking the time to answer our questions and ensuring every detail was completed to the highest standard.\n\nThe quality of the water is incredible—beautifully fresh, crisp, and refreshing. It’s a simple upgrade that has made a noticeable difference to our team’s day-to-day experience.\n\nAt Haus of Omorfia, we value excellence in every detail, and this installation perfectly reflects that. Thank you, Jean Paul and the Filters For You team, for providing such a premium product and an outstanding level of service. We wouldn’t hesitate to recommend Filters For You to anyone looking for a high-quality water filtration solution."
     }
   ]
 }
