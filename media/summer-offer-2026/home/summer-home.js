@@ -103,14 +103,14 @@
   }
 
   window.smrCk = true;
-  var ck = document.querySelector('.ffy-ck'), lock = hero ? hero.querySelector('.smr-lock') : null, sun = hero ? hero.querySelector('.smr-lock__sun') : null;
+  var ck = document.querySelector('.ffy-ck'), lock = hero ? hero.querySelector('.smr-lock') : null;
   if (hero){
     var setCk = function(px){ hero.style.setProperty('--smr-ck', px + 'px'); };
-    if (ck && lock && sun){
+    if (ck && lock){
       var live = true;
       var fit = function(){
         setCk(0);
-        var top = parseFloat(getComputedStyle(sun).top) || 0;
+        var top = -12;
         for (var e = lock; e; e = e.offsetParent) top += e.offsetTop;
         setCk(Math.max(0, Math.round(ck.offsetHeight + 8 - top)));
       };
