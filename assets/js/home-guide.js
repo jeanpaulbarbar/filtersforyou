@@ -403,6 +403,7 @@
   var lines = setupEl && $('[data-hx-lines]', setupEl), totalEl = setupEl && $('[data-hx-total]', setupEl);
   var TICK = '<svg class="hx-tick" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m3.5 8.4 2.9 2.9 6.1-6.3" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg>';
   var PLAN = DATA.plan || { term: 18, ratePct: 7.5, cap: 7000, est: 80, acct: 9.95, fortnights: 39 };
+  var QUOTED = 'Priced in your quote';
   function weekly(price) {
     var cents = Math.round(price * 100), financed = Math.round(cents / (1 - PLAN.ratePct / 100));
     if (financed > Math.round(PLAN.cap * 100)) return null;
@@ -433,7 +434,7 @@
     if (!chosen) return null;
     var s = SYS[chosen], k = s.kind, items = [chosen];
     if (k === 'deluxe') {
-      return { kind: k, items: items, total: s.price, from: true, save: 0, mixer: true, free: s.freeYear, care: { life: s.life, service: s.service, diy: s.diy } };
+      return { kind: k, items: items, total: 0, q: true, from: true, save: 0, mixer: true, free: s.freeYear, care: { life: s.life, service: s.service, diy: s.diy } };
     }
     if ((k === 'ro' || k === 'flow') && add.home) items.push(addKey.home);
     if (k === 'home' && add.ro) items.push(addKey.ro);
@@ -443,7 +444,7 @@
     total -= save; care.life -= svcOff; care.service -= svcOff;
     var mixer = add.mixer && mixerAllowed();
     if (mixer) total += DATA.mixer.price;
-    return { kind: k, items: items, total: total, from: from, save: save, mixer: mixer, care: care, free: false };
+    return { kind: k, items: items, total: total, q: items.some(function (key) { return SYS[key].quoted; }), from: from, save: save, mixer: mixer, care: care, free: false };
   }
   function flipAdd(k) {
     add[k] = !add[k];
@@ -485,6 +486,7 @@
     var p = SYS[pk], inPkg = chosen === pk;
     var back = inPkg ? (mine ? mine.key : p.parts[0]) : chosen;
     var backTotal = inPkg ? (mine ? mine.total : SYS[back].price) : s.total;
+    var backQ = inPkg ? (mine ? mine.q : !!SYS[back].quoted) : s.q;
     var backName = inPkg && !mine ? 'Just ' + SYS[back].name : 'Your setup';
     var short = function (k) { return SYS[k].name.replace(/^Pure Home Reserve$/, 'Reserve').replace(/^Pure /, ''); };
     var backWhat = inPkg ? (mine ? mine.what : SYS[back].spec) : s.items.map(short).concat(s.mixer ? ['mixer'] : []).join(' + ');
@@ -493,16 +495,16 @@
       + '<button type="button" class="hx-dlx__b" role="radio" aria-checked="' + !inPkg + '" data-hx-mine>'
       + '<span class="hx-dlx__pic">' + thumbHTML(inPkg ? back : chosen) + '</span><span class="hx-dlx__t"><b>' + backName + '</b>'
       + '<span class="hx-dlx__what">' + backWhat + '</span>'
-      + '<span class="hx-dlx__p">' + (bw ? '<em>$' + bw.week + '</em> a week' : fmt(backTotal)) + '</span><span class="hx-dlx__off is-none"></span></span><i class="hx-dlx__tick" aria-hidden="true">' + TICK + '</i></button>'
+      + '<span class="hx-dlx__p">' + (backQ ? QUOTED : bw ? '<em>$' + bw.week + '</em> a week' : fmt(backTotal)) + '</span><span class="hx-dlx__off is-none"></span></span><i class="hx-dlx__tick" aria-hidden="true">' + TICK + '</i></button>'
       + '<button type="button" class="hx-dlx__b hx-dlx__b--gold" role="radio" aria-checked="' + inPkg + '" data-hx-godeal>'
       + '<span class="hx-dlx__pic">' + thumbHTML(pk) + '</span><span class="hx-dlx__t"><b>' + p.name + '</b>'
       + '<span class="hx-dlx__what">' + p.spec + '</span>'
-      + '<span class="hx-dlx__p">' + (pw ? '<em>$' + pw.week + '</em> a week' : fmt(p.price)) + '</span>'
-      + '<span class="hx-dlx__off">That’s ' + fmt(p.was - p.price) + ' off</span></span><i class="hx-dlx__tick" aria-hidden="true">' + TICK + '</i></button></div>';
+      + '<span class="hx-dlx__p">' + (p.quoted ? QUOTED : pw ? '<em>$' + pw.week + '</em> a week' : fmt(p.price)) + '</span>'
+      + (p.quoted ? '<span class="hx-dlx__off is-none"></span></span>' : '<span class="hx-dlx__off">That’s ' + fmt(p.was - p.price) + ' off</span></span>') + '<i class="hx-dlx__tick" aria-hidden="true">' + TICK + '</i></button></div>';
     el.hidden = false;
     $('[data-hx-godeal]', el).addEventListener('click', function () {
       if (chosen === pk) return;
-      mine = { key: chosen, add: { mixer: add.mixer, home: add.home, ro: add.ro }, addKey: { home: addKey.home, ro: addKey.ro }, total: s.total,
+      mine = { key: chosen, add: { mixer: add.mixer, home: add.home, ro: add.ro }, addKey: { home: addKey.home, ro: addKey.ro }, total: s.total, q: s.q,
                what: s.items.map(short).concat(s.mixer ? ['mixer'] : []).join(' + ') };
       choose(pk, null, { noScroll: true, keepMine: true });
       if (window.ffyTrack) window.ffyTrack('guide_go_deluxe', { to: pk });
@@ -528,7 +530,7 @@
     img.alt = it ? name : 'The Classic three way mixer in ' + finishName.toLowerCase();
     var st = incl ? null : stepFor(k);
     $('[data-hx-addprice]', el).innerHTML = incl ? (pkg ? '<b class="hx-free">Included</b>' : '<s>' + fmt(DATA.mixer.price) + '</s> <b class="hx-free">Free</b>')
-      : (st.week ? '<b>+$' + st.week + '</b> a week' : '<b>+' + fmt(st.up) + '</b>');
+      : it && it.quoted ? '<b>In your quote</b>' : (st.week && !s.q ? '<b>+$' + st.week + '</b> a week' : '<b>+' + fmt(st.up) + '</b>');
     var row = $('.hx-ao__opts', el);
     row.classList.toggle('is-off', pkg);
     $$('.hx-ao__opt', el).forEach(function (o) { o.setAttribute('aria-checked', o.getAttribute('data-opt') === addKey[k] ? 'true' : 'false'); });
@@ -557,17 +559,20 @@
     var main = SYS[chosen];
     $('[data-hx-pickthumb]', setupEl).innerHTML = thumbHTML(chosen);
     $('[data-hx-pickname]', setupEl).textContent = main.name;
-    $('[data-hx-pickprice]', setupEl).innerHTML = weekHTML(main.price, main.from);
-    $('[data-hx-pickoff]', setupEl).innerHTML = main.was ? '<span class="hx-off">That’s ' + fmt(main.was - main.price) + ' off</span>' : '';
+    $('[data-hx-pickprice]', setupEl).innerHTML = main.quoted ? '<small>Priced in</small><b>your quote</b>' : weekHTML(main.price, main.from);
+    $('[data-hx-pickoff]', setupEl).innerHTML = main.was && !main.quoted ? '<span class="hx-off">That’s ' + fmt(main.was - main.price) + ' off</span>' : '';
     ['home', 'ro', 'mixer'].forEach(function (k) { tileFor(k, s); });
      
-    var html = s.items.map(function (key) { var it = SYS[key]; return '<li><span>' + it.name + '</span><b>' + (it.from ? 'From ' : '') + fmt(it.price) + '</b></li>'; });
+    var html = s.items.map(function (key) { var it = SYS[key]; return '<li><span>' + it.name + '</span><b>' + (it.quoted ? 'In your quote' : (it.from ? 'From ' : '') + fmt(it.price)) + '</b></li>'; });
     if (s.kind === 'deluxe') html.push('<li class="is-free"><span>Classic mixer, ' + finishName.toLowerCase() + '</span><b>Free</b></li>');
     else if (s.mixer) html.push('<li><span>Classic mixer, ' + finishName.toLowerCase() + '</span><b>' + fmt(DATA.mixer.price) + '</b></li>');
     if (s.save) html.push('<li class="is-save"><span>Second system</span><b>&minus;' + fmt(s.save) + '</b></li>');
     lines.innerHTML = html.join('');
-    var w = weekly(s.total), up = $('[data-hx-upfront]', setupEl);
-    if (w) {
+    var w = s.q ? null : weekly(s.total), up = $('[data-hx-upfront]', setupEl);
+    if (s.q) {
+      shownWeek = 0; totalEl.innerHTML = '<small>Priced in</small><b>your quote</b>';
+      up.innerHTML = '';
+    } else if (w) {
       rollTo(totalEl, w.week, s.from ? '<small>From</small>' : '', '<span class="hx-sum__per">a week <i>for ' + PLAN.term + ' months</i></span>');
       up.innerHTML = 'Or pay ' + (s.from ? 'from ' : '') + fmt(s.total) + ' upfront and <b>save ' + fmt(w.save) + '</b>';
     } else {
@@ -578,7 +583,7 @@
     var what = s.items.map(function (k) { return SYS[k].name.replace(/^Pure Home Reserve$/, 'Reserve').replace(/^Pure /, ''); });
     if (s.kind === 'deluxe' || s.mixer) what.push('mixer');
     $('[data-hx-barwhat]', setupEl).textContent = what.join(' + ');
-    $('[data-hx-bartotal]', setupEl).innerHTML = w ? (s.from ? '<small>From</small>' : '') + '$' + w.week + '<small class="hx-bar__wk"><span class="hx-wk-l">a week</span><span class="hx-wk-s">/wk</span></small>' : (s.from ? '<small>From</small>' : '') + fmt(s.total);
+    $('[data-hx-bartotal]', setupEl).innerHTML = s.q ? 'In your quote' : w ? (s.from ? '<small>From</small>' : '') + '$' + w.week + '<small class="hx-bar__wk"><span class="hx-wk-l">a week</span><span class="hx-wk-s">/wk</span></small>' : (s.from ? '<small>From</small>' : '') + fmt(s.total);
     ['life', 'service', 'diy'].forEach(function (p) { $('[data-hx-plan="' + p + '"]', setupEl).textContent = fmt(s.care[p]) + '/yr'; });
     var note = $('[data-hx-plannote]', setupEl), offerItem = s.items.filter(function (k) { return SYS[k].offer; })[0];
     if (s.free) note.textContent = 'First year of cartridges free on both systems.';
@@ -593,13 +598,13 @@
   var PLAN_LABEL = { life: 'Filtered for Life', service: 'professional yearly service', diy: 'DIY cartridge kit' };
   var FORM_NAME = { deluxe: 'Deluxe Home Package', 'deluxe-reserve': 'Deluxe Home Reserve' };
   function describe(s) {
-    var parts = s.items.map(function (k) { var it = SYS[k]; return it.name + ' (' + (it.from ? 'from ' : '') + fmt(it.price) + ')'; });
+    var parts = s.items.map(function (k) { var it = SYS[k]; return it.name + ' (' + (it.quoted ? 'priced in the quote' : (it.from ? 'from ' : '') + fmt(it.price)) + ')'; });
     if (s.kind === 'deluxe') parts.push('Classic three way mixer in ' + finishName.toLowerCase() + ' (free with the package)');
     else if (s.mixer) parts.push('Classic three way mixer in ' + finishName.toLowerCase() + ' (' + fmt(DATA.mixer.price) + ')');
     var txt = 'Chosen on the homepage: ' + parts.join(', ') + '.';
     if (s.save) txt += ' Second system saving of ' + fmt(s.save) + ' applied.';
-    var w = weekly(s.total);
-    txt += ' Shown total ' + (s.from ? 'from ' : '') + fmt(s.total) + ' installed' + (w ? ', or $' + w.week + ' a week over ' + PLAN.term + ' months' : '') + '.';
+    var w = s.q ? null : weekly(s.total);
+    txt += s.q ? ' No total shown on the site, the setup is priced in the quote.' : ' Shown total ' + (s.from ? 'from ' : '') + fmt(s.total) + ' installed' + (w ? ', or $' + w.week + ' a week over ' + PLAN.term + ' months' : '') + '.';
     txt += ' Yearly care: ' + PLAN_LABEL[plan] + ', ' + fmt(s.care[plan]) + ' a year' + (s.free ? ', first year of cartridges free on both.' : '.');
     return txt;
   }
@@ -622,10 +627,10 @@
   function fillChip(chip, s) {
     var names = s.items.map(function (k) { return SYS[k].name; });
     if (s.kind === 'deluxe' || s.mixer) names.push('Classic mixer, ' + finishName.toLowerCase());
-    var img = SYS[chosen].img || SYS[SYS[chosen].parts[0]].img, w = weekly(s.total);
+    var img = SYS[chosen].img || SYS[SYS[chosen].parts[0]].img, w = s.q ? null : weekly(s.total);
     $('img', chip).src = img;
     $('b', chip).textContent = 'Your setup: ' + names.join(' + ');
-    $('span span', chip).textContent = (w ? (s.from ? 'From $' : '$') + w.week + ' a week, or ' : (s.from ? 'From ' : '')) + fmt(s.total) + ' upfront. ' + PLAN_LABEL[plan] + ' ' + fmt(s.care[plan]) + ' a year';
+    $('span span', chip).textContent = (s.q ? 'Priced in your quote. ' : (w ? (s.from ? 'From $' : '$') + w.week + ' a week, or ' : (s.from ? 'From ' : '')) + fmt(s.total) + ' upfront. ') + PLAN_LABEL[plan] + ' ' + fmt(s.care[plan]) + ' a year';
     chip.hidden = false;
   }
   function choose(key, path, opts) {
@@ -664,9 +669,9 @@
     var price = $('[data-hx-popprice]', pop);
     if (incl) price.innerHTML = '<b class="hx-free">Free with Deluxe</b><span class="hx-off">Worth ' + fmt(DATA.mixer.price) + '</span>';
     else {
-      var st = stepFor(k), off = k === 'mixer' ? DATA.mixer.was - DATA.mixer.price : (DATA.installOff || 200);
-      price.innerHTML = (st.week ? '<b>+$' + st.week + '</b> a week<small>or +' + fmt(st.up) + ' upfront</small>' : '<b>+' + fmt(st.up) + '</b>')
-        + '<span class="hx-off">That’s ' + fmt(off) + ' off</span>';
+      var st = stepFor(k), off = k === 'mixer' ? DATA.mixer.was - DATA.mixer.price : (DATA.installOff || 200), qa = it && it.quoted;
+      price.innerHTML = (qa ? '<b>' + QUOTED + '</b>' : st.week && !s.q ? '<b>+$' + st.week + '</b> a week<small>or +' + fmt(st.up) + ' upfront</small>' : '<b>+' + fmt(st.up) + '</b>')
+        + '<span class="hx-off">' + (qa ? fmt(off) + ' off as your second system' : 'That’s ' + fmt(off) + ' off') + '</span>';
     }
     var b = $('[data-hx-popadd]', pop);
     b.hidden = incl;

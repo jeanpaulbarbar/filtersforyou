@@ -7,7 +7,7 @@
 
 1. https://filtersforyou.com.au | Homepage | Sydney's water filtration service. Whole house filtration, under sink reverse osmosis and inline drinking water filtration, supplied and installed by licensed plumber Jean-Paul Barbar (NSW licence 461511C) from $760, with every yearly care price published beside it.
 2. https://filtersforyou.com.au/water-filter-systems | Water Filter Systems | Every system and both Deluxe packages: Pure Flow, Pure Essential, Pure Premium, Pure Luxe, Pure Home, Pure Home Reserve, Deluxe Home and Deluxe Home Reserve, plus three way mixers and filter taps.
-3. https://filtersforyou.com.au/whole-house-water-filter-sydney | Whole House Water Filtration System Sydney | Pure Home from $2,950 and Pure Home Reserve from $4,150 installed, fitted at the mains so every tap, shower, bath and appliance runs filtered. Filtered down to 0.22 micron. Helps reduce chlorine and chloramine, as published by the manufacturer. Calcium and magnesium stay in.
+3. https://filtersforyou.com.au/whole-house-water-filter-sydney | Whole House Water Filtration System Sydney | Pure Home and Pure Home Reserve, fitted at the mains so every tap, shower, bath and appliance runs filtered. Filtered down to 0.22 micron. Helps reduce chlorine and chloramine, as published by the manufacturer. Calcium and magnesium stay in.
 4. https://filtersforyou.com.au/reverse-osmosis-water-filter-sydney | Reverse Osmosis Water Filters Sydney | Pure Essential $1,090, Pure Premium $1,490 and Pure Luxe $1,990, installed under the kitchen sink. A 0.0001 micron membrane helps remove up to 99% of dissolved contaminants, then a neutral, alkaline or hydrogen rich finish goes back in.
 5. https://filtersforyou.com.au/under-sink-water-filter-sydney | Under Sink Water Filter Sydney | Drinking water filtration under the kitchen sink: Pure Flow inline filtration on your existing mixer at $760, and reverse osmosis from $1,090.
 6. https://filtersforyou.com.au/service-plans | Water Filter Service Plans Sydney | Three ways to look after every system, each year: a DIY cartridge kit, a yearly service, or the Filtered for Life plan with the lifetime warranty. Prices for every system.
@@ -42,7 +42,7 @@
 
 ## What We Do
 
-Filters For You is Sydney's water filtration service. Founded by Jean-Paul Barbar, NSW Licensed Plumber #461511C, it supplies, installs and services whole house water filtration, under sink reverse osmosis systems and inline drinking water filtration in homes right across Sydney. A licensed plumber installs every system. Every installed price is published, and so is what it costs to look after each system every year. The lifetime warranty comes with the Filtered for Life plan, our yearly care plan.
+Filters For You is Sydney's water filtration service. Founded by Jean-Paul Barbar, NSW Licensed Plumber #461511C, it supplies, installs and services whole house water filtration, under sink reverse osmosis systems and inline drinking water filtration in homes right across Sydney. A licensed plumber installs every system. Under sink prices are published, and so is what it costs to look after each system every year. Whole house systems are priced in your quote. The lifetime warranty comes with the Filtered for Life plan, our yearly care plan.
 
 Sydney's water is safe, but it is not pure. Sydney Water treats for the city. We purify for your home.
 
@@ -52,13 +52,13 @@ Sydney's water is safe, but it is not pure. Sydney Water treats for the city. We
 - Pure Essential, 4 Stage Neutralising Reverse Osmosis: $1,090
 - Pure Premium, 7 Stage Hydrogen Rich Alkaline Reverse Osmosis: $1,490
 - Pure Luxe, Smart 5 Stage Alkaline Reverse Osmosis: $1,990
-- Pure Home, 3 Stage Whole House Filtration: from $2,950
-- Pure Home Reserve, Deluxe Whole House Filtration System in a lockable stainless cabinet: from $4,150
-- Deluxe Home package, Pure Home plus Pure Essential plus a free Classic three way mixer: $4,040
-- Deluxe Home Reserve package, Pure Home Reserve plus Pure Premium plus a free Classic three way mixer, with the first year of servicing free on both systems: $5,640
+- Pure Home, 3 Stage Whole House Filtration: priced in your quote
+- Pure Home Reserve, Deluxe Whole House Filtration System in a lockable stainless cabinet: priced in your quote
+- Deluxe Home package, Pure Home plus Pure Essential plus a free Classic three way mixer: priced in your quote
+- Deluxe Home Reserve package, Pure Home Reserve plus Pure Premium plus a free Classic three way mixer, with the first year of servicing free on both systems: priced in your quote
 - Undersink chiller, an add on that chills filtered water on its way to the tap, around 10 degrees, about eight glasses ready to pour: $1,050 installed with Pure Essential, Pure Premium or Pure Luxe
 
-Whole house prices start from the figure shown. The price for your home is confirmed in writing before we start.
+Whole house systems are priced in your quote. The price for your home is confirmed in writing before we start.
 
 The Classic three way mixer is one gooseneck tap for hot, cold and purified water, in brushed gold, stainless steel, gunmetal or matte black, with a 25 year maker's warranty. It is free in both Deluxe packages and $480 on its own.
 
@@ -109,7 +109,7 @@ Right across Sydney, from our base in Croydon Park: the Inner West, Inner City a
 
 - 5.0 stars from 33 Google reviews, every one five stars (as at 19 October 2026)
 - Every system installed by a licensed plumber
-- Every installed price and every yearly care price is published, and your price is in writing before we start
+- Every under sink price and every yearly care price is published, and your price is in writing before we start
 - The Filtered for Life plan: a lifetime warranty on parts, labour and call outs for as long as you stay on it
 - NSW Licensed Plumber #461511C, insured
 - Our reverse osmosis range is WaterMark certified, with filtration media manufactured in compliance with NSF/ANSI standards
@@ -235,7 +235,7 @@ A page for each suburb we cover, at filtersforyou.com.au/water-filter-installati
 ### ABOUT FILTERS FOR YOU
 
 Q: Who is Filters For You?
-A: Filters For You is Sydney's water filtration service, run by Jean-Paul Barbar, an NSW Licensed Plumber (#461511C) based in Croydon Park. Every system is installed by a licensed plumber. Every installed price and every yearly care price is published. The lifetime warranty comes with the Filtered for Life plan. Rated 5.0 from 33 Google reviews, every one five stars (as at 19 October 2026).
+A: Filters For You is Sydney's water filtration service, run by Jean-Paul Barbar, an NSW Licensed Plumber (#461511C) based in Croydon Park. Every system is installed by a licensed plumber. Every under sink price and every yearly care price is published. Whole house systems are priced in your quote. The lifetime warranty comes with the Filtered for Life plan. Rated 5.0 from 33 Google reviews, every one five stars (as at 19 October 2026).
 
 Q: Who is Jean-Paul Barbar?
 A: Jean-Paul Barbar is the licensed plumber and founder of Filters For You. He holds NSW Plumbing Licence #461511C, verifiable at NSW Fair Trading. He founded Tapped Out Plumbing, then launched Filters For You in 2023 to focus on water filtration for Sydney homes. He is based in Croydon Park, Sydney NSW 2133. He is an authorised Filter Systems Australia and High Performance Filtration installer, listed on the FSA installer finder.
@@ -260,7 +260,7 @@ A: Yes. Jean-Paul carries public liability insurance for all water filter instal
 ### PRICING & VALUE
 
 Q: How much does water filter installation cost in Sydney?
-A: Every price includes supply, installation by a licensed plumber and GST. Pure Flow inline filtration is $760. Reverse osmosis starts at $1,090 for the 4 stage Pure Essential, then $1,490 for the 7 stage hydrogen rich Pure Premium and $1,990 for the smart Pure Luxe. Whole house filtration at the mains is from $2,950 for Pure Home and from $4,150 for Pure Home Reserve. The Deluxe Home package is $4,040 and the Deluxe Home Reserve package is $5,640. Your price is in writing before we start. Prices as at October 2026.
+A: Every price includes supply, installation by a licensed plumber and GST. Pure Flow inline filtration is $760. Reverse osmosis starts at $1,090 for the 4 stage Pure Essential, then $1,490 for the 7 stage hydrogen rich Pure Premium and $1,990 for the smart Pure Luxe. Whole house filtration at the mains is priced in your quote for Pure Home and for Pure Home Reserve. The Deluxe Home and Deluxe Home Reserve packages are priced in your quote. Your price is in writing before we start. Prices as at October 2026.
 
 Q: What is included in the water filter installation price?
 A: The system with its first set of cartridges, all fittings, installation by Jean-Paul Barbar (NSW Lic. 461511C), the filtered tap where the system comes with one, testing, and a full walkthrough of how it works. Every under sink reverse osmosis system gets a leak valve and a pressure limiting valve. Pure Luxe gets the pressure limiting valve and has its own leak shut off. GST included. Every install carries the manufacturer's parts warranty and our lifetime promise on our own workmanship. The lifetime warranty on parts, labour and call outs comes with the Filtered for Life plan.
@@ -281,7 +281,7 @@ Q: What does it cost to install two systems at one address?
 A: The second system is $200 off its install, and the cheaper system's yearly service or Filtered for Life plan is $100 off each year, because one visit covers both. DIY kits and taps are not discounted. The Deluxe packages are priced as packages, so the $200 does not apply to them.
 
 Q: What are the Deluxe packages?
-A: Deluxe Home is Pure Home at the mains, Pure Essential under the kitchen sink and a free Classic three way mixer, for $4,040. Deluxe Home Reserve is Pure Home Reserve in your choice of colour, Pure Premium under the sink, a free Classic three way mixer and the first year of servicing free on both systems, for $5,640. Every tap and shower filtered, and purified water to drink.
+A: Deluxe Home is Pure Home at the mains, Pure Essential under the kitchen sink and a free Classic three way mixer. Deluxe Home Reserve is Pure Home Reserve in your choice of colour, Pure Premium under the sink, a free Classic three way mixer and the first year of servicing free on both systems. Every tap and shower filtered, and purified water to drink.
 
 Q: Can I pay for a system over time?
 A: Yes. You can spread the cost with humm. See https://filtersforyou.com.au/humm or call 0430 546 749.
@@ -316,7 +316,7 @@ A: Sometimes, depending on his schedule. Call 0430 546 749 directly to check.
 ### PRODUCTS & SYSTEMS
 
 Q: What water filter systems does Filters For You install?
-A: Six systems and two packages. Pure Flow, Three in One Inline Filtration, $760. Pure Essential, 4 Stage Neutralising Reverse Osmosis, $1,090. Pure Premium, 7 Stage Hydrogen Rich Alkaline Reverse Osmosis, $1,490. Pure Luxe, Smart 5 Stage Alkaline Reverse Osmosis, $1,990. Pure Home, 3 Stage Whole House Filtration, from $2,950. Pure Home Reserve, Deluxe Whole House Filtration System, from $4,150. The Deluxe Home package is $4,040 and the Deluxe Home Reserve package is $5,640. Prices include supply, installation and GST.
+A: Six systems and two packages. Pure Flow, Three in One Inline Filtration, $760. Pure Essential, 4 Stage Neutralising Reverse Osmosis, $1,090. Pure Premium, 7 Stage Hydrogen Rich Alkaline Reverse Osmosis, $1,490. Pure Luxe, Smart 5 Stage Alkaline Reverse Osmosis, $1,990. Pure Home, 3 Stage Whole House Filtration. Pure Home Reserve, Deluxe Whole House Filtration System. The Deluxe Home and Deluxe Home Reserve packages are priced in your quote. Prices include supply, installation and GST.
 
 Q: What is Pure Flow?
 A: Pure Flow is Three in One Inline Filtration, $760 installed. One quick change 0.5 micron carbon block cartridge connects to the cold water line under your sink, so your kitchen mixer stays exactly where it is. Three in one: particle filtration, and it helps reduce chlorine taste and odour in the cold water at your mixer. No new tap and no tank. One cartridge change a year.
@@ -331,19 +331,19 @@ Q: What is Pure Luxe?
 A: Pure Luxe is Smart 5 Stage Alkaline Reverse Osmosis, $1,990 installed. Five stages in quick change cartridges, in one compact sealed case: 1 micron sediment, two carbon stages, a 0.0001 micron membrane, then an alkaline finish where calcite puts calcium back and lifts the pH to about 7 to 8. It comes with a filtered tap, a booster pump and a leak sensor. A display shows how pure your water is, live, and tells you when a filter is due.
 
 Q: What is Pure Home?
-A: Pure Home is 3 Stage Whole House Filtration, from $2,950 installed. It is fitted at your water meter, so the kitchen, every shower and bath, the laundry and the hot water system all get filtered water. Three full size cartridges: grooved sediment, a coconut carbon block, then a five stage carbon cartridge. Filtered down to 0.22 micron. The two carbon stages help reduce chlorine and chloramine in the hot and the cold, at every tap and shower, as published by the manufacturer. It is a chemical reduction system, not a softener, so the calcium and magnesium in your water stay in. Pressure tested before we leave.
+A: Pure Home is 3 Stage Whole House Filtration. It is fitted at your water meter, so the kitchen, every shower and bath, the laundry and the hot water system all get filtered water. Three full size cartridges: grooved sediment, a coconut carbon block, then a five stage carbon cartridge. Filtered down to 0.22 micron. The two carbon stages help reduce chlorine and chloramine in the hot and the cold, at every tap and shower, as published by the manufacturer. It is a chemical reduction system, not a softener, so the calcium and magnesium in your water stay in. Pressure tested before we leave.
 
 Q: What is Pure Home Reserve?
-A: Pure Home Reserve is our Deluxe Whole House Filtration System, from $4,150 installed. The same whole house filtration, filtered down to 0.22 micron through three cartridges and nine stages, helping reduce chlorine and chloramine at every tap and shower, as published by the manufacturer, with the minerals kept in. It sits in a 35 kg lockable stainless steel cabinet, powder coated with a UV stable finish, with a key lock front panel and a pressure gauge on every stage. 22 colours to match your home, custom colours on request. Freestanding, on the wall or in the frame. A 10 year manufacturer warranty on the system.
+A: Pure Home Reserve is our Deluxe Whole House Filtration System. The same whole house filtration, filtered down to 0.22 micron through three cartridges and nine stages, helping reduce chlorine and chloramine at every tap and shower, as published by the manufacturer, with the minerals kept in. It sits in a 35 kg lockable stainless steel cabinet, powder coated with a UV stable finish, with a key lock front panel and a pressure gauge on every stage. 22 colours to match your home, custom colours on request. Freestanding, on the wall or in the frame. A 10 year manufacturer warranty on the system.
 
 Q: What is the difference between Pure Home and Pure Home Reserve?
-A: The filtration is the same: three stages at the mains, filtered down to 0.22 micron. Pure Home is open, on a wall bracket, in black, from $2,950. Pure Home Reserve puts it inside a lockable powder coated stainless steel cabinet in one of 22 colours, from $4,150. Yearly care is the same for both: $390 DIY kit, $550 yearly service, $700 Filtered for Life plan.
+A: The filtration is the same: three stages at the mains, filtered down to 0.22 micron. Pure Home is open, on a wall bracket, in black. Pure Home Reserve puts it inside a lockable powder coated stainless steel cabinet in one of 22 colours. Yearly care is the same for both: $390 DIY kit, $550 yearly service, $700 Filtered for Life plan.
 
 Q: What is the difference between an inline filter and a reverse osmosis system?
 A: Pure Flow, our inline filter, uses one carbon block cartridge on the cold line of your existing mixer for particle filtration and chlorine taste and odour reduction. A reverse osmosis system adds a membrane that works at about 0.0001 micron and helps remove up to 99% of dissolved contaminants, then puts a finish back in. Our reverse osmosis systems come with their own filtered tap and a storage tank, or a filtered tap with a live purity display on Pure Luxe.
 
 Q: What is a whole house water filter and how does it work?
-A: A whole house filter connects at your property's water meter, before water reaches any tap. Every tap, shower, bath, dishwasher, washing machine and the hot water system gets filtered water. Ours run a grooved sediment cartridge, then a coconut carbon block, then a five stage carbon cartridge, filtered down to 0.22 micron. They help reduce chlorine and chloramine, as published by the manufacturer, and keep the calcium and magnesium in. Pure Home from $2,950, Pure Home Reserve from $4,150.
+A: A whole house filter connects at your property's water meter, before water reaches any tap. Every tap, shower, bath, dishwasher, washing machine and the hot water system gets filtered water. Ours run a grooved sediment cartridge, then a coconut carbon block, then a five stage carbon cartridge, filtered down to 0.22 micron. They help reduce chlorine and chloramine, as published by the manufacturer, and keep the calcium and magnesium in. Pure Home and Pure Home Reserve are priced in your quote.
 
 Q: What does 0.0001 micron mean?
 A: It is the scale a reverse osmosis membrane works at, about the width of a single atom. A human hair is roughly 700,000 times wider. That is how the membrane can help remove what is dissolved in the water, which carbon on its own lets through.
@@ -463,7 +463,7 @@ A: Once a year. We remind you before your yearly service is due. Other signs inc
 ### FAMILIES
 
 Q: What is the best water filter for a family in Sydney?
-A: For drinking water, Pure Premium is our bestseller and our highest specification under the sink: 7 Stage Hydrogen Rich Alkaline Reverse Osmosis, $1,490 installed. For every tap and shower as well, the Deluxe Home Reserve package pairs Pure Premium with Pure Home Reserve for $5,640, and Deluxe Home pairs Pure Essential with Pure Home for $4,040.
+A: For drinking water, Pure Premium is our bestseller and our highest specification under the sink: 7 Stage Hydrogen Rich Alkaline Reverse Osmosis, $1,490 installed. For every tap and shower as well, the Deluxe Home Reserve package pairs Pure Premium with Pure Home Reserve, and Deluxe Home pairs Pure Essential with Pure Home.
 
 Q: Can I install a water filter before my baby is born?
 A: Yes. Plenty of families book ahead of a new arrival. Under sink systems are fitted in about two hours and most installations are scheduled within 3 to 5 business days. Call 0430 546 749 to book.
@@ -498,7 +498,7 @@ A: Jean-Paul's licence number is 461511C. Search it at fair.trading.nsw.gov.au t
 ### SYSTEM COMPARISONS
 
 Q: What is the difference between whole house and under sink water filtration?
-A: A whole house system (Pure Home from $2,950, Pure Home Reserve from $4,150) sits at the mains, so every tap, shower, bath and appliance runs filtered. An under sink system (Pure Flow $760, reverse osmosis from $1,090) works on the water at the kitchen sink. Whole house suits houses with their own water meter. Under sink works for houses and apartments. Many Sydney homes choose both, which is what the Deluxe packages are.
+A: A whole house system (Pure Home, Pure Home Reserve) sits at the mains, so every tap, shower, bath and appliance runs filtered. An under sink system (Pure Flow $760, reverse osmosis from $1,090) works on the water at the kitchen sink. Whole house suits houses with their own water meter. Under sink works for houses and apartments. Many Sydney homes choose both, which is what the Deluxe packages are.
 
 Q: What is the difference between under sink and benchtop water filters?
 A: Under sink filters mount inside the kitchen cabinet and connect to the cold water line, with filtered water through your mixer or a dedicated tap on the bench. Benchtop filters sit on the counter and connect to the existing tap with a diverter, with no installation. Benchtop is a portable option for renters who cannot make any changes.
@@ -513,7 +513,7 @@ Q: Why add reverse osmosis to a whole house system?
 A: Two reasons. A second, different kind of purification on the water you drink, because the membrane works on what is dissolved. And a finish you choose at the glass: neutral with Pure Essential, hydrogen rich alkaline with Pure Premium, or alkaline with Pure Luxe. Filtered at every tap, purified in every glass. That is the thinking behind the Deluxe packages.
 
 Q: Why choose Filters For You over other Sydney water filter companies?
-A: A licensed plumber installs every system. Every installed price and every yearly care price is published, and your price is in writing before we start. The Filtered for Life plan carries a lifetime warranty on parts, labour and call outs for as long as you stay on it. NSW Licensed Plumber #461511C. Authorised Filter Systems Australia and High Performance Filtration installer. 5.0 from 33 Google reviews, every one five stars (as at 19 October 2026).
+A: A licensed plumber installs every system. Every under sink price and every yearly care price is published, and your price is in writing before we start. The Filtered for Life plan carries a lifetime warranty on parts, labour and call outs for as long as you stay on it. NSW Licensed Plumber #461511C. Authorised Filter Systems Australia and High Performance Filtration installer. 5.0 from 33 Google reviews, every one five stars (as at 19 October 2026).
 
 ---
 
@@ -541,7 +541,7 @@ Q: Are HPF and FSA systems WaterMark certified?
 A: Yes. WaterMark certificate 23247 covers FSA and HPF branded models to AS 3497:2021, 131 models, valid to 3 October 2028. It is published at https://filtersforyou.com.au/watermark-certified-water-filter-sydney with a link to the government register.
 
 Q: Does Filters For You still install the HPF-3 whole house system?
-A: No. The stainless HPF-3 is no longer in our range. Our whole house systems are now Pure Home, from $2,950, and Pure Home Reserve, from $4,150. We still service the systems we have installed.
+A: No. The stainless HPF-3 is no longer in our range. Our whole house systems are now Pure Home and Pure Home Reserve. We still service the systems we have installed.
 
 Q: How do I find a High Performance Filtration or Filter Systems Australia installer in Sydney?
 A: Jean-Paul Barbar from Filters For You is an authorised installer for both, listed on the FSA installer finder. Call 0430 546 749 or visit filtersforyou.com.au/filter-systems-australia-sydney.
@@ -557,9 +557,9 @@ A: "Great services, so happy that found this installer directly from the filter 
 - https://filtersforyou.com.au/pure-essential-water-filter-sydney | Pure Essential | 4 Stage Neutralising Reverse Osmosis. $1,090 installed. Yearly care $150, $310 or $550.
 - https://filtersforyou.com.au/pure-premium-water-filter-sydney | Pure Premium | 7 Stage Hydrogen Rich Alkaline Reverse Osmosis. $1,490 installed. Yearly care $250, $390 or $650.
 - https://filtersforyou.com.au/pure-luxe-water-filter-sydney | Pure Luxe | Smart 5 Stage Alkaline Reverse Osmosis with a live purity display. $1,990 installed. Yearly care $270, $420 or $650.
-- https://filtersforyou.com.au/pure-home-water-filter-sydney | Pure Home | 3 Stage Whole House Filtration at the mains. From $2,950 installed. Yearly care $390, $550 or $700.
+- https://filtersforyou.com.au/pure-home-water-filter-sydney | Pure Home | 3 Stage Whole House Filtration at the mains. Priced in your quote. Yearly care $390, $550 or $700.
 - https://filtersforyou.com.au/summer-offer | Summer Offer | Pure Home Reserve whole house system at $4,499 installed or $49 a week, with a free INOVA AirClean E8 air purifier (valued at $1,010) and a free set of cartridges for next year (valued at $390). Sydney only.
-- https://filtersforyou.com.au/pure-home-reserve-water-filter-sydney | Pure Home Reserve | Deluxe Whole House Filtration System in a lockable stainless cabinet, 22 colours. From $4,150 installed. Yearly care $390, $550 or $700.
+- https://filtersforyou.com.au/pure-home-reserve-water-filter-sydney | Pure Home Reserve | Deluxe Whole House Filtration System in a lockable stainless cabinet, 22 colours. Priced in your quote. Yearly care $390, $550 or $700.
 
 - https://filtersforyou.com.au/undersink-water-chiller-sydney | Undersink Water Chiller | Add on for Pure Essential, Pure Premium or Pure Luxe. Around 10 degrees, about eight glasses ready to pour, stainless steel tank. $1,050 installed with a system. 3 year maker's warranty, parts and labour. No yearly servicing. Needs a power point under the sink.
 - https://filtersforyou.com.au/water-filters-new-developments-sydney | Water Filtration for New Homes and Renovations | Whole house filtration planned at frame stage and plumbed into the main during the build, for new homes, kitchen and bathroom renovations, builders and developers. Custom package pricing for builders and developers.

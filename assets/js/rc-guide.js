@@ -24,7 +24,8 @@
   }
   
   window.ffyGoTo = goTo;
-  function priceLabel(s) { return (s.frm ? 'From ' : '') + fmt(s.price); }
+  var QUOTED = 'Priced in your quote';
+  function priceLabel(s) { return s.quoted ? QUOTED : (s.frm ? 'From ' : '') + fmt(s.price); }
 
   
   var pending = $$('.rc-rise,.rc-pop', root);
@@ -258,7 +259,10 @@
       bump(o('yearly'), fmt(yearly));
       o('years').textContent = y + (y === 1 ? ' year' : ' years');
       o('yrs').textContent = y === 1 ? 'one year' : y + ' years';
-      bump(o('total'), (s.frm ? 'From ' : '') + fmt(s.price + yearly * y));
+      var lab = o('yrs').parentNode;
+      lab.firstChild.nodeValue = s.quoted ? 'Care for ' : 'Installed, plus ';
+      lab.lastChild.nodeValue = s.quoted ? ', with the system priced in your quote' : ' of care';
+      bump(o('total'), s.quoted ? fmt(yearly * y) : (s.frm ? 'From ' : '') + fmt(s.price + yearly * y));
       o('week').textContent = 'Your yearly care works out at about ' + fmt(yearly / 52) + ' a week.';
       o('cover').textContent = COVER[care];
       o('seal').className = 'rc-seal ' + (care === 'life' ? 'rc-seal--gold' : 'rc-seal--blue');
@@ -366,11 +370,11 @@
       var lines = '', total = 0, yearly = 0, notes = [];
       if (pack) {
         var P = SYS[pack];
-        lines += line(P.parts_img[0], w.name, 'Whole house', fmt(w.price)) + line(P.parts_img[1], d.name, 'Drinking water', fmt(d.price)) + line(R.mixer_img, 'Classic three way mixer', 'Free in ' + P.name, 'Free', fmt(R.mixer));
-        total = P.price; yearly = P[st.care];
-        notes.push(P.name + ', the package price.' + (pack === 'deluxe-reserve' ? ' First year of servicing free on both.' : ''));
+        lines += line(P.parts_img[0], w.name, 'Whole house', 'In your quote') + line(P.parts_img[1], d.name, 'Drinking water', 'In your quote') + line(R.mixer_img, 'Classic three way mixer', 'Free in ' + P.name, 'Free', fmt(R.mixer));
+        total = 0; yearly = P[st.care];
+        notes.push(P.name + ', priced in your quote.' + (pack === 'deluxe-reserve' ? ' First year of servicing free on both.' : ''));
       } else {
-        if (w) { lines += line(w.img, w.name, 'Whole house', fmt(w.price)); total += w.price; yearly += w[st.care]; }
+        if (w) { lines += line(w.img, w.name, 'Whole house', 'In your quote'); yearly += w[st.care]; }
         if (d) { lines += line(d.img, d.name, 'Drinking water', fmt(d.price)); total += d.price; yearly += d[st.care]; }
         if (w && d) {
           total -= R.extra_off; lines += line(R.two_img, 'Two systems at one address', 'Off the extra system’s install', '−' + fmt(R.extra_off));
@@ -385,7 +389,7 @@
       if (!first) $$('li[data-k]', list).forEach(function (li) { if (before[li.getAttribute('data-k')] !== li.textContent) li.classList.add('is-new'); });
       first = false;
       o('lines').hidden = false;
-      bump(o('total'), total ? (w ? 'From ' : '') + fmt(total) : '$0');
+      bump(o('total'), w ? QUOTED : total ? fmt(total) : '$0');
       o('carelab').textContent = CARE[st.care] + ', each year';
       bump(o('yearly'), yearly ? fmt(yearly) : '$0');
       o('note').textContent = notes.join(' ');

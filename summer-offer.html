@@ -718,17 +718,7 @@ main:has(> .pgtop){padding-top:0}
 .so-waves svg{position:absolute;left:0;bottom:0;width:200%;height:100%;display:block}
 .so-scal::before{content:"";position:absolute;z-index:1;left:0;right:0;top:-1px;height:19px;background:radial-gradient(circle at 50% 0,var(--so-prev,#FFFEFC) 0 17.5px,rgba(255,255,255,0) 18.5px) 50% 0/36px 19px repeat-x}
 .so-water-sec{background:linear-gradient(180deg,#E4EBF3 0,#EEF5FC 220px,#F6FAFF 100%);padding-top:44px;padding-bottom:44px}
-.so-col{position:relative;display:grid;grid-template-columns:minmax(0,1fr);gap:8px;margin:26px 0 0}
-.so-col-h{font-size:clamp(1.5rem,6.6vw,1.95rem);font-weight:700;letter-spacing:-.022em;line-height:1.1;margin:0 0 6px;color:var(--so-ink);text-wrap:balance}
-.so-ph-a{aspect-ratio:3/2;border-radius:22px}
-.so-col-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0;padding:0;list-style:none}
-.so-col-row .so-ph{aspect-ratio:3/4}
-.so-col-row .so-ph-chip{left:0;right:0;bottom:0;justify-content:center;gap:5px;border-radius:0;box-shadow:none;background:rgba(255,255,255,.95);font-size:12.5px;letter-spacing:-.01em;padding:5px 2px 6px}
-.so-col-row .so-ph-chip .so-ic{display:none;width:17px;height:17px}
-.so-ph{position:relative;overflow:hidden;border-radius:16px;background:#D5E3F0;margin:0;box-shadow:0 14px 26px -14px rgba(15,39,72,.34)}
-.so-ph img{position:absolute;left:0;top:-8%;width:100%;height:116%;max-width:none;object-fit:cover;object-position:var(--op,50% 50%);display:block;will-change:transform}
-.so-ph-chip{position:absolute;left:10px;bottom:10px;z-index:2;display:inline-flex;align-items:center;gap:8px;background:#fff;color:var(--so-ink);font-size:14.5px;font-weight:800;letter-spacing:-.005em;padding:7px 13px 8px 8px;border-radius:999px;box-shadow:0 10px 20px -6px rgba(15,39,72,.4)}
-.so-ph-chip .so-ic{width:22px;height:22px}
+.so-sys-sec{background:#F6FAFF;padding-top:36px;padding-bottom:44px}
 .so-nb{white-space:nowrap}
 .so-cuts-h{margin-top:34px}
 .so-cuts{display:grid;gap:12px;margin:14px 0 0;padding:0;list-style:none}
@@ -935,8 +925,6 @@ main:has(> .pgtop){padding-top:0}
 .so-bar .btn i{width:36px;height:36px;flex-basis:36px}
 .so-js .so-rv{opacity:0;transform:translateY(22px);transition:opacity .6s ease-in-out,transform .75s var(--e-out);transition-delay:var(--d,0s)}
 .so-js .so-rv.so-in{opacity:1;transform:none}
-.so-js .so-ph{opacity:0;transform:translateY(26px) scale(.96);transition:opacity .6s ease-in-out,transform .8s var(--e-out);transition-delay:calc(var(--i,0)*80ms)}
-.so-js .so-col.so-in .so-ph{opacity:1;transform:none}
 .so-live .so-chips:not(.on) .so-chip-x span::after{transform:scaleX(0)}
 .so-live .so-cut .so-pin,.so-live .so-cut .so-dot{transition:opacity .35s ease-in-out,scale .45s var(--so-spring);transition-delay:calc(var(--n,0)*150ms + .3s)}
 .so-live .so-cut:not(.on) .so-pin,.so-live .so-cut:not(.on) .so-dot{opacity:0;scale:.3}
@@ -957,7 +945,7 @@ main:has(> .pgtop){padding-top:0}
   .so-waves svg:nth-child(3){animation-duration:20s}
 }
 @media(prefers-reduced-motion:reduce){
-  .so-js .so-rv,.so-js .so-ph{opacity:1;transform:none;transition:none}
+  .so-js .so-rv{opacity:1;transform:none;transition:none}
   .so-body.so-sizing{transition:none}
   .so-step.so-enter,.so-card.so-finished .so-done .so-seal{animation:none}
   .so-bar,.so-bar.so-on{transition:none}
@@ -965,8 +953,6 @@ main:has(> .pgtop){padding-top:0}
 @media(hover:hover) and (pointer:fine){
   .so-opt:hover{border-color:var(--so-blue)}
   .so-back:hover{color:var(--so-ink)}
-  .so-ph img{transition:scale .6s var(--e-out)}
-  .so-ph:hover img{scale:1.04}
 }
 @media(max-width:359px){
   .so-cut{padding-inline:14px}
@@ -990,9 +976,6 @@ main:has(> .pgtop){padding-top:0}
   .so-w{padding-inline:28px}
   .so-sec{padding:72px 0}
   .so-water-sec{padding-top:56px}
-  .so-col{gap:10px;width:100%;max-width:560px;margin-inline:auto}
-  .so-col-row{gap:10px}
-  .so-col-row .so-ph-chip{font-size:13.5px;padding:6px 2px 7px}
   .so-filter-set{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
   .so-cuts{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
   .so-cut-fig{width:calc(100% - 8px)}
@@ -1030,13 +1013,6 @@ main:has(> .pgtop){padding-top:0}
   .so-sec{padding:96px 0}
   .so-water-sec{padding-top:72px}
   .so-lede{font-size:20px}
-  .so-col{grid-template-columns:minmax(0,1.42fr) minmax(0,1fr);grid-template-rows:auto auto;gap:16px 44px;max-width:none;margin:40px 0 0}
-  .so-col-h{grid-column:2;grid-row:1;align-self:center;font-size:2.35rem;margin:0}
-  .so-ph-a{grid-column:1;grid-row:1;border-radius:26px}
-  .so-col-row{grid-column:1 / -1;grid-row:2;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
-  .so-col-row .so-ph-chip{font-size:14px}
-  .so-col-row .so-ph{border-radius:18px}
-  .so-ph-a .so-ph-chip{left:14px;bottom:14px;font-size:15.5px}
   .so-cuts-h,.so-care-h{font-size:26px;margin-top:64px}
   .so-cuts{gap:20px;margin-top:20px}
   .so-cut{padding:22px 24px 24px;border-radius:26px}
@@ -1091,6 +1067,324 @@ main:has(> .pgtop){padding-top:0}
   .so-terms{text-align:left;margin-inline:0}
   .so-claim .so-waves{height:110px}
   .so-bar{left:auto;right:22px;bottom:22px;border-radius:999px;padding:9px 9px 9px 24px;gap:18px;box-shadow:0 0 0 1.5px var(--so-s4),0 16px 34px rgba(15,39,72,.22);transform:translateY(140%)}
+}
+.so-keep{margin-top:26px;background:#fff;border:1.5px solid var(--so-s4);border-radius:22px;box-shadow:0 4px 0 var(--so-edge),0 16px 30px -18px rgba(15,39,72,.28);padding:16px 16px 14px}
+.so-keep-free{display:flex;align-items:center;gap:10px;margin:0;padding:10px 12px;border-radius:14px;background:linear-gradient(160deg,#1A6FF6 0%,#0B61F4 45%,#0846BE 100%);color:#fff;font-size:15.5px;font-weight:700;line-height:1.3}
+.so-keep-free .so-tag{flex:none;background:#fff;color:var(--so-blue)}
+.so-keep-free b{font-family:var(--so-x);font-weight:900;letter-spacing:-.03em;font-size:1.12em}
+.so-keep-h{font-size:17px;font-weight:700;letter-spacing:-.012em;line-height:1.25;margin:16px 0 0;color:var(--so-ink)}
+.so-keep-list{display:grid;margin-top:8px}
+.so-keep-list li{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:12px;padding:11px 0;border-top:1px solid #E4ECF5}
+.so-keep-list li:first-child{border-top:0}
+.so-keep-list li.so-keep-top{grid-template-columns:40px minmax(0,1fr) auto}
+.so-keep-list img{display:block;width:44px;height:44px;clip-path:circle(39% at 50% 50%);margin-left:-2px}
+.so-keep-list b{display:block;font-size:16px;font-weight:800;letter-spacing:-.01em;line-height:1.2}
+.so-keep-list div span{display:block;font-size:14px;font-weight:500;color:var(--so-mut);line-height:1.35;margin-top:2px}
+.so-keep-list em{font-style:normal;font-family:var(--so-x);font-weight:900;font-size:21px;letter-spacing:-.035em;color:var(--so-blue);text-align:right;line-height:1}
+.so-keep-list em small{display:block;font-family:var(--sans);font-weight:700;font-size:12px;letter-spacing:0;color:var(--so-mut);margin-top:4px}
+.so-keep-fine{margin-top:6px}
+.so-keep-fine a{color:var(--so-blue);font-weight:700;text-underline-offset:3px;display:inline-block;padding:12px 0;margin:-12px 0}
+.so-more{margin-top:22px;background:#fff;border:1.5px solid var(--so-s4);border-radius:20px;box-shadow:0 4px 0 var(--so-edge),0 16px 30px -18px rgba(15,39,72,.28)}
+.so-more summary{display:grid;grid-template-columns:minmax(0,1fr) 40px;align-items:center;gap:12px;min-height:64px;padding:12px 12px 12px 18px;cursor:pointer;list-style:none;-webkit-tap-highlight-color:transparent;border-radius:20px}
+.so-more summary::-webkit-details-marker{display:none}
+.so-more summary b{display:block;font-size:18px;font-weight:800;letter-spacing:-.014em;line-height:1.2;color:var(--so-ink)}
+.so-more summary small{display:block;font-size:14.5px;font-weight:500;color:var(--so-mut);line-height:1.3;margin-top:3px}
+.so-more summary i{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--so-s5);border:1.5px solid var(--so-s4);color:var(--so-blue);transition:transform .25s ease-in-out}
+.so-more summary i svg{width:16px;height:16px}
+.so-more[open] summary i{transform:rotate(180deg)}
+.so-more summary:focus-visible{outline:3px solid rgba(11,97,244,.5);outline-offset:2px}
+.so-more-in{padding:0 14px 16px}
+.so-more-in .so-filters{margin-top:4px}
+.so-claim{background:linear-gradient(180deg,#0B61F4 0%,#1A6FF6 34%,#0A55DC 70%,#0846BE 100%);color:#fff;padding-top:64px}
+.so-claim .so-glow{background:radial-gradient(circle,rgba(255,221,96,.5) 0,rgba(255,221,96,.16) 45%,rgba(255,221,96,0) 70%)}
+.so-claim .so-cl{opacity:.2}
+.so-claim-head .so-lock{font-size:clamp(26px,8vw,38px)}
+.so-claim-head .so-h2{color:#fff;font-size:clamp(2.35rem,10.5vw,3.9rem);margin-top:18px;text-shadow:0 2px 0 rgba(8,70,190,.55)}
+.so-claim-head .so-lede{color:#DCEBFF;font-weight:600}
+.so-claim-head .so-recap{max-width:440px;margin:20px auto 0}
+.so-claim-head .so-recap li{background:#fff;border:0;color:var(--so-ink);box-shadow:0 4px 0 rgba(8,70,190,.6),0 14px 24px -12px rgba(6,40,110,.55)}
+.so-claim-head .so-recap-price{color:#DCEBFF;font-size:clamp(15px,4.2vw,18px);margin-top:18px}
+.so-claim-head .so-recap-price b{color:#fff;font-size:clamp(27px,8.4vw,38px);text-shadow:0 2px 0 rgba(8,70,190,.55)}
+.so-claim .so-card{box-shadow:0 6px 0 rgba(8,70,190,.6),0 30px 60px -22px rgba(4,30,90,.7);padding:20px 18px 22px}
+.so-claim .so-q{font-size:26px}
+.so-claim .so-opt{min-height:76px}
+.so-claim .so-card .btn{min-height:64px;font-size:19px}
+.so-claim .so-trust{color:#fff}
+.so-claim .so-trust .so-ic{color:#fff}
+.so-claim .so-call{color:#DCEBFF}
+.so-claim .so-call a{color:#fff}
+.so-claim .so-terms{color:#C4DBFF;font-size:12.5px;max-width:52ch;margin-top:10px}
+.so-claim .so-terms a{color:#fff;padding:14px 0;margin:-14px 0}
+@media(min-width:600px){
+  .so-keep{padding:20px 22px 16px}
+  .so-keep-list li{padding:12px 0}
+  .so-more-in{padding:0 18px 18px}
+  .so-claim .so-card{padding:28px 28px 28px}
+}
+@media(min-width:900px){
+  .so-keep{max-width:760px}
+  .so-air-grid{grid-template-areas:"intro photo" "fig photo" "list photo" "more more"}
+  .so-air-grid .so-fig{grid-area:fig;margin-top:26px;justify-content:start;gap:20px;padding:20px 24px 22px}
+  .so-air-grid .so-fig b{font-size:60px}
+  .so-air-grid .so-fig p{font-size:17px;max-width:24ch}
+  .so-air-grid .so-list{margin-top:24px}
+  .so-air-grid .so-more{grid-area:more;margin-top:44px}
+  .so-claim{padding-top:92px}
+  .so-claim-head{padding-top:6px}
+  .so-claim-head .so-recap{margin-inline:0}
+  .so-claim-head .so-recap-price{justify-content:flex-start}
+  .so-claim .so-terms{max-width:46ch}
+  .so-claim .so-card{align-self:center}
+}
+.so-tr{--tr-ink:#0F2748;--tr-muted:#4E5B75;--tr-blue:#0B61F4;--tr-yellow:#FFD900;--tr-out:cubic-bezier(.22,1,.36,1);--tr-soft:cubic-bezier(.65,.02,.28,1);background:#E4EBF3;padding:clamp(26px,3.2vw,44px) 0 clamp(2px,.8vw,10px)}
+.so-tr-in{box-sizing:border-box;width:100%;max-width:1120px;margin-inline:auto;padding-inline:20px}
+.so-tr-seals{--s:92px;--ts:18px;--ss:14.5px;--gap-t:14px;--drop:0 12px 20px -14px rgba(4,16,46,.55);display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin:0;padding:0;list-style:none}
+.so-tr-seals > li{display:flex;justify-content:center;min-width:0;margin:0;padding:0}
+.so-tr-a{display:flex;flex-direction:column;align-items:center;min-width:0;max-width:100%;padding:6px 2px 4px;border-radius:18px;color:var(--tr-ink);text-decoration:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation;cursor:pointer}
+.so-tr-a:focus{outline:none}
+.so-tr-seal{--r1:calc(var(--s) * .055);--r2:calc(var(--s) * .068);position:relative;display:grid;place-items:center;flex:none;width:var(--s);height:var(--s);border-radius:50%;overflow:hidden;box-shadow:var(--ring),var(--drop);transition:transform .55s var(--so-spring),box-shadow .45s var(--tr-out)}
+.so-tr-seal svg{display:block;width:calc(var(--s) * .36);height:calc(var(--s) * .36);margin:0}
+.so-tr-seal--google,.so-tr-seal--wm{color:var(--tr-ink);background:linear-gradient(160deg,#fff,#eef2f7);--ring:inset 0 0 0 1px #d9e0ea,inset 0 0 0 var(--r1) #fff,inset 0 0 0 var(--r2) #d9e0ea}
+.so-tr-seal--google svg{width:calc(var(--s) * .34);height:calc(var(--s) * .34)}
+.so-tr-seal--navy{color:var(--tr-yellow);background:var(--tr-ink);--ring:inset 0 0 0 1px #0a1c3a,inset 0 0 0 var(--r1) var(--tr-ink),inset 0 0 0 calc(var(--r2) + .5px) #c6a66b}
+.so-tr-seal--blue{color:#fff;background:var(--tr-blue);--ring:inset 0 0 0 1px #0848b8,inset 0 0 0 var(--r1) var(--tr-blue),inset 0 0 0 calc(var(--r2) + .5px) rgba(255,255,255,.6)}
+.so-tr-seal--ffl{background:#c9a04a url('/media/home-guide/ffl-medallion-256.webp') 50% 55%/106% 106% no-repeat;--ring:inset 0 0 0 0 transparent,inset 0 0 0 0 transparent,inset 0 0 0 0 transparent}
+.so-tr-seal--ffl::after{content:"";position:absolute;inset:0;border-radius:50%;background:linear-gradient(115deg,rgba(255,255,255,0) 38%,rgba(255,255,255,.6) 50%,rgba(255,255,255,0) 62%) no-repeat;background-size:260% 100%;animation:so-tr-shine 5.5s var(--tr-soft) infinite;pointer-events:none}
+.so-tr-seal--wm img{display:block;width:calc(var(--s) * .6);height:auto;max-width:none;margin:0}
+.so-tr-t{display:flex;flex-direction:column;align-items:center;gap:2px;margin-top:var(--gap-t);max-width:100%;text-align:center}
+.so-tr-t b{display:block;font-size:var(--ts);font-weight:700;line-height:1.25;letter-spacing:-.01em;white-space:nowrap;color:var(--tr-ink);text-decoration:underline;text-decoration-color:transparent;text-decoration-thickness:2px;text-underline-offset:4px;transition:color .25s var(--tr-out),text-decoration-color .25s var(--tr-out)}
+.so-tr-t small{display:block;font-size:var(--ss);font-weight:600;line-height:1.35;letter-spacing:-.01em;white-space:nowrap;color:var(--tr-muted)}
+.so-tr-n{display:none}
+.so-tr-a:active .so-tr-seal{transform:translateY(2px) scale(.9);--drop:0 6px 10px -8px rgba(4,16,46,.6);transition:transform .14s cubic-bezier(.33,.6,.5,1),box-shadow .14s ease-out}
+.so-tr-a:focus-visible .so-tr-seal{outline:3px solid var(--tr-blue);outline-offset:3px}
+.so-tr-a:focus-visible b{text-decoration-color:currentColor}
+.so-js .so-tr-seals.so-rv{transform:none}
+.so-js .so-tr-seals.so-in .so-tr-seal{animation:so-tr-pop .75s var(--so-spring) backwards;animation-delay:calc(var(--i,0) * 110ms)}
+.so-js .so-tr-seals.so-in .so-tr-t{animation:so-tr-rise .6s var(--tr-out) backwards;animation-delay:calc(var(--i,0) * 110ms + 120ms)}
+@keyframes so-tr-pop{from{opacity:0;transform:scale(.55) rotate(-8deg)}to{opacity:1;transform:none}}
+@keyframes so-tr-rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes so-tr-shine{0%,58%{background-position:130% 0}100%{background-position:-130% 0}}
+@media(hover:hover) and (pointer:fine){
+  .so-tr-a:hover .so-tr-seal{transform:translateY(-4px) scale(1.06);--drop:0 20px 26px -14px rgba(4,16,46,.5)}
+  .so-tr-a:hover b{color:var(--tr-blue);text-decoration-color:currentColor}
+}
+@media(max-width:1199px){
+  .so-tr-seals{--s:84px;--ts:16.5px;--ss:13.5px;--gap-t:13px}
+}
+@media(max-width:999px){
+  .so-tr-seals{--s:76px;--ts:16px;--ss:14px;--gap-t:12px}
+  .so-tr-seals .so-tr-w{display:none}
+  .so-tr-seals .so-tr-n{display:inline}
+}
+@media(min-width:600px){
+  .so-tr-in{padding-inline:28px}
+}
+@media(min-width:900px){
+  .so-tr-in{padding-inline:36px}
+}
+@media(max-width:599px){
+  .so-tr-seals > li{container-type:inline-size}
+  .so-tr-seals{--s:clamp(44px,calc(100cqi - 8px),66px);--ts:clamp(12px,calc(100cqi / 5.45),13.5px);--ss:clamp(12px,calc(100cqi / 5.9),12.5px);--gap-t:9px;--drop:0 9px 14px -10px rgba(4,16,46,.55)}
+  .so-tr-a{padding:4px 0 2px}
+  .so-tr-t{gap:1px}
+  .so-tr-t b{letter-spacing:-.02em;text-underline-offset:3px}
+  .so-tr-t small{letter-spacing:-.015em}
+  .so-tr-a:focus-visible .so-tr-seal{outline-width:2px;outline-offset:2px}
+}
+@media(max-width:389px){
+  .so-tr-in{padding-inline:10px}
+}
+@supports not (width:1cqi){
+  @media(max-width:599px){
+    .so-tr-seals{--s:clamp(44px,calc((100vw - 40px) / 5 - 8px),66px);--ts:clamp(12px,calc((100vw - 40px) / 27.25),13.5px);--ss:clamp(12px,calc((100vw - 40px) / 29.5),12.5px)}
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  .so-tr-seal,.so-tr-t b{transition:none}
+  .so-tr-seal--ffl::after{animation:none}
+  .so-js .so-tr-seals.so-in .so-tr-seal,.so-js .so-tr-seals.so-in .so-tr-t{animation:none}
+  .so-tr-a:hover .so-tr-seal,.so-tr-a:active .so-tr-seal{transform:none}
+  .so-tr-a:active .so-tr-seal{filter:brightness(.93)}
+}
+.so-gal{position:relative;margin:26px 0 0;container-type:inline-size}
+.so-gal-h{font-size:clamp(1.42rem,6.1vw,1.85rem);font-weight:700;letter-spacing:-.022em;line-height:1.12;margin:0 0 14px;color:var(--so-ink);text-wrap:balance}
+.so-gal-grid{--g:6px;--c:calc((100cqw - 5*var(--g))/6);display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-auto-rows:46px;grid-auto-rows:calc(var(--c)*.92);gap:var(--g);margin:0;padding:0;list-style:none;grid-template-areas:"a a a a a a" "a a a a a a" "a a a a a a" "a a a a a a" "b b b c c c" "b b b c c c" "b b b h h h" "b b b h h h" "e e f f g g" "e e f f g g" "e e f f g g" "k k k j j j" "k k k j j j" "l l l j j j" "l l l j j j" "d d m m n n" "d d m m n n" "d d m m n n"}
+.so-gal-t{position:relative;overflow:hidden;border-radius:14px;background:#D5E3F0;box-shadow:0 12px 22px -14px rgba(15,39,72,.36)}
+.so-gal-t img{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:var(--op,50% 50%);display:block}
+.so-gal-a{grid-area:a;border-radius:20px}
+.so-gal-b{grid-area:b}
+.so-gal-c{grid-area:c}
+.so-gal-d{grid-area:d}
+.so-gal-e{grid-area:e}
+.so-gal-f{grid-area:f}
+.so-gal-g{grid-area:g}
+.so-gal-h2{grid-area:h}
+.so-gal-j{grid-area:j}
+.so-gal-k{grid-area:k}
+.so-gal-l{grid-area:l}
+.so-gal-m{grid-area:m}
+.so-gal-n{grid-area:n}
+.so-gal-subs{display:flex;flex-wrap:wrap;justify-content:center;gap:7px 6px;margin:14px 0 0;padding:0;list-style:none}
+.so-gal-subs li{display:inline-flex;align-items:center;gap:5px;background:#fff;color:var(--so-ink);font-size:12.5px;font-weight:800;letter-spacing:-.005em;line-height:1.2;padding:5px 10px 6px 6px;border-radius:999px;box-shadow:0 8px 16px -8px rgba(15,39,72,.34)}
+.so-gal-subs .so-ic{width:17px;height:17px}
+@media(hover:hover) and (pointer:fine){
+  .so-gal-t img{transition:scale .6s var(--e-out)}
+  .so-gal-t:hover img{scale:1.04}
+}
+@media(min-width:600px){
+  .so-gal-h{font-size:clamp(1.85rem,3.6vw,2.35rem);margin:0 0 20px;max-width:26em}
+  .so-gal-grid{--g:8px;--c:calc((100cqw - 11*var(--g))/12);grid-template-columns:repeat(12,minmax(0,1fr));grid-auto-rows:26px;grid-auto-rows:calc(var(--c)*.5);grid-template-areas:"a a a a a a b b b j j j" "a a a a a a b b b j j j" "a a a a a a b b b j j j" "a a a a a a b b b j j j" "a a a a a a b b b j j j" "a a a a a a b b b j j j" "a a a a a a b b b j j j" "e e f f g g c c c h h h" "e e f f g g c c c h h h" "e e f f g g c c c h h h" "e e f f g g c c c h h h" "e e f f g g d d m m n n" "k k k l l l d d m m n n" "k k k l l l d d m m n n" "k k k l l l d d m m n n" "k k k l l l d d m m n n"}
+  .so-gal-t{border-radius:16px}
+  .so-gal-a{border-radius:22px}
+  .so-gal-subs{display:grid;grid-template-columns:repeat(3,max-content);justify-content:center;justify-items:center;gap:10px;margin-top:20px}
+  .so-gal-subs li{font-size:14.5px;gap:7px;padding:6px 14px 7px 7px}
+  .so-gal-subs .so-ic{width:21px;height:21px}
+}
+@media(min-width:900px){
+  .so-gal{margin-top:40px}
+  .so-gal-subs{display:flex}
+  .so-gal-grid{--g:10px}
+  .so-gal-t{border-radius:18px}
+  .so-gal-a{border-radius:26px}
+}
+.so-rvw-sec{background:#F6FAFF;padding:0;overflow:hidden}
+.so-rvw-head{display:flex;justify-content:center;margin:0}
+.so-rvw-score{display:inline-flex;align-items:center;flex-wrap:wrap;justify-content:center;gap:4px 8px;min-height:46px;padding:6px 14px;border-radius:999px;background:#fff;border:1px solid #D6E6F8;box-shadow:0 4px 0 var(--so-edge),0 10px 18px rgba(15,39,72,.08);color:var(--so-ink);text-decoration:none;font-size:14.5px;font-weight:600;letter-spacing:-.015em;line-height:1.2;-webkit-tap-highlight-color:transparent}
+.so-rvw-score b{font-family:var(--so-x);font-weight:900;font-size:19px;letter-spacing:-.02em;line-height:1}
+.so-rvw-score .so-rvw-stars{width:80px;height:16px;background-size:16px 16px}
+.so-rvw-score i{display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--so-blue);color:#fff;font-style:normal;transition:transform .3s cubic-bezier(.22,1,.36,1)}
+.so-rvw-score i svg{display:block;width:12px;height:12px}
+.so-rvw-score:focus-visible{outline:3px solid var(--so-blue);outline-offset:3px}
+.so-rvw-stars{display:block;flex:none;width:90px;height:18px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23FBBC04' d='m12 3 2.6 5.6 6.1.8-4.5 4.2 1.2 6L12 16.7 6.6 19.6l1.2-6-4.5-4.2 6.1-.8Z'/%3E%3C/svg%3E") 0 50%/18px 18px repeat-x}
+.so-rvw-vp{position:relative;overflow:hidden;margin-top:14px;padding:4px 0 28px;-webkit-mask-image:linear-gradient(90deg,rgba(0,0,0,0) 0,#000 22px,#000 calc(100% - 22px),rgba(0,0,0,0) 100%);mask-image:linear-gradient(90deg,rgba(0,0,0,0) 0,#000 22px,#000 calc(100% - 22px),rgba(0,0,0,0) 100%)}
+.so-rvw-vp:focus{outline:none}
+.so-rvw-vp:focus-visible{outline:3px solid var(--so-blue);outline-offset:-4px;border-radius:14px}
+.so-rvw-track{--so-rvw-t:118s;display:flex;width:max-content;animation:so-rvw-run var(--so-rvw-t) linear infinite;will-change:transform}
+.so-rvw-vp:hover .so-rvw-track,.so-rvw-vp:active .so-rvw-track,.so-rvw-vp:focus .so-rvw-track,.so-rvw-vp:focus-within .so-rvw-track{animation-play-state:paused}
+.so-rvw-list{display:flex;flex:none;gap:12px;margin:0;padding:0 12px 0 0;list-style:none}
+.so-rvw-card{display:flex;flex-direction:column;flex:none;box-sizing:border-box;width:284px;margin:0;padding:16px 18px 15px;border-radius:20px;background:#fff;border:1px solid #D6E6F8;box-shadow:0 5px 0 var(--so-edge),0 12px 20px rgba(15,39,72,.09)}
+.so-rvw-q{flex:1;margin:11px 0 0;padding:0;border:0;background:none;quotes:none}
+.so-rvw-q::before,.so-rvw-q::after{content:none}
+.so-rvw-q p{margin:0;font-size:15px;line-height:1.5;font-weight:500;letter-spacing:-.005em;color:var(--so-ink);text-wrap:pretty}
+.so-rvw-more{color:var(--so-mut)}
+.so-rvw-who{display:flex;flex-direction:column;gap:2px;margin:13px 0 0;font-size:13px;line-height:1.3;font-weight:600;color:var(--so-mut)}
+.so-rvw-who b{font-size:15px;font-weight:700;letter-spacing:-.01em;color:var(--so-ink)}
+@keyframes so-rvw-run{to{transform:translate3d(-50%,0,0)}}
+@media(hover:hover) and (pointer:fine){
+  .so-rvw-score:hover i{transform:translateX(3px)}
+}
+@media(min-width:600px){
+  .so-rvw-score{font-size:16.5px;gap:4px 10px;padding-inline:22px}
+  .so-rvw-score b{font-size:21px}
+  .so-rvw-score .so-rvw-stars{width:90px;height:18px;background-size:18px 18px}
+  .so-rvw-track{--so-rvw-t:111s}
+  .so-rvw-list{gap:14px;padding-right:14px}
+  .so-rvw-card{width:320px}
+  .so-rvw-vp{-webkit-mask-image:linear-gradient(90deg,rgba(0,0,0,0) 0,#000 44px,#000 calc(100% - 44px),rgba(0,0,0,0) 100%);mask-image:linear-gradient(90deg,rgba(0,0,0,0) 0,#000 44px,#000 calc(100% - 44px),rgba(0,0,0,0) 100%)}
+}
+@media(min-width:1100px){
+  .so-rvw-sec{padding-bottom:6px}
+  .so-rvw-track{--so-rvw-t:103s}
+  .so-rvw-list{gap:16px;padding-right:16px}
+  .so-rvw-card{width:344px;padding:18px 20px 16px}
+  .so-rvw-q p{font-size:15.5px}
+  .so-rvw-vp{margin-top:18px;-webkit-mask-image:linear-gradient(90deg,rgba(0,0,0,0) 0,#000 90px,#000 calc(100% - 90px),rgba(0,0,0,0) 100%);mask-image:linear-gradient(90deg,rgba(0,0,0,0) 0,#000 90px,#000 calc(100% - 90px),rgba(0,0,0,0) 100%)}
+}
+@media(prefers-reduced-motion:reduce){
+  .so-rvw-track{animation:none}
+  .so-rvw-track .so-rvw-twin{display:none}
+  .so-rvw-score i{transition:none}
+  .so-rvw-vp{overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x proximity;scroll-padding-inline:20px;padding-inline:20px;scrollbar-width:none;-webkit-mask-image:none;mask-image:none}
+  .so-rvw-vp::-webkit-scrollbar{display:none}
+  .so-rvw-card{scroll-snap-align:start}
+  .so-rvw-list{padding-right:20px}
+}
+@media(prefers-reduced-motion:reduce) and (min-width:900px){
+  .so-rvw-vp{overflow:visible;box-sizing:border-box;max-width:1120px;margin-inline:auto;padding-inline:36px}
+  .so-rvw-track{display:block;width:auto}
+  .so-rvw-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding-right:0}
+  .so-rvw-card{width:auto}
+}
+.so-sys{margin:0}
+.so-sys-main{display:grid;margin-top:18px;background:#fff;border-radius:24px;box-shadow:var(--so-pop);border:1.5px solid var(--so-s4);overflow:hidden}
+.so-sys-fig{position:relative;margin:0;aspect-ratio:1200/896;background:#DAD9D7;overflow:hidden}
+.so-sys-img{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;display:block}
+.so-sys-fig svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;filter:drop-shadow(0 0 1.5px #fff) drop-shadow(0 0 1.5px #fff)}
+.so-sys-fig line{stroke:var(--so-blue);stroke-width:2.5px;stroke-linecap:round;vector-effect:non-scaling-stroke}
+.so-sys-pins{position:absolute;inset:0;display:block}
+.so-sys-dot,.so-sys-pin{position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-50%);font-style:normal}
+.so-sys-dot{width:17px;height:17px;border-radius:50%;border:3px solid var(--so-blue);box-shadow:0 0 0 2px #fff,inset 0 0 0 1.5px #fff}
+.so-sys-pin{display:grid;place-items:center;width:30px;height:30px;padding:0 0 1px;border-radius:50%;background:var(--so-blue);color:#fff;font-size:15px;font-weight:800;line-height:1;box-shadow:0 0 0 2.5px #fff,0 6px 10px rgba(15,39,72,.28)}
+.so-sys-in{position:absolute;left:3.4%;bottom:4.6%;width:25%;aspect-ratio:1;border-radius:16px;overflow:hidden;box-shadow:0 0 0 3px #fff,0 10px 18px rgba(15,39,72,.3);background:#22262B}
+.so-sys-in img{display:block;width:100%;height:100%;object-fit:cover}
+.so-sys-in em{position:absolute;left:0;right:0;bottom:0;padding:14px 4px 5px;font-style:normal;font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;text-align:center;color:#fff;background:linear-gradient(180deg,rgba(15,39,72,0),rgba(15,39,72,.82))}
+.so-sys-n{display:flex;align-items:baseline;flex-wrap:wrap;gap:0 8px;margin:0}
+.so-sys-n b{font-family:var(--so-x);font-weight:900;font-size:32px;line-height:1;letter-spacing:-.04em;color:var(--so-blue)}
+.so-sys-n span{font-size:16.5px;font-weight:800;letter-spacing:-.012em;color:var(--so-ink)}
+.so-sys-p{margin:0;font-size:14px;font-weight:600;line-height:1.35;color:var(--so-mut);text-wrap:pretty}
+.so-sys-col{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:10px 16px;padding:13px 18px 14px;border-bottom:1px solid #DDE8F4}
+.so-sys-col .so-sys-n{flex-wrap:nowrap}
+.so-sys-col .so-sys-p{text-wrap:balance}
+.so-sys-sw{grid-column:1/-1;display:grid;grid-template-columns:repeat(22,minmax(0,1fr));gap:3px;margin:0;padding:0;list-style:none}
+.so-sys-sw li{height:26px;border-radius:4px;background:var(--c);box-shadow:inset 0 0 0 1.5px rgba(15,39,72,.16)}
+.so-sys-key{display:grid;margin:0;padding:3px 18px 4px;list-style:none}
+.so-sys-key li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid #DDE8F4}
+.so-sys-key li:last-child{border-bottom:0}
+.so-sys-key i{display:grid;place-items:center;width:26px;height:26px;padding:0 0 1px;border-radius:50%;background:var(--so-blue);color:#fff;font-style:normal;font-size:13.5px;font-weight:800;line-height:1}
+.so-sys-key b{display:block;font-size:16.5px;font-weight:700;letter-spacing:-.012em;line-height:1.25;color:var(--so-ink)}
+.so-sys-key span span{display:block;margin-top:2px;font-size:14.5px;font-weight:500;line-height:1.35;color:var(--so-mut);text-wrap:pretty}
+.so-sys-size{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;align-items:end;padding:14px 18px 15px;border-top:1px solid #DDE8F4;background:var(--so-s5)}
+.so-sys-t{align-self:center;display:grid;gap:7px}
+.so-sys-cmp{display:flex;align-items:flex-end;gap:12px}
+.so-sys-c{display:grid;justify-items:center;gap:6px}
+.so-sys-c i{display:block;width:20px;border-radius:4px;background:repeating-linear-gradient(180deg,#fff 0 3px,#E6EEF7 3px 5px);box-shadow:inset 0 6px 0 #1B2733,inset 0 -6px 0 #1B2733,0 0 0 1.5px #1B2733}
+.so-sys-c-a i{height:88px}
+.so-sys-c-b i{height:44px;background:#F7F9FC;box-shadow:inset 0 6px 0 #8794A6,inset 0 -6px 0 #8794A6,0 0 0 1.5px #8794A6}
+.so-sys-c em{font-style:normal;font-size:12px;font-weight:700;line-height:1.3;text-align:center;color:var(--so-mut)}
+.so-sys-c-a em{color:var(--so-ink)}
+.so-sys-fine{margin-top:14px;font-size:12.5px}
+@media(max-width:359px){
+  .so-sys-key,.so-sys-col,.so-sys-size{padding-inline:14px}
+  .so-sys-col{grid-template-columns:minmax(0,1fr);gap:6px}
+  .so-sys-sw{margin-top:4px}
+  .so-sys-sw{gap:2px}
+  .so-sys-size{gap:10px}
+  .so-sys-cmp{gap:8px}
+  .so-sys-c-b em{max-width:58px}
+  .so-sys-n b{font-size:29px}
+  .so-sys-n span{font-size:15.5px}
+}
+@media(min-width:600px){
+  .so-sys-main{margin-top:22px}
+  .so-sys-col{padding:16px 24px 18px;gap:12px 20px}
+  .so-sys-sw{gap:5px}
+  .so-sys-sw li{height:30px;border-radius:6px}
+  .so-sys-n b{font-size:38px}
+  .so-sys-n span{font-size:18px}
+  .so-sys-p{font-size:15.5px}
+  .so-sys-key{grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:28px;padding:6px 24px 8px}
+  .so-sys-key li:last-child{grid-column:1/-1}
+  .so-sys-size{padding:18px 24px 19px;gap:24px}
+  .so-sys-cmp{gap:20px;padding-right:8px}
+  .so-sys-c i{width:23px}
+  .so-sys-c-a i{height:102px}
+  .so-sys-c-b i{height:51px}
+  .so-sys-c em{font-size:13px}
+  .so-sys-in{border-radius:20px}
+  .so-sys-in em{font-size:12.5px}
+  .so-sys-fine{font-size:13.5px}
+}
+@media(min-width:900px){
+  .so-sys-main{grid-template-columns:minmax(0,1.18fr) minmax(0,1fr);margin-top:26px}
+  .so-sys-l{display:flex;flex-direction:column;border-right:1px solid #DDE8F4}
+  .so-sys-col{flex:1;align-content:center;border-bottom:0;padding:16px 26px 18px}
+  .so-sys-r{display:flex;flex-direction:column}
+  .so-sys-key{flex:1;grid-template-columns:minmax(0,1fr);align-content:center;padding:8px 28px}
+  .so-sys-key li{padding:12px 0}
+  .so-sys-key li:last-child{grid-column:auto}
+  .so-sys-key b{font-size:17.5px}
+  .so-sys-key span span{font-size:15.5px}
+  .so-sys-size{padding:18px 28px 20px}
 }
 </style>
 <script type="application/ld+json">
@@ -1248,7 +1542,7 @@ main:has(> .pgtop){padding-top:0}
 <!-- /SHELL:HEADER -->
 
 <main class="so">
-<script>(function(){var r=document.documentElement,seen=false;r.classList.add("so-js");try{seen=localStorage.getItem("ffyCookieDismissed")==="1"}catch(e){}if(!seen&&!/(^|; )ffy_ck=1/.test(document.cookie))r.classList.add("so-ckon");setTimeout(function(){if(!window.soReady)r.classList.remove("so-js","so-ckon")},2600)})();</script>
+<script>(function(){var r=document.documentElement,seen=false;r.classList.add("so-js");try{seen=localStorage.getItem("ffyCookieDismissed")==="1"}catch(e){}if(!seen&&!/(^|; )ffy_ck=1/.test(document.cookie))r.classList.add("so-ckon");document.addEventListener("DOMContentLoaded",function(){setTimeout(function(){if(!window.soReady)r.classList.remove("so-js","so-ckon")},400)})})();</script>
 <svg class="so-defs" width="0" height="0" aria-hidden="true" focusable="false"><defs>
 <linearGradient id="so-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3F95FF"/><stop offset=".55" stop-color="#0B61F4"/><stop offset="1" stop-color="#0A55D8"/></linearGradient>
 <linearGradient id="so-gy" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFE45C"/><stop offset=".6" stop-color="#FFD900"/><stop offset="1" stop-color="#F5C400"/></linearGradient>
@@ -1277,33 +1571,93 @@ main:has(> .pgtop){padding-top:0}
 </div></div>
 <div class="so-deal">
 <ul class="so-stack">
-<li style="--i:0"><span>Whole house system, installed</span><span class="so-st-v">$4,150</span></li>
+<li style="--i:0"><span>Whole house system, installed</span><span class="so-st-v">$4,499</span></li>
 <li style="--i:1"><span>Air purifier</span><span class="so-st-v"><s>$1,010</s><em>FREE</em></span></li>
 <li style="--i:2"><span>Next year&rsquo;s cartridges</span><span class="so-st-v"><s>$390</s><em>FREE</em></span></li>
 </ul>
-<div class="so-price"><div class="so-price-l"><small>TOTAL VALUE</small><s>$5,550</s></div><div class="so-price-r"><b><sup>$</sup>4,499</b><small>installed, or <u>$49 a week</u></small></div></div>
+<div class="so-price"><div class="so-price-l"><small>TOTAL VALUE</small><s>$5,899</s></div><div class="so-price-r"><b><sup>$</sup>4,499</b><small>installed, or <u>$49 a week</u></small></div></div>
 <a class="btn so-cta" href="#claim" data-so-cta="hero"><i><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></i>Claim this offer</a>
 </div>
 <ul class="so-ticks"><li><i class="so-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#so-i-tick"/></svg></i>Installed in Sydney by a licensed plumber</li></ul>
 </div>
 </section>
 </div>
+<div class="so-tr">
+<div class="so-tr-in">
+<ul class="so-tr-seals so-rv" aria-label="Why Sydney homes choose us"><li style="--i:0"><a class="so-tr-a" href="/filtered-for-life" aria-label="Filtered for Life, lifetime warranty. Go to the Filtered for Life plan"><span class="so-tr-seal so-tr-seal--ffl" aria-hidden="true"></span><span class="so-tr-t"><b><span class="so-tr-w">Filtered for Life</span><span class="so-tr-n">Lifetime</span></b><small><span class="so-tr-w">Lifetime warranty</span><span class="so-tr-n">warranty</span></small></span></a></li><li style="--i:1"><a class="so-tr-a" href="https://search.google.com/local/reviews?placeid=ChIJETR1IheGoY4R18q6hxA3eCs" target="_blank" rel="noopener" aria-label="5.0 on Google, 36 Google reviews. Read them on Google, opens in a new tab"><span class="so-tr-seal so-tr-seal--google" aria-hidden="true"><svg class="so-tr-g" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.5 12.3c0-.9-.1-1.5-.3-2.2H12v4.1h6.5c-.1 1.1-.8 2.7-2.4 3.8l3.7 2.9c2.2-2 3.7-5 3.7-8.6Z"/><path fill="#34A853" d="M12 24c3.2 0 5.9-1.1 7.9-2.9l-3.7-2.9c-1 .7-2.4 1.2-4.2 1.2-3.1 0-5.8-2.1-6.8-5l-3.9 3C3.3 21.3 7.3 24 12 24Z"/><path fill="#FBBC05" d="M5.2 14.4A7.3 7.3 0 0 1 4.8 12c0-.8.2-1.6.4-2.4l-3.9-3A12 12 0 0 0 0 12c0 1.9.5 3.8 1.3 5.4l3.9-3Z"/><path fill="#EA4335" d="M12 4.6c2.2 0 3.7 1 4.6 1.8L20 3.2C17.9 1.2 15.2 0 12 0 7.3 0 3.3 2.7 1.3 6.6l3.9 3c1-2.9 3.7-5 6.8-5Z"/></svg></span><span class="so-tr-t"><b><span class="so-tr-w">5.0 on Google</span><span class="so-tr-n">5.0</span></b><small><span class="so-tr-w">36 Google reviews</span><span class="so-tr-n">Google</span></small></span></a></li><li style="--i:2"><a class="so-tr-a" href="/licensed-plumber-water-filter-sydney" aria-label="Licensed plumber, NSW licence 461511C. Go to our licensed plumber page"><span class="so-tr-seal so-tr-seal--blue" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 6.5a4 4 0 0 0-5.3 5.1L4 16.8V20h3.2l5.2-5.2a4 4 0 0 0 5.1-5.3l-2.4 2.4-2.8-.4-.4-2.8 2.6-2.2Z"/></svg></span><span class="so-tr-t"><b><span class="so-tr-w">Licensed plumber</span><span class="so-tr-n">Licensed</span></b><small><span class="so-tr-w">NSW Lic. 461511C</span><span class="so-tr-n">plumber</span></small></span></a></li><li style="--i:3"><a class="so-tr-a" href="/resources#areas-we-cover" aria-label="Sydney based, we install and service. Go to the areas we cover"><span class="so-tr-seal so-tr-seal--navy" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.4"/></svg></span><span class="so-tr-t"><b><span class="so-tr-w">Sydney based</span><span class="so-tr-n">Sydney</span></b><small><span class="so-tr-w">We install and service</span><span class="so-tr-n">based</span></small></span></a></li><li style="--i:4"><a class="so-tr-a" href="/watermark-certified-water-filter-sydney" aria-label="WaterMark certified. Go to every certificate"><span class="so-tr-seal so-tr-seal--wm" aria-hidden="true"><img src="/media/cert-watermark.webp" alt="" width="851" height="583" loading="lazy" decoding="async"></span><span class="so-tr-t"><b><span class="so-tr-w">WaterMark certified</span><span class="so-tr-n">WaterMark</span></b><small><span class="so-tr-w">Read every certificate</span><span class="so-tr-n">certified</span></small></span></a></li></ul>
+</div>
+</div>
 <section class="so-sec so-water-sec" id="water" aria-labelledby="so-water-h">
 <div class="so-w">
 <p class="so-k so-rv">The whole house system</p>
 <h2 class="so-h2 so-rv" id="so-water-h">Clean water at every tap and every shower.</h2>
 <p class="so-lede so-rv">The Pure Home Reserve sits where the water comes into your home. Three cartridges. Nine&nbsp;stages.</p>
-<div class="so-col" data-so-col>
-<h3 class="so-col-h so-rv">Our most premium system, installed by a Sydney&nbsp;local.</h3>
-<figure class="so-ph so-ph-a" style="--i:0"><img src="/media/summer-offer-2026/inst-smile-760.webp" srcset="/media/summer-offer-2026/inst-smile-760.webp 760w, /media/summer-offer-2026/inst-smile-1280.webp 1280w" sizes="(max-width:899px) 92vw, 600px" alt="A Pure Home Reserve being installed at a home in Drummoyne, its front panel off to show the three cartridge housings" width="1280" height="725" loading="lazy" decoding="async" style="--op:50% 50%"><figcaption class="so-ph-chip"><i class="so-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#so-i-pin"/></svg></i>Drummoyne</figcaption></figure>
-<ul class="so-col-row">
-<li class="so-ph" style="--i:1"><img src="/media/summer-offer-2026/inst-finished-400.webp" srcset="/media/summer-offer-2026/inst-finished-400.webp 400w, /media/summer-offer-2026/inst-finished-720.webp 720w" sizes="(max-width:899px) 31vw, 180px" alt="A finished Pure Home Reserve beside the garden of a home in Concord" width="720" height="1080" loading="lazy" decoding="async" style="--op:50% 50%"><span class="so-ph-chip"><i class="so-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#so-i-pin"/></svg></i>Concord</span></li>
-<li class="so-ph" style="--i:2"><img src="/media/summer-offer-2026/inst-brick-copper-400.webp" srcset="/media/summer-offer-2026/inst-brick-copper-400.webp 400w, /media/summer-offer-2026/inst-brick-copper-720.webp 720w" sizes="(max-width:899px) 31vw, 180px" alt="A finished Pure Home Reserve with copper pipework on a brick home in Hinchinbrook" width="720" height="1282" loading="lazy" decoding="async" style="--op:50% 52%"><span class="so-ph-chip"><i class="so-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#so-i-pin"/></svg></i>Hinchinbrook</span></li>
-<li class="so-ph" style="--i:3"><img src="/media/summer-offer-2026/inst-wall-copper-400.webp" srcset="/media/summer-offer-2026/inst-wall-copper-400.webp 400w, /media/summer-offer-2026/inst-wall-copper-720.webp 720w" sizes="(max-width:899px) 31vw, 180px" alt="A finished Pure Home Reserve with a neat copper pipe run on a home in Kingsgrove" width="720" height="1271" loading="lazy" decoding="async" style="--op:50% 42%"><span class="so-ph-chip"><i class="so-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#so-i-pin"/></svg></i>Kingsgrove</span></li>
-<li class="so-ph" style="--i:4"><img src="/media/summer-offer-2026/inst-hedge-copper-400.webp" srcset="/media/summer-offer-2026/inst-hedge-copper-400.webp 400w, /media/summer-offer-2026/inst-hedge-copper-720.webp 720w" sizes="(max-width:899px) 31vw, 180px" alt="A finished Pure Home Reserve and its copper pipe in front of a green hedge at a home in Gymea" width="720" height="1282" loading="lazy" decoding="async" style="--op:50% 100%"><span class="so-ph-chip"><i class="so-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#so-i-pin"/></svg></i>Gymea</span></li>
-<li class="so-ph" style="--i:5"><img src="/media/summer-offer-2026/inst-picket-fence-400.webp" srcset="/media/summer-offer-2026/inst-picket-fence-400.webp 400w, /media/summer-offer-2026/inst-picket-fence-720.webp 720w" sizes="(max-width:899px) 31vw, 180px" alt="A finished Pure Home Reserve on a white picket fence at a home in Greystanes" width="720" height="960" loading="lazy" decoding="async" style="--op:40% 50%"><span class="so-ph-chip"><i class="so-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#so-i-pin"/></svg></i>Greystanes</span></li>
-<li class="so-ph" style="--i:6"><img src="/media/summer-offer-2026/inst-side-copper-400.webp" srcset="/media/summer-offer-2026/inst-side-copper-400.webp 400w, /media/summer-offer-2026/inst-side-copper-720.webp 720w" sizes="(max-width:899px) 31vw, 180px" alt="A finished Pure Home Reserve with neat copper pipework on a brick wall at a second home in Hinchinbrook" width="720" height="960" loading="lazy" decoding="async" style="--op:40% 50%"><span class="so-ph-chip"><i class="so-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#so-i-pin"/></svg></i>Hinchinbrook</span></li>
+<div class="so-gal">
+<h3 class="so-gal-h so-rv">Our most premium system, installed by Sydney&rsquo;s number one local filtration&nbsp;specialist.</h3>
+<ul class="so-gal-grid">
+<li class="so-gal-t so-gal-a so-rv"><img src="/media/summer-offer-2026/inst-smile-760.webp" srcset="/media/summer-offer-2026/inst-smile-760.webp 760w, /media/summer-offer-2026/inst-smile-1280.webp 1280w" sizes="(max-width:599px) 92vw, (max-width:1199px) 47vw, 520px" alt="A Pure Home Reserve being installed at a home in Drummoyne, its front panel off to show the three cartridge housings" width="1280" height="725" loading="lazy" decoding="async" style="--op:50% 50%"></li>
+<li class="so-gal-t so-gal-b so-rv" style="--d:.05s"><img src="/media/summer-offer-2026/gal-kingsgrove-wall-400.webp" srcset="/media/summer-offer-2026/gal-kingsgrove-wall-400.webp 400w, /media/summer-offer-2026/gal-kingsgrove-wall-720.webp 720w" sizes="(max-width:599px) 46vw, (max-width:1199px) 23vw, 260px" alt="A finished Pure Home Reserve on the side wall of a home in Kingsgrove, with a neat copper pipe run along the wall" width="720" height="935" loading="lazy" decoding="async" style="--op:50% 30%"></li>
+<li class="so-gal-t so-gal-c so-rv" style="--d:.1s"><img src="/media/summer-offer-2026/gal-greystanes-open-400.webp" srcset="/media/summer-offer-2026/gal-greystanes-open-400.webp 400w, /media/summer-offer-2026/gal-greystanes-open-720.webp 720w" sizes="(max-width:599px) 46vw, (max-width:1199px) 23vw, 260px" alt="A Pure Home Reserve with its front panel off on a white picket fence in Greystanes, showing the three cartridge housings" width="720" height="554" loading="lazy" decoding="async" style="--op:40% 50%"></li>
+<li class="so-gal-t so-gal-h2 so-rv" style="--d:.15s"><img src="/media/summer-offer-2026/gal-drummoyne-fence-400.webp" srcset="/media/summer-offer-2026/gal-drummoyne-fence-400.webp 400w, /media/summer-offer-2026/gal-drummoyne-fence-720.webp 720w" sizes="(max-width:599px) 46vw, (max-width:1199px) 23vw, 260px" alt="A finished Pure Home Reserve mounted on a dark picket fence at a home in Drummoyne" width="720" height="500" loading="lazy" decoding="async" style="--op:55% 50%"></li>
+<li class="so-gal-t so-gal-e so-rv"><img src="/media/summer-offer-2026/gal-concord-label-280.webp" srcset="/media/summer-offer-2026/gal-concord-label-280.webp 280w, /media/summer-offer-2026/gal-concord-label-480.webp 480w" sizes="(max-width:599px) 30vw, (max-width:1199px) 15vw, 170px" alt="Close view of a Pure Home Reserve in Concord with the Filters For You label and a brass valve on copper pipe" width="480" height="682" loading="lazy" decoding="async" style="--op:50% 50%"></li>
+<li class="so-gal-t so-gal-f so-rv" style="--d:.05s"><img src="/media/summer-offer-2026/gal-hinchinbrook-brick-280.webp" srcset="/media/summer-offer-2026/gal-hinchinbrook-brick-280.webp 280w, /media/summer-offer-2026/gal-hinchinbrook-brick-480.webp 480w" sizes="(max-width:599px) 30vw, (max-width:1199px) 15vw, 170px" alt="A finished Pure Home Reserve with copper pipework on a brick home in Hinchinbrook" width="480" height="684" loading="lazy" decoding="async" style="--op:50% 50%"></li>
+<li class="so-gal-t so-gal-g so-rv" style="--d:.1s"><img src="/media/summer-offer-2026/gal-gymea-hedge-280.webp" srcset="/media/summer-offer-2026/gal-gymea-hedge-280.webp 280w, /media/summer-offer-2026/gal-gymea-hedge-480.webp 480w" sizes="(max-width:599px) 30vw, (max-width:1199px) 15vw, 170px" alt="A finished Pure Home Reserve in front of a green hedge at a home in Gymea" width="480" height="684" loading="lazy" decoding="async" style="--op:40% 60%"></li>
+<li class="so-gal-t so-gal-k so-rv"><img src="/media/summer-offer-2026/gal-garden-post-400.webp" srcset="/media/summer-offer-2026/gal-garden-post-400.webp 400w, /media/summer-offer-2026/gal-garden-post-720.webp 720w" sizes="(max-width:599px) 46vw, (max-width:1199px) 23vw, 260px" alt="A finished Pure Home Reserve on a post in a front garden beside a hedge" width="720" height="554" loading="lazy" decoding="async" style="--op:40% 70%"></li>
+<li class="so-gal-t so-gal-l so-rv" style="--d:.05s"><img src="/media/summer-offer-2026/gal-kingsgrove-housings-400.webp" srcset="/media/summer-offer-2026/gal-kingsgrove-housings-400.webp 400w, /media/summer-offer-2026/gal-kingsgrove-housings-720.webp 720w" sizes="(max-width:599px) 46vw, (max-width:1199px) 23vw, 260px" alt="Close view of the three cartridge housings inside a Pure Home Reserve in Kingsgrove" width="720" height="551" loading="lazy" decoding="async" style="--op:50% 50%"></li>
+<li class="so-gal-t so-gal-j so-rv" style="--d:.1s"><img src="/media/summer-offer-2026/gal-concord-open-400.webp" srcset="/media/summer-offer-2026/gal-concord-open-400.webp 400w, /media/summer-offer-2026/gal-concord-open-720.webp 720w" sizes="(max-width:599px) 46vw, (max-width:1199px) 23vw, 260px" alt="A Pure Home Reserve with its front panel off beside the garden of a home in Concord" width="720" height="928" loading="lazy" decoding="async" style="--op:45% 60%"></li>
+<li class="so-gal-t so-gal-d so-rv"><img src="/media/summer-offer-2026/gal-hinchinbrook-side-280.webp" srcset="/media/summer-offer-2026/gal-hinchinbrook-side-280.webp 280w, /media/summer-offer-2026/gal-hinchinbrook-side-480.webp 480w" sizes="(max-width:599px) 30vw, (max-width:1199px) 15vw, 170px" alt="A finished Pure Home Reserve with neat copper pipework on a brick wall at a second home in Hinchinbrook" width="480" height="688" loading="lazy" decoding="async" style="--op:50% 50%"></li>
+<li class="so-gal-t so-gal-m so-rv" style="--d:.05s"><img src="/media/summer-offer-2026/gal-garden-open-280.webp" srcset="/media/summer-offer-2026/gal-garden-open-280.webp 280w, /media/summer-offer-2026/gal-garden-open-480.webp 480w" sizes="(max-width:599px) 30vw, (max-width:1199px) 15vw, 170px" alt="A Pure Home Reserve with its front panel off, showing the three cartridge housings and the copper pipe into it" width="480" height="686" loading="lazy" decoding="async" style="--op:50% 40%"></li>
+<li class="so-gal-t so-gal-n so-rv" style="--d:.1s"><img src="/media/summer-offer-2026/gal-greystanes-fence-280.webp" srcset="/media/summer-offer-2026/gal-greystanes-fence-280.webp 280w, /media/summer-offer-2026/gal-greystanes-fence-480.webp 480w" sizes="(max-width:599px) 30vw, (max-width:1199px) 15vw, 170px" alt="A finished Pure Home Reserve on a white picket fence at a home in Greystanes" width="480" height="686" loading="lazy" decoding="async" style="--op:50% 50%"></li>
 </ul>
+<ul class="so-gal-subs so-rv" aria-label="Suburbs in these photos"><li><i class="so-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#so-i-pin"/></svg></i>Drummoyne</li><li><i class="so-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#so-i-pin"/></svg></i>Concord</li><li><i class="so-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#so-i-pin"/></svg></i>Kingsgrove</li><li><i class="so-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#so-i-pin"/></svg></i>Gymea</li><li><i class="so-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#so-i-pin"/></svg></i>Greystanes</li><li><i class="so-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#so-i-pin"/></svg></i>Hinchinbrook</li></ul>
+</div>
+</div>
+</section>
+<section class="so-sec so-rvw-sec" id="reviews" aria-label="Google reviews">
+<div class="so-w">
+<p class="so-rvw-head so-rv"><a class="so-rvw-score" href="/reviews-testimonials"><span class="so-rvw-stars" role="img" aria-label="Rated 5 out of 5"></span><b>5.0</b><span>from 36 Google reviews</span><i aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h9.5M8.5 3.5 13 8l-4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></i></a></p>
+</div>
+<div class="so-rvw-vp so-rv" role="group" aria-label="Google reviews in our customers&rsquo; own words. The row moves on its own and stops while you are on it." tabindex="0">
+<div class="so-rvw-track">
+<ul class="so-rvw-list"><li class="so-rvw-card"><span class="so-rvw-stars" role="img" aria-label="Rated 5 out of 5"></span><blockquote class="so-rvw-q"><p>Installed a full home filtration system with Kayla and Jean Paul. Amazing team. Very knowledgeable. I booked my order late evening and they scheduled delivery and installation at 8.30 am next day.<span class="so-rvw-more" aria-hidden="true">&hellip;</span></p></blockquote><p class="so-rvw-who"><b>Abhishek P.</b><span>Google review, <time datetime="2026-12-01">December 2026</time></span></p></li><li class="so-rvw-card"><span class="so-rvw-stars" role="img" aria-label="Rated 5 out of 5"></span><blockquote class="so-rvw-q"><p>Great service and quick and easy install. My Water tastes great now!!</p></blockquote><p class="so-rvw-who"><b>Dylan C.</b><span>Google review, <time datetime="2026-10-26">October 2026</time></span></p></li><li class="so-rvw-card"><span class="so-rvw-stars" role="img" aria-label="Rated 5 out of 5"></span><blockquote class="so-rvw-q"><p>Excellent service and outstanding quality! Filters for You provided a fantastic experience from start to finish. The team was professional, knowledgeable, friendly and genuinely helpful.<span class="so-rvw-more" aria-hidden="true">&hellip;</span></p></blockquote><p class="so-rvw-who"><b>Mani T.</b><span>Google review, <time datetime="2026-11-03">November 2026</time></span></p></li><li class="so-rvw-card"><span class="so-rvw-stars" role="img" aria-label="Rated 5 out of 5"></span><blockquote class="so-rvw-q"><p>Such a great team. JP and Kayla are fantastic. Would highly recommend</p></blockquote><p class="so-rvw-who"><b>Justin M.</b><span>Google review, <time datetime="2026-10-09">October 2026</time></span></p></li><li class="so-rvw-card"><span class="so-rvw-stars" role="img" aria-label="Rated 5 out of 5"></span><blockquote class="so-rvw-q"><p>Very professional and knowledgeable - went above and beyond to ensure we were happy with the service. Highly recommend Jean Paul &amp; Kayla if you’re looking for water filters tailored to your home and needs</p></blockquote><p class="so-rvw-who"><b>Clare Y.</b><span>Google review, <time datetime="2026-09-02">September 2026</time></span></p></li><li class="so-rvw-card"><span class="so-rvw-stars" role="img" aria-label="Rated 5 out of 5"></span><blockquote class="so-rvw-q"><p>Absolutely fantastic experience!<br>We recently had an RO water system installed and I couldn't be happier.<span class="so-rvw-more" aria-hidden="true">&hellip;</span></p></blockquote><p class="so-rvw-who"><b>Georgia</b><span>Google review, <time datetime="2026-08-27">August 2026</time></span></p></li><li class="so-rvw-card"><span class="so-rvw-stars" role="img" aria-label="Rated 5 out of 5"></span><blockquote class="so-rvw-q"><p>Great service and great prices. Highly recommend!</p></blockquote><p class="so-rvw-who"><b>Anthony</b><span>Google review, <time datetime="2026-09-01">September 2026</time></span></p></li><li class="so-rvw-card"><span class="so-rvw-stars" role="img" aria-label="Rated 5 out of 5"></span><blockquote class="so-rvw-q"><p>I was deciding on which company to use for my reverse osmosis water filter for some time. I couldn’t have been happier, I definitely chose the best! John Paul was outstanding.<span class="so-rvw-more" aria-hidden="true">&hellip;</span></p></blockquote><p class="so-rvw-who"><b>Darina H.</b><span>Google review, <time datetime="2026-09-01">September 2026</time></span></p></li><li class="so-rvw-card"><span class="so-rvw-stars" role="img" aria-label="Rated 5 out of 5"></span><blockquote class="so-rvw-q"><p>Absolutely brilliant service. Everything was handled quickly and efficiently, and the guy who helped me was genuinely lovely — friendly, professional, and made the whole experience a pleasure. Would highly recommend.</p></blockquote><p class="so-rvw-who"><b>Jacinda G.</b><span>Google review, <time datetime="2026-08-14">August 2026</time></span></p></li><li class="so-rvw-card"><span class="so-rvw-stars" role="img" aria-label="Rated 5 out of 5"></span><blockquote class="so-rvw-q"><p>Exceptional quality of work and product</p></blockquote><p class="so-rvw-who"><b>sudhish M.</b><span>Google review, <time datetime="2026-09-02">September 2026</time></span></p></li><li class="so-rvw-card"><span class="so-rvw-stars" role="img" aria-label="Rated 5 out of 5"></span><blockquote class="so-rvw-q"><p>We recently had a five-stage alkaline water filtration system installed by Filters For You in the back staff room at Haus of Omorfia, and the entire experience was exceptional from start to finish.<span class="so-rvw-more" aria-hidden="true">&hellip;</span></p></blockquote><p class="so-rvw-who"><b>Katerina K.</b><span>Google review, <time datetime="2026-07-19">July 2026</time></span></p></li><li class="so-rvw-card"><span class="so-rvw-stars" role="img" aria-label="Rated 5 out of 5"></span><blockquote class="so-rvw-q"><p>From start to finish the interaction, communication and experience was positive, fast and comprehensive.<span class="so-rvw-more" aria-hidden="true">&hellip;</span></p></blockquote><p class="so-rvw-who"><b>Scott P.</b><span>Google review, <time datetime="2026-07-14">July 2026</time></span></p></li><li class="so-rvw-card"><span class="so-rvw-stars" role="img" aria-label="Rated 5 out of 5"></span><blockquote class="so-rvw-q"><p>Had Jean install a 7 Stage Reverse Osmisis system and a new faucet. Great to deal with, quality work. Highly recommend.</p></blockquote><p class="so-rvw-who"><b>Jye O.</b><span>Google review, <time datetime="2026-07-13">July 2026</time></span></p></li><li class="so-rvw-card"><span class="so-rvw-stars" role="img" aria-label="Rated 5 out of 5"></span><blockquote class="so-rvw-q"><p>Very accommodating in terms of scheduling &amp; options of systems available.<span class="so-rvw-more" aria-hidden="true">&hellip;</span></p></blockquote><p class="so-rvw-who"><b>Francesca Y.</b><span>Google review, <time datetime="2026-08-03">August 2026</time></span></p></li><li class="so-rvw-card"><span class="so-rvw-stars" role="img" aria-label="Rated 5 out of 5"></span><blockquote class="so-rvw-q"><p>Extremely knowledgeable and professional service. With an easy installation and complete satisfaction with the product supplied.<span class="so-rvw-more" aria-hidden="true">&hellip;</span></p></blockquote><p class="so-rvw-who"><b>Brendan T.</b><span>Google review, <time datetime="2026-07-13">July 2026</time></span></p></li><li class="so-rvw-card"><span class="so-rvw-stars" role="img" aria-label="Rated 5 out of 5"></span><blockquote class="so-rvw-q"><p>Great service by Jean Paul, very knowledgeable and great communication. I recommend his services</p></blockquote><p class="so-rvw-who"><b>Ib I.</b><span>Google review, <time datetime="2026-06-12">June 2026</time></span></p></li><li class="so-rvw-card"><span class="so-rvw-stars" role="img" aria-label="Rated 5 out of 5"></span><blockquote class="so-rvw-q"><p>Had a wonderful installation experience with Filters For You with our reverse osmosis under bench water filter.<span class="so-rvw-more" aria-hidden="true">&hellip;</span></p></blockquote><p class="so-rvw-who"><b>Rachel C.</b><span>Google review, <time datetime="2026-06-12">June 2026</time></span></p></li><li class="so-rvw-card"><span class="so-rvw-stars" role="img" aria-label="Rated 5 out of 5"></span><blockquote class="so-rvw-q"><p>Great experience! Love the 7-stage water filter.<span class="so-rvw-more" aria-hidden="true">&hellip;</span></p></blockquote><p class="so-rvw-who"><b>Sergio Z.</b><span>Google review, <time datetime="2026-06-23">June 2026</time></span></p></li><li class="so-rvw-card"><span class="so-rvw-stars" role="img" aria-label="Rated 5 out of 5"></span><blockquote class="so-rvw-q"><p>Fantastic home filters. Clean and easy to deal with.<br>Highly recommend</p></blockquote><p class="so-rvw-who"><b>Buildana A.</b><span>Google review, <time datetime="2026-05-18">May 2026</time></span></p></li><li class="so-rvw-card"><span class="so-rvw-stars" role="img" aria-label="Rated 5 out of 5"></span><blockquote class="so-rvw-q"><p>Wow what difference! Honestly amazing service from Jean-Paul. We got the 5 stage reverse osmosis system and you can never go back to drinking normal tap water after having this system installed.<span class="so-rvw-more" aria-hidden="true">&hellip;</span></p></blockquote><p class="so-rvw-who"><b>Jade D.</b><span>Google review, <time datetime="2026-05-04">May 2026</time></span></p></li><li class="so-rvw-card"><span class="so-rvw-stars" role="img" aria-label="Rated 5 out of 5"></span><blockquote class="so-rvw-q"><p>We had Jean-Paul install our smart reverse osmosis system and he has done a wonderful job. He was very kind and treated everything so professional. Our water quality is absolutely great!<span class="so-rvw-more" aria-hidden="true">&hellip;</span></p></blockquote><p class="so-rvw-who"><b>Irene</b><span>Google review, <time datetime="2026-04-12">April 2026</time></span></p></li><li class="so-rvw-card"><span class="so-rvw-stars" role="img" aria-label="Rated 5 out of 5"></span><blockquote class="so-rvw-q"><p>Great job from Jean-Paul installing our 7 stage reverse osmosis. Very happy with the install.</p></blockquote><p class="so-rvw-who"><b>Yous</b><span>Google review, <time datetime="2026-04-10">April 2026</time></span></p></li><li class="so-rvw-card"><span class="so-rvw-stars" role="img" aria-label="Rated 5 out of 5"></span><blockquote class="so-rvw-q"><p>Very pleased with Jean-Paul after installing our 5 stage reverse osmosis system. He explained how the smart system worked and guided us through everything we need to know about replacing the filters ourselves.<span class="so-rvw-more" aria-hidden="true">&hellip;</span></p></blockquote><p class="so-rvw-who"><b>Skorin</b><span>Google review, <time datetime="2026-04-10">April 2026</time></span></p></li><li class="so-rvw-card"><span class="so-rvw-stars" role="img" aria-label="Rated 5 out of 5"></span><blockquote class="so-rvw-q"><p>We recently had Jean Paul from Filters for You come out to install a water filter for us and he was absolutely lovely to deal with. He arrived on time, worked neatly and made the whole process very simple.<span class="so-rvw-more" aria-hidden="true">&hellip;</span></p></blockquote><p class="so-rvw-who"><b>Elly B.</b><span>Google review, <time datetime="2026-03-03">March 2026</time></span></p></li></ul>
+<ul class="so-rvw-list so-rvw-twin" aria-hidden="true"><li class="so-rvw-card"><span class="so-rvw-stars" role="img" aria-label="Rated 5 out of 5"></span><blockquote class="so-rvw-q"><p>Installed a full home filtration system with Kayla and Jean Paul. Amazing team. Very knowledgeable. I booked my order late evening and they scheduled delivery and installation at 8.30 am next day.<span class="so-rvw-more" aria-hidden="true">&hellip;</span></p></blockquote><p class="so-rvw-who"><b>Abhishek P.</b><span>Google review, <time datetime="2026-12-01">December 2026</time></span></p></li><li class="so-rvw-card"><span class="so-rvw-stars" role="img" aria-label="Rated 5 out of 5"></span><blockquote class="so-rvw-q"><p>Great service and quick and easy install. My Water tastes great now!!</p></blockquote><p class="so-rvw-who"><b>Dylan C.</b><span>Google review, <time datetime="2026-10-26">October 2026</time></span></p></li><li class="so-rvw-card"><span class="so-rvw-stars" role="img" aria-label="Rated 5 out of 5"></span><blockquote class="so-rvw-q"><p>Excellent service and outstanding quality! Filters for You provided a fantastic experience from start to finish. The team was professional, knowledgeable, friendly and genuinely helpful.<span class="so-rvw-more" aria-hidden="true">&hellip;</span></p></blockquote><p class="so-rvw-who"><b>Mani T.</b><span>Google review, <time datetime="2026-11-03">November 2026</time></span></p></li><li class="so-rvw-card"><span class="so-rvw-stars" role="img" aria-label="Rated 5 out of 5"></span><blockquote class="so-rvw-q"><p>Such a great team. JP and Kayla are fantastic. Would highly recommend</p></blockquote><p class="so-rvw-who"><b>Justin M.</b><span>Google review, <time datetime="2026-10-09">October 2026</time></span></p></li><li class="so-rvw-card"><span class="so-rvw-stars" role="img" aria-label="Rated 5 out of 5"></span><blockquote class="so-rvw-q"><p>Very professional and knowledgeable - went above and beyond to ensure we were happy with the service. Highly recommend Jean Paul &amp; Kayla if you’re looking for water filters tailored to your home and needs</p></blockquote><p class="so-rvw-who"><b>Clare Y.</b><span>Google review, <time datetime="2026-09-02">September 2026</time></span></p></li><li class="so-rvw-card"><span class="so-rvw-stars" role="img" aria-label="Rated 5 out of 5"></span><blockquote class="so-rvw-q"><p>Absolutely fantastic experience!<br>We recently had an RO water system installed and I couldn't be happier.<span class="so-rvw-more" aria-hidden="true">&hellip;</span></p></blockquote><p class="so-rvw-who"><b>Georgia</b><span>Google review, <time datetime="2026-08-27">August 2026</time></span></p></li><li class="so-rvw-card"><span class="so-rvw-stars" role="img" aria-label="Rated 5 out of 5"></span><blockquote class="so-rvw-q"><p>Great service and great prices. Highly recommend!</p></blockquote><p class="so-rvw-who"><b>Anthony</b><span>Google review, <time datetime="2026-09-01">September 2026</time></span></p></li><li class="so-rvw-card"><span class="so-rvw-stars" role="img" aria-label="Rated 5 out of 5"></span><blockquote class="so-rvw-q"><p>I was deciding on which company to use for my reverse osmosis water filter for some time. I couldn’t have been happier, I definitely chose the best! John Paul was outstanding.<span class="so-rvw-more" aria-hidden="true">&hellip;</span></p></blockquote><p class="so-rvw-who"><b>Darina H.</b><span>Google review, <time datetime="2026-09-01">September 2026</time></span></p></li><li class="so-rvw-card"><span class="so-rvw-stars" role="img" aria-label="Rated 5 out of 5"></span><blockquote class="so-rvw-q"><p>Absolutely brilliant service. Everything was handled quickly and efficiently, and the guy who helped me was genuinely lovely — friendly, professional, and made the whole experience a pleasure. Would highly recommend.</p></blockquote><p class="so-rvw-who"><b>Jacinda G.</b><span>Google review, <time datetime="2026-08-14">August 2026</time></span></p></li><li class="so-rvw-card"><span class="so-rvw-stars" role="img" aria-label="Rated 5 out of 5"></span><blockquote class="so-rvw-q"><p>Exceptional quality of work and product</p></blockquote><p class="so-rvw-who"><b>sudhish M.</b><span>Google review, <time datetime="2026-09-02">September 2026</time></span></p></li><li class="so-rvw-card"><span class="so-rvw-stars" role="img" aria-label="Rated 5 out of 5"></span><blockquote class="so-rvw-q"><p>We recently had a five-stage alkaline water filtration system installed by Filters For You in the back staff room at Haus of Omorfia, and the entire experience was exceptional from start to finish.<span class="so-rvw-more" aria-hidden="true">&hellip;</span></p></blockquote><p class="so-rvw-who"><b>Katerina K.</b><span>Google review, <time datetime="2026-07-19">July 2026</time></span></p></li><li class="so-rvw-card"><span class="so-rvw-stars" role="img" aria-label="Rated 5 out of 5"></span><blockquote class="so-rvw-q"><p>From start to finish the interaction, communication and experience was positive, fast and comprehensive.<span class="so-rvw-more" aria-hidden="true">&hellip;</span></p></blockquote><p class="so-rvw-who"><b>Scott P.</b><span>Google review, <time datetime="2026-07-14">July 2026</time></span></p></li><li class="so-rvw-card"><span class="so-rvw-stars" role="img" aria-label="Rated 5 out of 5"></span><blockquote class="so-rvw-q"><p>Had Jean install a 7 Stage Reverse Osmisis system and a new faucet. Great to deal with, quality work. Highly recommend.</p></blockquote><p class="so-rvw-who"><b>Jye O.</b><span>Google review, <time datetime="2026-07-13">July 2026</time></span></p></li><li class="so-rvw-card"><span class="so-rvw-stars" role="img" aria-label="Rated 5 out of 5"></span><blockquote class="so-rvw-q"><p>Very accommodating in terms of scheduling &amp; options of systems available.<span class="so-rvw-more" aria-hidden="true">&hellip;</span></p></blockquote><p class="so-rvw-who"><b>Francesca Y.</b><span>Google review, <time datetime="2026-08-03">August 2026</time></span></p></li><li class="so-rvw-card"><span class="so-rvw-stars" role="img" aria-label="Rated 5 out of 5"></span><blockquote class="so-rvw-q"><p>Extremely knowledgeable and professional service. With an easy installation and complete satisfaction with the product supplied.<span class="so-rvw-more" aria-hidden="true">&hellip;</span></p></blockquote><p class="so-rvw-who"><b>Brendan T.</b><span>Google review, <time datetime="2026-07-13">July 2026</time></span></p></li><li class="so-rvw-card"><span class="so-rvw-stars" role="img" aria-label="Rated 5 out of 5"></span><blockquote class="so-rvw-q"><p>Great service by Jean Paul, very knowledgeable and great communication. I recommend his services</p></blockquote><p class="so-rvw-who"><b>Ib I.</b><span>Google review, <time datetime="2026-06-12">June 2026</time></span></p></li><li class="so-rvw-card"><span class="so-rvw-stars" role="img" aria-label="Rated 5 out of 5"></span><blockquote class="so-rvw-q"><p>Had a wonderful installation experience with Filters For You with our reverse osmosis under bench water filter.<span class="so-rvw-more" aria-hidden="true">&hellip;</span></p></blockquote><p class="so-rvw-who"><b>Rachel C.</b><span>Google review, <time datetime="2026-06-12">June 2026</time></span></p></li><li class="so-rvw-card"><span class="so-rvw-stars" role="img" aria-label="Rated 5 out of 5"></span><blockquote class="so-rvw-q"><p>Great experience! Love the 7-stage water filter.<span class="so-rvw-more" aria-hidden="true">&hellip;</span></p></blockquote><p class="so-rvw-who"><b>Sergio Z.</b><span>Google review, <time datetime="2026-06-23">June 2026</time></span></p></li><li class="so-rvw-card"><span class="so-rvw-stars" role="img" aria-label="Rated 5 out of 5"></span><blockquote class="so-rvw-q"><p>Fantastic home filters. Clean and easy to deal with.<br>Highly recommend</p></blockquote><p class="so-rvw-who"><b>Buildana A.</b><span>Google review, <time datetime="2026-05-18">May 2026</time></span></p></li><li class="so-rvw-card"><span class="so-rvw-stars" role="img" aria-label="Rated 5 out of 5"></span><blockquote class="so-rvw-q"><p>Wow what difference! Honestly amazing service from Jean-Paul. We got the 5 stage reverse osmosis system and you can never go back to drinking normal tap water after having this system installed.<span class="so-rvw-more" aria-hidden="true">&hellip;</span></p></blockquote><p class="so-rvw-who"><b>Jade D.</b><span>Google review, <time datetime="2026-05-04">May 2026</time></span></p></li><li class="so-rvw-card"><span class="so-rvw-stars" role="img" aria-label="Rated 5 out of 5"></span><blockquote class="so-rvw-q"><p>We had Jean-Paul install our smart reverse osmosis system and he has done a wonderful job. He was very kind and treated everything so professional. Our water quality is absolutely great!<span class="so-rvw-more" aria-hidden="true">&hellip;</span></p></blockquote><p class="so-rvw-who"><b>Irene</b><span>Google review, <time datetime="2026-04-12">April 2026</time></span></p></li><li class="so-rvw-card"><span class="so-rvw-stars" role="img" aria-label="Rated 5 out of 5"></span><blockquote class="so-rvw-q"><p>Great job from Jean-Paul installing our 7 stage reverse osmosis. Very happy with the install.</p></blockquote><p class="so-rvw-who"><b>Yous</b><span>Google review, <time datetime="2026-04-10">April 2026</time></span></p></li><li class="so-rvw-card"><span class="so-rvw-stars" role="img" aria-label="Rated 5 out of 5"></span><blockquote class="so-rvw-q"><p>Very pleased with Jean-Paul after installing our 5 stage reverse osmosis system. He explained how the smart system worked and guided us through everything we need to know about replacing the filters ourselves.<span class="so-rvw-more" aria-hidden="true">&hellip;</span></p></blockquote><p class="so-rvw-who"><b>Skorin</b><span>Google review, <time datetime="2026-04-10">April 2026</time></span></p></li><li class="so-rvw-card"><span class="so-rvw-stars" role="img" aria-label="Rated 5 out of 5"></span><blockquote class="so-rvw-q"><p>We recently had Jean Paul from Filters for You come out to install a water filter for us and he was absolutely lovely to deal with. He arrived on time, worked neatly and made the whole process very simple.<span class="so-rvw-more" aria-hidden="true">&hellip;</span></p></blockquote><p class="so-rvw-who"><b>Elly B.</b><span>Google review, <time datetime="2026-03-03">March 2026</time></span></p></li></ul>
+</div>
+</div>
+</section>
+<section class="so-sec so-sys-sec" id="system" aria-label="The Pure Home Reserve system">
+<div class="so-w">
+<div class="so-sys">
+<p class="so-k so-rv">The cabinet</p>
+<h2 class="so-h2 so-sys-h so-rv" id="so-sys-h">Built to a higher standard.</h2>
+<div class="so-sys-main so-rv">
+<div class="so-sys-l">
+<figure class="so-sys-fig">
+<img class="so-sys-img" src="/media/products/photos/reserve-colours/dover-white.webp" alt="The Pure Home Reserve, a white stainless steel cabinet with a rounded hood, a key lock front panel and a brass inlet on its side" width="1200" height="896" loading="lazy" decoding="async">
+<svg viewBox="0 0 1200 896" preserveAspectRatio="none" aria-hidden="true"><line x1="534" y1="167" x2="212" y2="108"/><line x1="795" y1="249" x2="1012" y2="180"/><line x1="372" y1="462" x2="165" y2="392"/><line x1="587" y1="638" x2="341" y2="555"/><line x1="750" y1="819" x2="1004" y2="792"/></svg>
+<span class="so-sys-in"><img src="/media/summer-offer-2026/sys-inside-280.webp" srcset="/media/summer-offer-2026/sys-inside-280.webp 280w, /media/summer-offer-2026/sys-inside-480.webp 480w" sizes="(max-width:599px) 24vw, (max-width:899px) 22vw, 150px" alt="Inside an open Pure Home Reserve, three full size black filter housings side by side" width="480" height="480" loading="lazy" decoding="async"><em>Inside</em></span>
+<span class="so-sys-pins" aria-hidden="true"><i class="so-sys-dot" style="--x:46.67%;--y:19.20%"></i><i class="so-sys-dot" style="--x:64.17%;--y:28.68%"></i><i class="so-sys-dot" style="--x:33.08%;--y:52.46%"></i><i class="so-sys-dot" style="--x:51.00%;--y:72.10%"></i><i class="so-sys-dot" style="--x:60.33%;--y:91.74%"></i><i class="so-sys-pin" style="--x:17.67%;--y:12.05%">1</i><i class="so-sys-pin" style="--x:84.33%;--y:20.09%">2</i><i class="so-sys-pin" style="--x:13.75%;--y:43.75%">3</i><i class="so-sys-pin" style="--x:28.42%;--y:61.94%">4</i><i class="so-sys-pin" style="--x:83.67%;--y:88.39%">5</i></span>
+</figure>
+<div class="so-sys-col">
+<p class="so-sys-n"><b>22</b><span>colours</span></p>
+<p class="so-sys-p">Matched to COLORBOND&reg;. Custom colours on&nbsp;request.</p>
+<ul class="so-sys-sw" role="img" aria-label="The 22 cabinet colours: Dover White, Surfmist, Southerly, Shale Grey, Evening Haze, Classic Cream, Paperbark, Dune, Bluegum, Windspray, Wallaby, Gully, Pale Eucalypt, Jasper, Basalt, Woodland Grey, Cottage Green, Manor Red, Deep Ocean, Ironstone, Monument, Night Sky"><li style="--c:#F4F3EE"></li><li style="--c:#E4E2D5"></li><li style="--c:#D2D1CB"></li><li style="--c:#BDBFBA"></li><li style="--c:#C5C2AA"></li><li style="--c:#E9DCB8"></li><li style="--c:#CABFA4"></li><li style="--c:#B1ADA3"></li><li style="--c:#969799"></li><li style="--c:#888B8A"></li><li style="--c:#7F7C78"></li><li style="--c:#857E73"></li><li style="--c:#7C846A"></li><li style="--c:#6C6153"></li><li style="--c:#6D6C6E"></li><li style="--c:#4B4C46"></li><li style="--c:#304C3C"></li><li style="--c:#5E1D0E"></li><li style="--c:#364152"></li><li style="--c:#3E434C"></li><li style="--c:#323233"></li><li style="--c:#000000"></li></ul>
+</div>
+</div>
+<div class="so-sys-r">
+<ol class="so-sys-key" aria-label="What the cabinet is made of"><li><i>1</i><span><b>35 kg of stainless steel</b><span>Corrosion resistant, with a UV&nbsp;stable powder&nbsp;coat.</span></span></li><li><i>2</i><span><b>Lead free brass</b><span>25&nbsp;mm inlet and outlet.</span></span></li><li><i>3</i><span><b>Key lock front panel</b><span>Keeps the cabinet closed and&nbsp;secure.</span></span></li><li><i>4</i><span><b>A gauge on every stage</b><span>Three full size stages&nbsp;inside.</span></span></li><li><i>5</i><span><b>Freestanding, wall or frame mount</b><span>Pre-assembled, fitted at your&nbsp;mains.</span></span></li></ol>
+<div class="so-sys-size">
+<div class="so-sys-t">
+<p class="so-sys-n"><b>20</b><span>inch cartridges</span></p>
+<p class="so-sys-p">Full size 20&nbsp;&times;&nbsp;4.5&nbsp;inch. Full flow and high&nbsp;capacity.</p>
+</div>
+<div class="so-sys-cmp" role="img" aria-label="Drawn to scale: a Pure Home Reserve cartridge, 20 inch tall, beside a 10 inch cartridge of the same width, half its height">
+<span class="so-sys-c so-sys-c-a"><i></i><em>Ours<br>20&nbsp;inch</em></span>
+<span class="so-sys-c so-sys-c-b"><i></i><em>Some systems<br>10&nbsp;inch</em></span>
+</div>
+</div>
+</div>
+</div>
+<p class="so-fine so-sys-fine">Cabinet specifications as published by the manufacturer. Colours shown are a guide. COLORBOND&reg; and the colour names are registered trade marks of BlueScope Steel&nbsp;Limited.</p>
 </div>
 <h3 class="so-sub so-cuts-h so-rv">9 stages of filtration, inside 3 cartridges.</h3>
 <ol class="so-cuts" aria-label="The three cartridges, cut open">
@@ -1326,9 +1680,15 @@ main:has(> .pgtop){padding-top:0}
 <p class="so-lic so-rv"><i class="so-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#so-i-shield"/></svg></i><span>Installed at your mains by a licensed plumber. Lic. 461511C.</span></p>
 <p class="so-fine">Filtration performance as published by the manufacturer. The cut open pictures are illustrations, not to scale.</p>
 </div>
-<div class="so-band so-rv" id="cartridges">
-<span class="so-band-pic"><span class="so-circ"><img class="so-c3" src="/media/summer-offer-2026/carts-trio-s.webp" alt="The three Pure Home Reserve cartridges" width="190" height="245" loading="lazy" decoding="async"></span><span class="so-free" aria-hidden="true"><svg viewBox="0 0 300 300"><use href="#so-scal"/></svg><b>FREE</b></span></span>
-<div class="so-band-t"><h3>Next year&rsquo;s cartridges are free too.</h3><p>They&rsquo;re changed once a year. Your first full set is on&nbsp;us.</p><span class="so-val"><small>VALUED AT</small><b>$390</b></span></div>
+<div class="so-keep so-rv" id="cartridges">
+<p class="so-keep-free"><span class="so-tag">FREE</span><span>Next year&rsquo;s cartridges are on us, valued at&nbsp;<b>$390</b>.</span></p>
+<h3 class="so-keep-h">After that, three ways to look after your Reserve each&nbsp;year.</h3>
+<ul class="so-keep-list">
+<li class="so-keep-top"><img src="/media/home-guide/ffl-medallion-256.webp" alt="" width="256" height="256" loading="lazy" decoding="async"><div><b>Filtered for Life</b><span>We service it every year. If it ever fails, you pay $0 while you stay on the plan.</span></div><em>$700<small>a year</small></em></li>
+<li><div><b>Professional yearly service</b><span>We come out and change the cartridges.</span></div><em>$550<small>a year</small></em></li>
+<li><div><b>DIY kit</b><span>We post the cartridges and you change them.</span></div><em>$390<small>a year</small></em></li>
+</ul>
+<p class="so-fine so-keep-fine">You choose at your first yearly service. Prices include GST. <a href="/filtered-for-life">See the Filtered for Life plan</a></p>
 </div>
 </div>
 </section>
@@ -1346,14 +1706,6 @@ main:has(> .pgtop){padding-top:0}
 <span class="so-photo-chip">Rooms up to <b>25 m&sup2;</b></span>
 <span class="so-val"><small>VALUED AT</small><b>$1,010</b></span>
 </figure>
-<h3 class="so-sub so-rv">Three filters, one after the other.</h3>
-<ol class="so-filters">
-<li class="so-filter"><span class="so-filter-pic"><img src="/media/summer-offer-2026/e8-filter-pre.webp" alt="White pre filter sleeve from the INOVA AirClean E8" width="224" height="252" loading="lazy" decoding="async"><b aria-hidden="true">1</b></span><div><h4>Pre filter</h4><p>Catches the bigger dust first.</p><p class="so-filter-r"><b>$25</b> to replace. Change it every 6&nbsp;months.</p></div></li>
-<li class="so-filter"><span class="so-filter-pic"><img src="/media/summer-offer-2026/e8-filter-hepa.webp" alt="H13 medical grade HEPA filter from the INOVA AirClean E8" width="254" height="252" loading="lazy" decoding="async"><b aria-hidden="true">2</b></span><div><h4>Medical grade HEPA</h4><p>H13 grade. The kind of filter hospitals use.</p><p class="so-filter-r"><b>$195</b> to replace. Lasts up to 5&nbsp;years.</p></div></li>
-<li class="so-filter"><span class="so-filter-pic"><img src="/media/summer-offer-2026/e8-filter-carbon.webp" alt="Activated carbon filter from the INOVA AirClean E8" width="206" height="245" loading="lazy" decoding="async"><b aria-hidden="true">3</b></span><div><h4>Activated carbon</h4><p>2.5 kg of coconut shell carbon, for smells and chemical fumes.</p><p class="so-filter-r"><b>$130</b> to replace. Lasts 3 to 5&nbsp;years.</p></div></li>
-</ol>
-<p class="so-filter-set so-rv"><span><b>$325</b> for the full set of three.</span><span><b>$50</b> for a 2 pack of pre filters.</span></p>
-<p class="so-fine so-filter-fine">Replacement filter prices include GST.</p>
 <div class="so-fig so-rv"><b class="so-count" data-so-count="99.97">99.97<small>%</small></b><p>The HEPA filter is certified to catch 99.97% of particles at 0.3 microns.</p></div>
 <ul class="so-list so-rv">
 <li><i class="so-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#so-i-tick"/></svg></i><div>Rooms up to 25 m&sup2;<span>A bedroom or a small office.</span></div></li>
@@ -1362,33 +1714,30 @@ main:has(> .pgtop){padding-top:0}
 <li><i class="so-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#so-i-tick"/></svg></i><div>Australian made<span>With an all steel body.</span></div></li>
 <li><i class="so-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#so-i-tick"/></svg></i><div>Just plug it in<span>That&rsquo;s the whole install.</span></div></li>
 </ul>
+<details class="so-more so-rv">
+<summary><span><b>The three filters inside</b><small>What each one does and what it costs to replace</small></span><i aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><path d="M3.5 6 8 10.5 12.5 6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></i></summary>
+<div class="so-more-in">
+<ol class="so-filters">
+<li class="so-filter"><span class="so-filter-pic"><img src="/media/summer-offer-2026/e8-filter-pre.webp" alt="White pre filter sleeve from the INOVA AirClean E8" width="224" height="252" loading="lazy" decoding="async"><b aria-hidden="true">1</b></span><div><h4>Pre filter</h4><p>Catches the bigger dust first.</p><p class="so-filter-r"><b>$25</b> to replace. Change it every 6&nbsp;months.</p></div></li>
+<li class="so-filter"><span class="so-filter-pic"><img src="/media/summer-offer-2026/e8-filter-hepa.webp" alt="H13 medical grade HEPA filter from the INOVA AirClean E8" width="254" height="252" loading="lazy" decoding="async"><b aria-hidden="true">2</b></span><div><h4>Medical grade HEPA</h4><p>H13 grade. The kind of filter hospitals use.</p><p class="so-filter-r"><b>$195</b> to replace. Lasts up to 5&nbsp;years.</p></div></li>
+<li class="so-filter"><span class="so-filter-pic"><img src="/media/summer-offer-2026/e8-filter-carbon.webp" alt="Activated carbon filter from the INOVA AirClean E8" width="206" height="245" loading="lazy" decoding="async"><b aria-hidden="true">3</b></span><div><h4>Activated carbon</h4><p>2.5 kg of coconut shell carbon, for smells and chemical fumes.</p><p class="so-filter-r"><b>$130</b> to replace. Lasts 3 to 5&nbsp;years.</p></div></li>
+</ol>
+<p class="so-filter-set"><span><b>$325</b> for the full set of three.</span><span><b>$50</b> for a 2 pack of pre filters.</span></p>
+<p class="so-fine so-filter-fine">Replacement filter prices include GST.</p>
+</div>
+</details>
 </div>
 </div>
 </section>
 <section class="so-sec so-wty-sec so-scal" id="warranty" aria-labelledby="so-wty-h" style="--so-prev:#FFFEFC">
 <div class="so-w">
-<p class="so-k so-rv">Warranty and care</p>
+<p class="so-k so-rv">Warranty</p>
 <h2 class="so-h2 so-rv" id="so-wty-h">Covered for years.</h2>
 <ul class="so-wty">
 <li class="so-rv"><span class="so-seal " aria-hidden="true"><svg viewBox="0 0 300 300"><use href="#so-scal"/></svg><b><span>10</span><small>YEAR</small></b></span><div><h3>Pure Home Reserve</h3><p>10 year manufacturer warranty.</p></div></li>
 <li class="so-rv" style="--d:.08s"><span class="so-seal " aria-hidden="true"><svg viewBox="0 0 300 300"><use href="#so-scal"/></svg><b><span>5</span><small>YEAR</small></b></span><div><h3>Air purifier</h3><p>5 years parts and labour from the maker. 10 years on the steel housing.</p></div></li>
 <li class="so-rv" style="--d:.16s"><span class="so-seal so-seal-life" aria-hidden="true"><svg viewBox="0 0 300 300"><use href="#so-scal-y"/></svg><b><span>LIFE<br>TIME</span></b></span><div><h3>Lifetime warranty</h3><p>On your whole house system, for as long as you stay on the Filtered for Life plan.</p><a href="/lifetime-warranty">Read the warranty terms</a></div></li>
 </ul>
-<h3 class="so-sub so-care-h so-rv">Three ways to look after it each year.</h3>
-<div class="so-care">
-<div class="so-plan so-rv">
-<img class="so-plan-m" src="/media/home-guide/ffl-medallion-256.webp" alt="" width="256" height="256" loading="lazy" decoding="async">
-<div class="so-plan-t"><p class="so-plan-k">Our yearly care plan</p><h4>Filtered for Life</h4>
-<p class="so-plan-p">We service your system every year. If it ever fails, you pay $0 for parts, labour and the callout, for as long as you stay on the plan.</p></div>
-<p class="so-plan-f"><b>$700</b><small>a year</small><span>Lifetime warranty</span></p>
-<a class="so-plan-a" href="/filtered-for-life">See the plan<svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h9.5M8.500 3.500 13 8l-4.500 4.500" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-</div>
-<ul class="so-ways so-rv" style="--d:.08s">
-<li><div><b>Professional yearly service</b><span>We come out, change the cartridges and check your system.</span></div><em>$550<small>a year</small></em></li>
-<li><div><b>DIY kit</b><span>We post you the year&rsquo;s cartridges and you change them.</span></div><em>$390<small>a year</small></em></li>
-</ul>
-</div>
-<p class="so-fine so-care-fine">You choose at your first yearly service. Prices include GST.</p>
 </div>
 </section>
 <section class="so-sec so-claim so-scal" id="claim" aria-labelledby="so-claim-h">
@@ -1398,34 +1747,30 @@ main:has(> .pgtop){padding-top:0}
 <div class="so-claim-head">
 <p class="so-lockup"><span class="so-lock"><b>Summer</b><b>Offer</b></span></p>
 <h2 class="so-h2" id="so-claim-h">Claim your summer offer.</h2>
-<p class="so-lede">A few taps, then a person calls you to book your install.</p>
-</div>
-<div class="so-card" data-so-claim>
-<div class="so-prog" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
-<p class="so-stepno" aria-live="polite">Step <span data-so-stepno>1</span> of 4</p>
-<form novalidate action="https://formspree.io/f/mbdqdlve" method="POST">
-<input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" class="so-pot">
-<div class="so-body">
-<div class="so-step" data-step="0">
-<h3 class="so-q" tabindex="-1" data-q>Would you like to claim this offer?</h3>
+<p class="so-lede">Three quick taps. Then a person calls you to book your install.</p>
 <ul class="so-recap">
 <li><img src="/media/summer-offer-2026/reserve-cut.webp" alt="" width="468" height="741" loading="lazy" decoding="async">Whole house system</li>
 <li><img class="so-recap-w" src="/media/summer-offer-2026/e8-real-s.webp" alt="" width="354" height="494" loading="lazy" decoding="async">Air purifier<em class="so-tag">FREE</em></li>
 <li><img src="/media/summer-offer-2026/carts-trio-s.webp" alt="" width="190" height="245" loading="lazy" decoding="async">Next year&rsquo;s cartridges<em class="so-tag">FREE</em></li>
 </ul>
 <p class="so-recap-price"><b>$4,499</b> installed, or <b>$49</b> a week</p>
-<noscript><p class="so-qh">To claim by phone, call 0430 546 749.</p></noscript>
-<button class="btn" type="button" data-so-yes><i><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></i>Yes, claim my offer</button>
 </div>
-<div class="so-step" data-step="1" hidden>
+<div class="so-card" data-so-claim>
+<div class="so-prog" aria-hidden="true"><i class="on"></i><i></i><i></i></div>
+<p class="so-stepno" aria-live="polite">Step <span data-so-stepno>1</span> of 3</p>
+<form novalidate action="https://formspree.io/f/mbdqdlve" method="POST">
+<input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" class="so-pot">
+<div class="so-body">
+<div class="so-step" data-step="0">
 <h3 class="so-q" tabindex="-1" data-q>Do you own your home?</h3>
+<noscript><p class="so-qh">To claim by phone, call 0430 546 749.</p></noscript>
 <div class="so-opts"><button class="so-opt" type="button" data-pick="home" data-v="Own" aria-pressed="false"><span><b>Yes, I own it</b></span><i aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#so-i-tick"/></svg></i></button><button class="so-opt" type="button" data-pick="home" data-v="Renting" aria-pressed="false"><span><b>No, I&rsquo;m renting</b></span><i aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#so-i-tick"/></svg></i></button></div>
 </div>
-<div class="so-step" data-step="2" hidden>
+<div class="so-step" data-step="1" hidden>
 <h3 class="so-q" tabindex="-1" data-q>How would you like to pay?</h3>
 <div class="so-opts"><button class="so-opt" type="button" data-pick="payment" data-v="$49 a week" aria-pressed="false"><span><b>$49 a week</b><span>Nothing to pay on install day</span></span><i aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#so-i-tick"/></svg></i></button><button class="so-opt" type="button" data-pick="payment" data-v="$4,499 upfront" aria-pressed="false"><span><b>$4,499 upfront</b><span>Installed, including GST</span></span><i aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#so-i-tick"/></svg></i></button><button class="so-opt" type="button" data-pick="payment" data-v="Not sure yet" aria-pressed="false"><span><b>Not sure yet</b><span>We can talk it through on the call</span></span><i aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#so-i-tick"/></svg></i></button></div>
 </div>
-<div class="so-step" data-step="3" hidden>
+<div class="so-step" data-step="2" hidden>
 <h3 class="so-q" tabindex="-1" data-q>Where do we call you?</h3>
 <p class="so-qh">A person calls you to book your install.</p>
 <div class="so-fields">
@@ -1435,7 +1780,7 @@ main:has(> .pgtop){padding-top:0}
 <div class="so-field"><label for="so-suburb">Suburb</label><input id="so-suburb" type="text" name="suburb" autocomplete="address-level2" autocapitalize="words" autocorrect="off" spellcheck="false" inputmode="text" enterkeyhint="send" placeholder="Suburb or postcode" required aria-describedby="so-e-suburb"><p class="so-err" id="so-e-suburb" hidden></p></div>
 </div>
 <p class="so-err" data-so-senderr role="alert" hidden></p>
-<button class="btn" type="submit" data-so-send><i><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></i><span data-so-sendlabel>Claim my offer</span></button>
+<button class="btn" type="submit" data-so-send><i><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></i><span data-so-sendlabel>Yes, claim my offer</span></button>
 </div>
 </div>
 <input type="hidden" name="system" value="Pure Home Reserve">
@@ -2480,35 +2825,6 @@ main:has(> .pgtop){padding-top:0}
     });
   }
 
-  var col = main.querySelector('[data-so-col]');
-  if (col){
-    if (!hasIO || reduce){
-      col.classList.add('so-in');
-    } else {
-      var co2 = new IntersectionObserver(function(es){
-        if (!es[0].isIntersecting) return;
-        co2.disconnect();
-        col.classList.add('so-in');
-      }, {rootMargin: '0px 0px -12% 0px', threshold: .12});
-      co2.observe(col);
-      var shots = [].slice.call(col.querySelectorAll('.so-ph img'));
-      var queued = false;
-      var drift = function(){
-        queued = false;
-        var vh = window.innerHeight || 1;
-        shots.forEach(function(img, i){
-          var r = img.parentNode.getBoundingClientRect();
-          if (r.bottom < -60 || r.top > vh + 60) return;
-          var p = Math.max(-.7, Math.min(.7, ((r.top + r.height / 2) - vh / 2) / vh));
-          img.style.transform = 'translate3d(0,' + (p * -7 * (i % 2 ? 1 : .55)).toFixed(2) + '%,0)';
-        });
-      };
-      window.addEventListener('scroll', function(){ if (!queued){ queued = true; requestAnimationFrame(drift); } }, {passive: true});
-      window.addEventListener('resize', drift);
-      drift();
-    }
-  }
-
   var ck = d.querySelector('.ffy-ck'), lockEl = main.querySelector('.so-hero .so-lockup');
   var setCk = function(px){ main.style.setProperty('--so-ck', px + 'px'); };
   if (ck && lockEl){
@@ -2534,9 +2850,9 @@ main:has(> .pgtop){padding-top:0}
   var foot = d.querySelector('footer.foot');
   var claimed = false;
   if (bar && hasIO){
-    var seen = {hero: true, claim: false, foot: false};
+    var seen = {hero: true, claim: false, foot: false}, moved = false;
     var paint = function(){
-      var on = !claimed && !seen.hero && !seen.claim && !seen.foot;
+      var on = moved && !claimed && !seen.hero && !seen.claim && !seen.foot;
       bar.classList.toggle('so-on', on);
       bar.inert = !on;
     };
@@ -2549,6 +2865,12 @@ main:has(> .pgtop){padding-top:0}
     watch(heroCta, 'hero', {threshold: .6});
     watch(claimSec, 'claim', {rootMargin: '0px 0px -30% 0px', threshold: 0});
     watch(foot, 'foot');
+    var onMove = function(){
+      var m = (window.pageYOffset || 0) > 90;
+      if (m !== moved){ moved = m; paint(); }
+    };
+    window.addEventListener('scroll', onMove, {passive: true});
+    onMove();
   }
 
   main.addEventListener('click', function(e){
@@ -2571,7 +2893,7 @@ main:has(> .pgtop){padding-top:0}
   var state = {home: '', payment: ''};
   var cur = 0, sending = false, started = false, fails = 0, busy = false, sizeT = null;
   var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-  var SEND = 'Claim my offer';
+  var SEND = 'Yes, claim my offer';
 
   var setVal = function(name, v){
     var el = form.querySelector('input[type="hidden"][name="' + name + '"]');
@@ -2626,10 +2948,9 @@ main:has(> .pgtop){padding-top:0}
   };
 
   card.addEventListener('click', function(e){
-    var t = e.target.closest && e.target.closest('[data-so-yes],[data-pick],[data-so-back]');
+    var t = e.target.closest && e.target.closest('[data-pick],[data-so-back]');
     if (!t || busy || sending) return;
     if (t.hasAttribute('data-so-back')){ go(cur - 1); return; }
-    if (t.hasAttribute('data-so-yes')){ begin(); track('summer_offer_step', {step: 'claim', choice: 'yes'}); go(1); return; }
     var group = t.getAttribute('data-pick'), v = t.getAttribute('data-v');
     begin();
     each('[data-pick="' + group + '"]', function(o){ o.setAttribute('aria-pressed', o === t ? 'true' : 'false'); }, card);
@@ -2706,9 +3027,9 @@ main:has(> .pgtop){padding-top:0}
   form.addEventListener('submit', function(e){
     e.preventDefault();
     if (sending) return;
-    if (!state.home){ go(1); return; }
-    if (!state.payment){ go(2); return; }
-    if (cur !== 3){ go(3); return; }
+    if (!state.home){ go(0); return; }
+    if (!state.payment){ go(1); return; }
+    if (cur !== 2){ go(2); return; }
     var bad = null;
     fields.forEach(function(el){
       var clean = (el.value || '').replace(/\s+/g, ' ').trim();

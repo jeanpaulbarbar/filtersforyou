@@ -65,7 +65,7 @@
     heroTabs.forEach(a => { const on = a === tab; a.classList.toggle('on', on); on ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'); });
     $('#fsHeroTitle').textContent = tab.dataset.title;
     const l = $('#fsHeroLink'); l.href = r.url; l.textContent = r.name + ' ↗';
-    $('#fsHeroPrice').innerHTML = r.price + '<i> installed</i>';
+    $('#fsHeroPrice').innerHTML = r.price.indexOf('$') < 0 ? r.price : r.price + '<i> installed</i>';
     const im = $('#fsHeroImg'); if (im.getAttribute('src') !== r.card) { im.src = r.card; im.alt = r.name; }
     $('[data-fs-hero-tick]').textContent = tab.dataset.tick; $('[data-fs-hero-sub]').textContent = tab.dataset.title + '.';
   }
@@ -79,7 +79,7 @@
     let max = heroCard.offsetHeight;
     Object.values(byKey).forEach(r => {
       const tab = heroTabs.find(a => a.dataset.fsMode === r.mode); if (!tab) return;
-      t.textContent = tab.dataset.title; l.textContent = r.name + ' ↗'; p.innerHTML = r.price + '<i> installed</i>';
+      t.textContent = tab.dataset.title; l.textContent = r.name + ' ↗'; p.innerHTML = r.price.indexOf('$') < 0 ? r.price : r.price + '<i> installed</i>';
       tk.textContent = tab.dataset.tick; sub.textContent = tab.dataset.title + '.';
       max = Math.max(max, heroCard.offsetHeight);
     });
@@ -144,7 +144,7 @@
   const barEl = $('#fs-bar');
   function bar(r) {
     if (!barEl) return;
-    $('[data-fs-bar-price]', barEl).textContent = r.price.replace('From ', 'from ');
+    $('[data-fs-bar-price]', barEl).textContent = r.price.indexOf('$') < 0 ? 'In your quote' : r.price.replace('From ', 'from ');
     $('[data-fs-bar-name]', barEl).textContent = r.name;
     const im = $('.fs-bar__img img', barEl); if (im.getAttribute('src') !== r.thumb) im.src = r.thumb;
     $('[data-fs-bar-cta]', barEl).dataset.sys = r.sys;

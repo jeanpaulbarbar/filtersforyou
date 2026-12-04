@@ -49,7 +49,7 @@
     heroTabs.forEach(a => { const on = a === tab; a.classList.toggle('on', on); on ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'); });
     const t = $('#cp-hero-product-title'); if (t) t.textContent = tab.dataset.title;
     const l = $('#cp-hero-product-link'); if (l) { l.href = r.url; l.textContent = r.name + ' ↗'; }
-    const p = $('#cp-hero-product-price'); if (p) p.innerHTML = r.price + ' <i>installed</i>';
+    const p = $('#cp-hero-product-price'); if (p) p.innerHTML = r.price.indexOf('$') < 0 ? r.price : r.price + ' <i>installed</i>';
     const im = $('#cp-hero-product-image'); if (im && im.getAttribute('src') !== r.img) { im.src = r.img; im.alt = r.name; }
     const tk = $('[data-lp-hero-tick]'); if (tk) { tk.textContent = tab.dataset.tick; tk.nextSibling.textContent = ' ' + tab.dataset.title + '.'; }
   }
@@ -65,7 +65,7 @@
       const tab = heroTabs.find(a => a.dataset.lpMode === r.mode); if (!tab) return;
       if (t) t.textContent = tab.dataset.title;
       if (l) l.textContent = r.name + ' ↗';
-      if (p) p.innerHTML = r.price + ' <i>installed</i>';
+      if (p) p.innerHTML = r.price.indexOf('$') < 0 ? r.price : r.price + ' <i>installed</i>';
       if (tk) { tk.textContent = tab.dataset.tick; tk.nextSibling.textContent = ' ' + tab.dataset.title + '.'; }
       max = Math.max(max, heroCard.offsetHeight);
     });
@@ -373,7 +373,7 @@
   const barEl = $('#lp-bar');
   function bar(r) {
     if (!barEl) return;
-    $('small', barEl).textContent = r.price.replace('From ', 'from ') + (matchMedia('(min-width:860px)').matches ? ' installed' : ''); $('[data-lp-bar-name]', barEl).textContent = r.name;
+    $('small', barEl).textContent = r.price.indexOf('$') < 0 ? (matchMedia('(min-width:860px)').matches ? r.price : 'In your quote') : r.price.replace('From ', 'from ') + (matchMedia('(min-width:860px)').matches ? ' installed' : ''); $('[data-lp-bar-name]', barEl).textContent = r.name;
     const im = $('.lp-bar__img img', barEl); if (im.getAttribute('src') !== r.img) im.src = r.img;
     $('[data-lp-bar-cta]', barEl).dataset.sys = r.sys;
   }
