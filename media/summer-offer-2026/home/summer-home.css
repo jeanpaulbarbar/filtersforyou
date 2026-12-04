@@ -17,8 +17,8 @@
 .so-ic{display:grid;place-items:center;flex:none;border-radius:50%;background:var(--so-blue);color:#fff}
 .so-ic svg{width:58%;height:58%}
 
-.so-hero{background:#EAE1DA;color:var(--so-ink);justify-content:flex-start}
-.so-hero-in{flex:1;display:grid;grid-template-columns:minmax(0,1fr);justify-items:center;align-content:start;text-align:center;width:100%;padding:calc(94px + var(--so-ck,0px)) 14px 20px;background:linear-gradient(180deg,#0B61F4 0,#2F7FF5 64px,#7FB1F0 150px,#B3CCE6 232px,#C3D2DA 300px,#C3D2DA 56%,#EAE1DA 56.1%)}
+.so-hero{background:#E4D6CA;color:var(--so-ink);justify-content:flex-start}
+.so-hero-in{flex:1;display:grid;grid-template-columns:minmax(0,1fr);justify-items:center;align-content:start;text-align:center;width:100%;padding:calc(94px + var(--so-ck,0px)) 14px 20px;background:linear-gradient(180deg,#0B61F4 0,#2F7FF5 64px,#7FB1F0 150px,#A9C4E6 232px,#96A9B3 300px,#96A9B3 56%,#E4D6CA 56.1%)}
 .so-ckon .so{--so-ck:88px}
 .so-ckgo .so-hero-in{transition:padding-top .42s var(--e-out)}
 .so-lockup{position:relative;display:inline-block;margin:0;padding:0 0 26px}
@@ -41,8 +41,8 @@
 .so-palm-b{right:-40%;top:-14%;width:140%;background-image:url('/media/summer-offer-2026/palm-b.webp');transform-origin:100% 0;opacity:.45}
 .so-scene .so-free{width:17%;left:var(--x);top:var(--y);margin:-8.5% 0 0 -8.5%;transform:rotate(var(--r,-10deg))}
 .so-scene .so-free b{font-size:clamp(13px,4.3vw,20px)}
-.so-free-a{--x:11.5%;--y:43.2%;--r:-12deg}
-.so-free-b{--x:88.6%;--y:46.8%;--r:11deg}
+.so-free-a{--x:10.1%;--y:39.8%;--r:-12deg}
+.so-free-b{--x:89.7%;--y:48.9%;--r:11deg}
 .so-deal{position:relative;width:100%;max-width:400px;margin:-20px auto 0;padding:6px;background:#fff;border-radius:26px;box-shadow:0 1px 0 rgba(255,255,255,.9) inset,0 2px 5px rgba(15,39,72,.07),0 26px 46px -16px rgba(15,39,72,.42);text-align:left}
 .so-stack{display:grid;margin:0;padding:4px 14px 6px;list-style:none}
 .so-stack li{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:46px;padding:8px 0;border-bottom:1px solid #E4ECF5;font-size:16.5px;font-weight:700;letter-spacing:-.012em;line-height:1.2}
@@ -140,17 +140,17 @@
   .so-ckon .so{--so-ck:14px}
 }
 @media(min-width:1100px){
-  .so-hero{--so-sh:calc(min(100cqw,(100cqh - 96px)*1.7917)/1.7917);background:#CBD6DD;min-height:clamp(620px,calc(100svh - 52px),880px)}
+  .so-hero{--so-sh:calc(min(100cqw,(100cqh - 96px)*1.7917)/1.7917);background:#A0B1BD;min-height:clamp(620px,calc(100svh - 52px),880px)}
   .so-hero-in{grid-template-columns:minmax(0,600px);justify-content:start;justify-items:start;align-content:center;text-align:left;padding:calc(104px + var(--so-ck,0px)) max(40px,calc((100% - 1280px)/2 + 72px)) 36px;background:none}
   .so-scenebox{position:absolute;inset:0;width:auto;max-width:none;margin:0;border-radius:0;box-shadow:none;container-type:size;overflow:hidden}
-  .so-scenebox::before{content:"";position:absolute;inset:0;background:linear-gradient(#EAE2DB,#EAE2DB) 0 100%/100% calc(var(--so-sh)*.176) no-repeat,linear-gradient(0deg,#CBD6DD 0,#CBD6DD calc(var(--so-sh)*.9),#A9C6EA calc(var(--so-sh)*1.02),#5C9DF3 calc(var(--so-sh)*1.12),#0B61F4 100%)}
+  .so-scenebox::before{content:"";position:absolute;inset:0;background:linear-gradient(#E3D7CE,#E3D7CE) 0 100%/100% calc(var(--so-sh)*.176) no-repeat,linear-gradient(0deg,#A0B1BD 0,#A0B1BD calc(var(--so-sh)*.9),#86ABDD calc(var(--so-sh)*1.02),#5C9DF3 calc(var(--so-sh)*1.12),#0B61F4 100%)}
   .so-scene{position:absolute;right:0;bottom:0;width:100%;width:min(100cqw,calc((100cqh - 96px)*1.7917));aspect-ratio:5504/3072;overflow:visible;-webkit-mask-image:linear-gradient(180deg,rgba(0,0,0,0) 0,#000 11%),linear-gradient(90deg,rgba(0,0,0,0) 0,#000 min(12%,calc((100cqw - 100%)*999)));-webkit-mask-composite:source-in;mask-image:linear-gradient(180deg,rgba(0,0,0,0) 0,#000 11%),linear-gradient(90deg,rgba(0,0,0,0) 0,#000 min(12%,calc((100cqw - 100%)*999)));mask-composite:intersect}
   .so-palm-a{left:-4%;top:-10%;width:58%;opacity:.42}
   .so-palm-b{right:-6%;top:-8%;width:52%;opacity:.4}
   .so-scene .so-free{width:6%;margin:-3% 0 0 -3%}
   .so-scene .so-free b{font-size:clamp(15px,1.45vw,23px)}
-  .so-free-a{--x:51.4%;--y:46.4%}
-  .so-free-b{--x:94.5%;--y:50%}
+  .so-free-a{--x:51.2%;--y:43.1%}
+  .so-free-b{--x:93.8%;--y:52.1%}
   .so-lock{font-size:clamp(40px,3.9vw,56px)}
   .so-lockup{padding-bottom:30px}
   .so-lockup::before{width:560px;height:560px;margin:-280px 0 0 -280px}
@@ -180,6 +180,7 @@
 .hero.smr-on .hdeck{display:none}
 .hero.smr-idle .so-palm{animation-play-state:paused}
 .hdeck .smr-fp,.hdeck .smr-get,.hdeck .smr-cue{display:none}
+.smr-sum__pic img.smr-w,.smr-th img.smr-w{mix-blend-mode:multiply}
 .qform:not(.smr-claim) .smr-sum,.qform:not(.smr-claim) .smr-pick{display:none}
 .qform.smr-claim .steps,.qform.smr-claim [data-back]{display:none!important}
 .qform.smr-claim.smr-solo .hx-pick,.qform.smr-claim .hx-pick > span > span{display:none}
