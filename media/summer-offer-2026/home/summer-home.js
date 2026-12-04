@@ -103,14 +103,15 @@
   }
 
   window.smrCk = true;
-  var ck = document.querySelector('.ffy-ck'), lock = hero ? hero.querySelector('.smr-lock') : null;
-  if (hero){
-    var setCk = function(px){ hero.style.setProperty('--smr-ck', px + 'px'); };
+  var root = document.documentElement;
+  var ck = document.querySelector('.ffy-ck'), box = hero ? hero.querySelector('.smr') : null, lock = box ? box.querySelector('.so-lockup') : null;
+  if (box){
+    var setCk = function(px){ box.style.setProperty('--so-ck', px + 'px'); };
     if (ck && lock){
       var live = true;
       var fit = function(){
-        setCk(0);
-        var top = -12;
+        var cur = parseFloat(getComputedStyle(box).getPropertyValue('--so-ck')) || 0;
+        var top = -10 - cur;
         for (var e = lock; e; e = e.offsetParent) top += e.offsetTop;
         setCk(Math.max(0, Math.round(ck.offsetHeight + 8 - top)));
       };
@@ -121,13 +122,11 @@
       var ckBtn = ck.querySelector('button');
       if (ckBtn) ckBtn.addEventListener('click', function(){
         live = false;
-        hero.classList.add('smr-ckgo');
+        box.classList.add('so-ckgo');
         setCk(0);
-        document.documentElement.classList.remove('smr-ck');
       });
     } else {
       setCk(0);
-      document.documentElement.classList.remove('smr-ck');
     }
   }
 })();
