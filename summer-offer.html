@@ -1312,10 +1312,16 @@ main:has(> .pgtop){padding-top:0}
   .so-rvw-card{width:auto}
 }
 .so-sys{margin:0}
-.so-sys-main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);grid-template-areas:"fig fig" "open size" "col col" "key key";margin-top:18px;background:#fff;border-radius:24px;box-shadow:var(--so-pop);border:1.5px solid var(--so-s4);overflow:hidden}
-.so-sys-fig,.so-sys-open{position:relative;margin:0;overflow:hidden}
+.so-sys-main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:"fig fig" "open cmp" "size size" "col col" "key key";margin-top:18px;background:#fff;border-radius:24px;box-shadow:var(--so-pop);border:1.5px solid var(--so-s4);overflow:hidden}
+.so-sys-fig,.so-sys-open,.so-sys-cmp{position:relative;margin:0;overflow:hidden}
 .so-sys-fig{grid-area:fig;aspect-ratio:1200/896;background:#DAD9D7}
-.so-sys-open{grid-area:open;aspect-ratio:3/4;background:#2A2F2A;border-top:1px solid #DDE8F4}
+.so-sys-open,.so-sys-cmp{aspect-ratio:3/4;border-top:2px solid #fff}
+.so-sys-open{grid-area:open;background:#2A2F2A}
+.so-sys-cmp{grid-area:cmp;background:#33402B;border-left:2px solid #fff}
+.so-sys-tags{position:absolute;inset:0;display:block}
+.so-sys-tag{position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-50%);padding:5px 7px 4px;border-radius:7px;background:var(--so-blue);color:#fff;font-style:normal;font-size:12px;font-weight:800;line-height:1;letter-spacing:.04em;text-transform:uppercase;white-space:nowrap;box-shadow:0 0 0 1.5px rgba(255,255,255,.92),0 4px 10px rgba(15,39,72,.32)}
+.so-sys-tag-a{transform:translate(0,-50%)}
+.so-sys-tag-b{background:#0F2748}
 .so-sys-img{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;display:block}
 .so-sys-fig svg,.so-sys-open svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;filter:drop-shadow(0 0 1.5px #fff) drop-shadow(0 0 1.5px #fff)}
 .so-sys-main line{stroke:var(--so-blue);stroke-width:2.5px;stroke-linecap:round;vector-effect:non-scaling-stroke}
@@ -1328,7 +1334,7 @@ main:has(> .pgtop){padding-top:0}
 .so-sys-n b{font-family:var(--so-x);font-weight:900;font-size:32px;line-height:1;letter-spacing:-.04em;color:var(--so-blue)}
 .so-sys-n span{font-size:16.5px;font-weight:800;letter-spacing:-.012em;color:var(--so-ink)}
 .so-sys-p{margin:0;font-size:14px;font-weight:600;line-height:1.35;color:var(--so-mut);text-wrap:pretty}
-.so-sys-size{grid-area:size;display:grid;align-content:center;gap:8px;padding:14px 16px;border-top:1px solid #DDE8F4;background:var(--so-s5)}
+.so-sys-size{grid-area:size;display:grid;align-content:center;gap:6px;padding:13px 18px 14px;background:var(--so-s5)}
 .so-sys-col{grid-area:col;display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:10px 16px;padding:13px 18px 14px;border-top:1px solid #DDE8F4}
 .so-sys-col .so-sys-n{flex-wrap:nowrap}
 .so-sys-col .so-sys-p{text-wrap:balance}
@@ -1343,7 +1349,8 @@ main:has(> .pgtop){padding-top:0}
 .so-sys-fine{margin-top:14px;font-size:12.5px}
 @media(max-width:359px){
   .so-sys-key,.so-sys-col{padding-inline:14px}
-  .so-sys-size{padding:12px}
+  .so-sys-size{padding:12px 14px}
+  .so-sys-tag{padding:4px 6px 3px}
   .so-sys-col{grid-template-columns:minmax(0,1fr);gap:6px}
   .so-sys-sw{margin-top:4px;gap:2px}
   .so-sys-n b{font-size:29px}
@@ -1352,10 +1359,12 @@ main:has(> .pgtop){padding-top:0}
   .so-sys-pin{width:28px;height:28px;font-size:14px}
 }
 @media(min-width:600px){
-  .so-sys-main{grid-template-columns:minmax(0,1.786fr) minmax(0,1fr);grid-template-areas:"fig open" "col size" "key key";margin-top:22px}
-  .so-sys-open{border-top:0;border-left:1px solid #DDE8F4}
+  .so-sys-main{grid-template-columns:minmax(0,1.786fr) minmax(0,1fr) minmax(0,1fr);grid-template-areas:"fig open cmp" "size size size" "col col col" "key key key";margin-top:22px}
+  .so-sys-open,.so-sys-cmp{border-top:0;border-left:2px solid #fff}
+  .so-sys-tag{padding:6px 9px 5px;letter-spacing:.06em}
   .so-sys-open figcaption{left:12px;bottom:12px;font-size:12.5px}
-  .so-sys-size{border-left:1px solid #DDE8F4;padding:16px 22px 18px}
+  .so-sys-size{grid-template-columns:auto minmax(0,1fr);align-items:center;gap:10px 20px;padding:14px 24px 16px}
+  .so-sys-size .so-sys-n{flex-wrap:nowrap}
   .so-sys-col{padding:16px 24px 18px;gap:12px 20px}
   .so-sys-sw{gap:5px}
   .so-sys-sw li{height:30px;border-radius:6px}
@@ -1367,7 +1376,9 @@ main:has(> .pgtop){padding-top:0}
   .so-sys-fine{font-size:13.5px}
 }
 @media(min-width:900px){
-  .so-sys-main{margin-top:26px}
+  .so-sys-main{margin-top:26px;grid-template-areas:"fig open cmp" "col size size" "key key key"}
+  .so-sys-size{border-left:1px solid #DDE8F4;border-top:1px solid #DDE8F4;grid-template-columns:minmax(0,1fr);align-content:center;gap:8px}
+  .so-sys-tag{font-size:12.5px;padding:7px 10px 6px;border-radius:8px}
   .so-sys-col{padding:18px 28px 20px}
   .so-sys-size{padding:18px 26px 20px}
   .so-sys-key{padding:8px 28px}
@@ -1632,14 +1643,18 @@ main:has(> .pgtop){padding-top:0}
 <span class="so-sys-pins" aria-hidden="true"><i class="so-sys-dot" style="--x:46.67%;--y:19.20%"></i><i class="so-sys-dot" style="--x:64.17%;--y:28.68%"></i><i class="so-sys-dot" style="--x:33.08%;--y:52.46%"></i><i class="so-sys-dot" style="--x:60.33%;--y:91.74%"></i><i class="so-sys-pin" style="--x:17.67%;--y:12.05%">1</i><i class="so-sys-pin" style="--x:84.33%;--y:20.09%">2</i><i class="so-sys-pin" style="--x:13.75%;--y:43.75%">3</i><i class="so-sys-pin" style="--x:83.67%;--y:88.39%">5</i></span>
 </figure>
 <figure class="so-sys-open">
-<img class="so-sys-img" src="/media/summer-offer-2026/sys-open-480.webp" srcset="/media/summer-offer-2026/sys-open-480.webp 480w, /media/summer-offer-2026/sys-open-720.webp 720w, /media/summer-offer-2026/sys-open-960.webp 960w" sizes="(max-width:599px) 46vw, (max-width:1099px) 36vw, 420px" alt="An open Pure Home Reserve at a Sydney home, three full size black filter housings labelled 1st, 2nd and 3rd Stage" width="720" height="960" loading="lazy" decoding="async">
+<img class="so-sys-img" src="/media/summer-offer-2026/sys-open-480.webp" srcset="/media/summer-offer-2026/sys-open-480.webp 480w, /media/summer-offer-2026/sys-open-720.webp 720w, /media/summer-offer-2026/sys-open-960.webp 960w" sizes="(max-width:599px) 50vw, (max-width:1099px) 27vw, 280px" alt="An open Pure Home Reserve at a Sydney home, three full size black filter housings labelled 1st, 2nd and 3rd Stage" width="720" height="960" loading="lazy" decoding="async">
 <svg viewBox="0 0 720 960" preserveAspectRatio="none" aria-hidden="true"><line x1="355" y1="640" x2="610" y2="560"/></svg>
 <span class="so-sys-pins" aria-hidden="true"><i class="so-sys-dot" style="--x:49.31%;--y:66.67%"></i><i class="so-sys-pin" style="--x:84.72%;--y:58.33%">4</i></span>
 <figcaption>Inside</figcaption>
 </figure>
+<figure class="so-sys-cmp">
+<img class="so-sys-img" src="/media/summer-offer-2026/sys-compare-480.webp" srcset="/media/summer-offer-2026/sys-compare-480.webp 480w, /media/summer-offer-2026/sys-compare-720.webp 720w, /media/summer-offer-2026/sys-compare-960.webp 960w" sizes="(max-width:599px) 50vw, (max-width:1099px) 27vw, 280px" alt="Our 20 inch cartridge held up beside a 10 inch cartridge. Ours is twice as tall" width="720" height="960" loading="lazy" decoding="async">
+<span class="so-sys-tags" aria-hidden="true"><i class="so-sys-tag so-sys-tag-a" style="--x:6%;--y:16.5%">Ours 20&nbsp;inch</i><i class="so-sys-tag so-sys-tag-b" style="--x:68%;--y:29.5%">10&nbsp;inch</i></span>
+</figure>
 <div class="so-sys-size">
 <p class="so-sys-n"><b>20</b><span>inch cartridges</span></p>
-<p class="so-sys-p">Full size 20&nbsp;&times;&nbsp;4.5&nbsp;inch cartridges. Full flow and high&nbsp;capacity.</p>
+<p class="so-sys-p">Full size 20&nbsp;&times;&nbsp;4.5&nbsp;inch, for full flow and high capacity. Some systems use 10&nbsp;inch.</p>
 </div>
 <div class="so-sys-col">
 <p class="so-sys-n"><b>22</b><span>colours</span></p>
