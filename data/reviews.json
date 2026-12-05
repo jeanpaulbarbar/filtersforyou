@@ -1,9 +1,15 @@
 {
   "source": "Google Business Profile",
   "profile_url": "https://search.google.com/local/reviews?placeid=ChIJETR1IheGoY4R18q6hxA3eCs",
-  "count": 36,
+  "count": 37,
   "rating": 5.0,
   "newest": [
+    {
+      "name": "Robert N.",
+      "stars": 5,
+      "date": "2026-12-05",
+      "text": "An absolutely wonderful experience with Filters For You!\n\nFrom my initial enquiry and quotation through to the installation, Kayla and Paul provided excellent service, professionalism and genuine care.\n\nWe installed both a whole-house water filtration system and an additional under-sink drinking water filtration system in our kitchen. The difference has been remarkable! Our skin feels smoother, our hair feels softer, and the drinking water tastes even better than bottled water, in our experience.\n\nAs a father, one of the greatest satisfactions is seeing my children and family enjoying better-quality water every day, straight from our tap. The water testing demonstration was also a real eye-opener.\n\nAs a business owner myself, I truly appreciate businesses that operate with integrity, professionalism and a genuine commitment to their customers.\n\nI personally see this as a worthwhile long-term investment in our family's wellbeing and quality of life.\n\nHighly recommended to anyone considering a water filtration system for their home.\n\nThank you, Kayla and Paul. Wishing Filters For You continued success, growth and the opportunity to positively impact many more families like ours!"
+    },
     {
       "name": "Abhishek P.",
       "stars": 5,
@@ -69,12 +75,6 @@
       "stars": 5,
       "date": "2026-08-14",
       "text": "Absolutely brilliant service. Everything was handled quickly and efficiently, and the guy who helped me was genuinely lovely — friendly, professional, and made the whole experience a pleasure. Would highly recommend."
-    },
-    {
-      "name": "Francesca Y.",
-      "stars": 5,
-      "date": "2026-08-03",
-      "text": "Very accommodating in terms of scheduling & options of systems available. Had a pleasure of meeting Jean-Paul with vast knowledge & the patience to explain how things works etc. very impressive detail for clean job & mindfulness of the piping around it. Thank you for setting the system up for us. Would definitely recommend filters for you if you want a practical professional.."
     }
   ]
 }
