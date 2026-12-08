@@ -1,9 +1,21 @@
 {
   "source": "Google Business Profile",
   "profile_url": "https://search.google.com/local/reviews?placeid=ChIJETR1IheGoY4R18q6hxA3eCs",
-  "count": 37,
+  "count": 39,
   "rating": 5.0,
   "newest": [
+    {
+      "name": "Helen F.",
+      "stars": 5,
+      "date": "2026-12-08",
+      "text": "We got our water filter put in by this company and can highly recommend them. John Paul was professional, affable and knows his product. We have been enjoying fresh tasting water knowing we are filtering out all the nasty stuff. We recommended them highly. Very happy"
+    },
+    {
+      "name": "kevin H.",
+      "stars": 5,
+      "date": "2026-12-08",
+      "text": "Two thumbs up...\n\nVery professional and the most considered plumber out there you can find.\n\nMy kids can enjoy for pure clean water for years to come. Thanks heaps to Jean and Kayla"
+    },
     {
       "name": "Robert N.",
       "stars": 5,
@@ -63,18 +75,6 @@
       "stars": 5,
       "date": "2026-09-01",
       "text": "I was deciding on which company to use for my reverse osmosis water filter for some time. I couldn’t have been happier, I definitely chose the best! John Paul was outstanding. Very knowledgeable, professional, trustworthy and went over and above. I also love that I’m supporting a small Australian company. I highly recommend John Paul.."
-    },
-    {
-      "name": "Georgia",
-      "stars": 5,
-      "date": "2026-08-27",
-      "text": "Absolutely fantastic experience!\n\nWe recently had an RO water system installed and I couldn't be happier. The customer service is second to none - from the initial quote to the installation and follow-up, Jean-Paul and Kayla went above and beyond at every point of contact.\n\nThey were professional, extremely knowledgeable, friendly, and made the whole process seamless. Its obvious they genuinely care about their customers and the work they do.\n\nIf you're considering a water filtration system, I highly recommend Filters For You. Thanks again Jean-Paul and Kayla!"
-    },
-    {
-      "name": "Jacinda G.",
-      "stars": 5,
-      "date": "2026-08-14",
-      "text": "Absolutely brilliant service. Everything was handled quickly and efficiently, and the guy who helped me was genuinely lovely — friendly, professional, and made the whole experience a pleasure. Would highly recommend."
     }
   ]
 }
