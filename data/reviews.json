@@ -1,9 +1,15 @@
 {
   "source": "Google Business Profile",
   "profile_url": "https://search.google.com/local/reviews?placeid=ChIJETR1IheGoY4R18q6hxA3eCs",
-  "count": 39,
+  "count": 40,
   "rating": 5.0,
   "newest": [
+    {
+      "name": "Erin G.",
+      "stars": 5,
+      "date": "2026-12-09",
+      "text": "We’re so happy with our reverse osmosis filter, our new mixer and the service provided. Jean-Paul was amazing to deal with, he was extremely responsive and didn’t hesitate answering all our questions. Would highly recommend"
+    },
     {
       "name": "Helen F.",
       "stars": 5,
@@ -69,12 +75,6 @@
       "stars": 5,
       "date": "2026-09-01",
       "text": "Great service and great prices. Highly recommend!"
-    },
-    {
-      "name": "Darina H.",
-      "stars": 5,
-      "date": "2026-09-01",
-      "text": "I was deciding on which company to use for my reverse osmosis water filter for some time. I couldn’t have been happier, I definitely chose the best! John Paul was outstanding. Very knowledgeable, professional, trustworthy and went over and above. I also love that I’m supporting a small Australian company. I highly recommend John Paul.."
     }
   ]
 }
