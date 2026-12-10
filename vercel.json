@@ -9,9 +9,36 @@
     {
       "source": "/cal/:p",
       "destination": "/api/cal?p=:p"
+    },
+    {
+      "source": "/index.md",
+      "destination": "/api/agent-markdown?page=home"
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": ".*text/markdown.*"
+        }
+      ],
+      "destination": "/api/agent-markdown"
     }
   ],
   "redirects": [
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "^\\s*text/markdown\\s*(;\\s*q=1(\\.0*)?\\s*)?(,.*)?$"
+        }
+      ],
+      "destination": "/index.md",
+      "permanent": false
+    },
     {
       "source": "/pure-home",
       "destination": "/pure-home-water-filter-sydney",
@@ -133,6 +160,15 @@
         {
           "key": "Cache-Control",
           "value": "public, max-age=604800, stale-while-revalidate=86400"
+        }
+      ]
+    },
+    {
+      "source": "/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
         }
       ]
     }
