@@ -1,9 +1,15 @@
 {
   "source": "Google Business Profile",
   "profile_url": "https://search.google.com/local/reviews?placeid=ChIJETR1IheGoY4R18q6hxA3eCs",
-  "count": 40,
+  "count": 41,
   "rating": 5.0,
   "newest": [
+    {
+      "name": "roxana C.",
+      "stars": 5,
+      "date": "2026-12-10",
+      "text": "Great experience with the team- jean paul js knowledgeable and Kayla is soo friendly.\nGood communication with my husband and I\nHighly recommend Filters for You to anyone looking for reliable products and exceptional customer service. Will definitely be using them again!"
+    },
     {
       "name": "Erin G.",
       "stars": 5,
@@ -69,12 +75,6 @@
       "stars": 5,
       "date": "2026-09-01",
       "text": "The installation was quick and effective giving us clean fresh water immediately!\nYou really don't know how refreshing it is to drink clean mineral free water until you drink filtered water! Highly recommend this company for it excellent service and product! 5 stars"
-    },
-    {
-      "name": "Anthony",
-      "stars": 5,
-      "date": "2026-09-01",
-      "text": "Great service and great prices. Highly recommend!"
     }
   ]
 }
