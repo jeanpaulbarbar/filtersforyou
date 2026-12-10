@@ -190,10 +190,11 @@ if (base) {
     assert.match(r.headers.get('content-type'), /^text\/markdown/);
   });
 
-  await test('GET / redirect hop itself carries Vary Accept', async () => {
+  await test('GET / redirect hop is temporary and never cached', async () => {
     const r = await get('/', 'text/markdown', { redirect: 'manual' });
-    assert.ok([200, 307, 308].includes(r.status), `status ${r.status}`);
-    assert.match(r.headers.get('vary') || '', /accept/i);
+    assert.equal(r.status, 307);
+    assert.equal(r.headers.get('location'), '/index.md');
+    assert.match(r.headers.get('cache-control') || '', /max-age=0/);
   });
 
   await test('GET / as text/html: the normal homepage, with Vary Accept', async () => {
