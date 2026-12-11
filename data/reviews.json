@@ -1,9 +1,15 @@
 {
   "source": "Google Business Profile",
   "profile_url": "https://search.google.com/local/reviews?placeid=ChIJETR1IheGoY4R18q6hxA3eCs",
-  "count": 41,
+  "count": 42,
   "rating": 5.0,
   "newest": [
+    {
+      "name": "sajish R.",
+      "stars": 5,
+      "date": "2026-12-11",
+      "text": "We recently had a water filtration system installed at our home at Catherine Field, along with a complimentary reverse osmosis (RO) system as part of their promotional offer, and couldn’t be happier with the service.\n\nI reckon most water filtration suppliers know how to install a system, but what truly sets this team apart is the way they go about their work. Their thorough explanations, attention to detail, professionalism and willingness to share their knowledge were exceptional.\n\nThey carried out their work with a smile, which made the entire experience even more pleasant.\n\nIt’s not just about getting the job done, but how well it’s done and how the customer is treated throughout the process.This team certainly exceeded our expectations.\n\nExtremely happy with their service and would highly recommend them to anyone considering a water filtration system. Keep up the great work!!\nBest wishes and good luck guyz!!"
+    },
     {
       "name": "roxana C.",
       "stars": 5,
@@ -69,12 +75,6 @@
       "stars": 5,
       "date": "2026-09-02",
       "text": "Very professional and knowledgeable - went above and beyond to ensure we were happy with the service. Highly recommend Jean Paul & Kayla if you’re looking for water filters tailored to your home and needs"
-    },
-    {
-      "name": "D Z.",
-      "stars": 5,
-      "date": "2026-09-01",
-      "text": "The installation was quick and effective giving us clean fresh water immediately!\nYou really don't know how refreshing it is to drink clean mineral free water until you drink filtered water! Highly recommend this company for it excellent service and product! 5 stars"
     }
   ]
 }
