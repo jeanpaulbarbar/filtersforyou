@@ -1,6 +1,6 @@
 module.exports = String.raw`# Filters For You, whole house water filters for your Sydney home
 
-> Sydney's most premium whole house water filtration system, supplied, installed and serviced by Jean-Paul Barbar, NSW licensed plumber 461511C. One system at your mains for every tap and every shower, and reverse osmosis under the kitchen sink for the water you drink. From $39 a week.
+> Sydney's most premium whole house water filtration system, supplied, installed and serviced by Filters For You, run by Jean-Paul Barbar, NSW licensed plumber 461511C. One system at your mains for every tap and every shower, and reverse osmosis under the kitchen sink for the water you drink. From $39 a week.
 
 This is the Markdown version of https://filtersforyou.com.au/. Call 0430 546 749 or email info@filtersforyou.com.au.
 
