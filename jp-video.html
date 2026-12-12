@@ -1207,6 +1207,87 @@ main:has(> .pgtop){padding-top:0}
   .so-tr-a:hover .so-tr-seal,.so-tr-a:active .so-tr-seal{transform:none}
   .so-tr-a:active .so-tr-seal{filter:brightness(.93)}
 }
+.so-sys{margin:0}
+.so-sys-main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:"fig fig" "open cmp" "size size" "col col" "key key";margin-top:18px;background:#fff;border-radius:24px;box-shadow:var(--so-pop);border:1.5px solid var(--so-s4);overflow:hidden}
+.so-sys-fig,.so-sys-open,.so-sys-cmp{position:relative;margin:0;overflow:hidden}
+.so-sys-fig{grid-area:fig;aspect-ratio:1200/896;background:#DAD9D7}
+.so-sys-open,.so-sys-cmp{aspect-ratio:3/4;border-top:2px solid #fff}
+.so-sys-open{grid-area:open;background:#2A2F2A}
+.so-sys-cmp{grid-area:cmp;background:#33402B;border-left:2px solid #fff}
+.so-sys-tags{position:absolute;inset:0;display:block}
+.so-sys-tag{position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-50%);padding:5px 7px 4px;border-radius:7px;background:var(--so-blue);color:#fff;font-style:normal;font-size:12px;font-weight:800;line-height:1;letter-spacing:.04em;text-transform:uppercase;white-space:nowrap;box-shadow:0 0 0 1.5px rgba(255,255,255,.92),0 4px 10px rgba(15,39,72,.32)}
+.so-sys-tag-a{transform:translate(0,-50%)}
+.so-sys-tag-b{background:#0F2748}
+.so-sys-img{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;display:block}
+.so-sys-fig svg,.so-sys-open svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;filter:drop-shadow(0 0 1.5px #fff) drop-shadow(0 0 1.5px #fff)}
+.so-sys-main line{stroke:var(--so-blue);stroke-width:2.5px;stroke-linecap:round;vector-effect:non-scaling-stroke}
+.so-sys-pins{position:absolute;inset:0;display:block}
+.so-sys-dot,.so-sys-pin{position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-50%);font-style:normal}
+.so-sys-dot{width:17px;height:17px;border-radius:50%;border:3px solid var(--so-blue);box-shadow:0 0 0 2px #fff,inset 0 0 0 1.5px #fff}
+.so-sys-pin{display:grid;place-items:center;width:30px;height:30px;padding:0 0 1px;border-radius:50%;background:var(--so-blue);color:#fff;font-size:15px;font-weight:800;line-height:1;box-shadow:0 0 0 2.5px #fff,0 6px 10px rgba(15,39,72,.28)}
+.so-sys-open figcaption{position:absolute;left:10px;bottom:10px;padding:6px 10px 5px;border-radius:999px;background:rgba(15,39,72,.78);color:#fff;font-size:12px;font-weight:800;line-height:1;letter-spacing:.1em;text-transform:uppercase}
+.so-sys-n{display:flex;align-items:baseline;flex-wrap:wrap;gap:0 8px;margin:0}
+.so-sys-n b{font-family:var(--so-x);font-weight:900;font-size:32px;line-height:1;letter-spacing:-.04em;color:var(--so-blue)}
+.so-sys-n span{font-size:16.5px;font-weight:800;letter-spacing:-.012em;color:var(--so-ink)}
+.so-sys-p{margin:0;font-size:14px;font-weight:600;line-height:1.35;color:var(--so-mut);text-wrap:pretty}
+.so-sys-size{grid-area:size;display:grid;align-content:center;gap:6px;padding:13px 18px 14px;background:var(--so-s5)}
+.so-sys-col{grid-area:col;display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:10px 16px;padding:13px 18px 14px;border-top:1px solid #DDE8F4}
+.so-sys-col .so-sys-n{flex-wrap:nowrap}
+.so-sys-col .so-sys-p{text-wrap:balance}
+.so-sys-sw{grid-column:1/-1;display:grid;grid-template-columns:repeat(22,minmax(0,1fr));gap:3px;margin:0;padding:0;list-style:none}
+.so-sys-sw li{height:26px;border-radius:4px;background:var(--c);box-shadow:inset 0 0 0 1.5px rgba(15,39,72,.16)}
+.so-sys-key{grid-area:key;display:grid;margin:0;padding:3px 18px 4px;list-style:none;border-top:1px solid #DDE8F4}
+.so-sys-key li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid #DDE8F4}
+.so-sys-key li:last-child{border-bottom:0}
+.so-sys-key i{display:grid;place-items:center;width:26px;height:26px;padding:0 0 1px;border-radius:50%;background:var(--so-blue);color:#fff;font-style:normal;font-size:13.5px;font-weight:800;line-height:1}
+.so-sys-key b{display:block;font-size:16.5px;font-weight:700;letter-spacing:-.012em;line-height:1.25;color:var(--so-ink)}
+.so-sys-key span span{display:block;margin-top:2px;font-size:14.5px;font-weight:500;line-height:1.35;color:var(--so-mut);text-wrap:pretty}
+.so-sys-fine{margin-top:14px;font-size:12.5px}
+@media(max-width:359px){
+  .so-sys-key,.so-sys-col{padding-inline:14px}
+  .so-sys-size{padding:12px 14px}
+  .so-sys-tag{padding:4px 6px 3px}
+  .so-sys-col{grid-template-columns:minmax(0,1fr);gap:6px}
+  .so-sys-sw{margin-top:4px;gap:2px}
+  .so-sys-n b{font-size:29px}
+  .so-sys-n span{font-size:15.5px}
+  .so-sys-p{font-size:13.5px}
+  .so-sys-pin{width:28px;height:28px;font-size:14px}
+}
+@media(min-width:600px){
+  .so-sys-main{grid-template-columns:minmax(0,1.786fr) minmax(0,1fr) minmax(0,1fr);grid-template-areas:"fig open cmp" "size size size" "col col col" "key key key";margin-top:22px}
+  .so-sys-open,.so-sys-cmp{border-top:0;border-left:2px solid #fff}
+  .so-sys-tag{padding:6px 9px 5px;letter-spacing:.06em}
+  .so-sys-open figcaption{left:12px;bottom:12px;font-size:12.5px}
+  .so-sys-size{grid-template-columns:auto minmax(0,1fr);align-items:center;gap:10px 20px;padding:14px 24px 16px}
+  .so-sys-size .so-sys-n{flex-wrap:nowrap}
+  .so-sys-col{padding:16px 24px 18px;gap:12px 20px}
+  .so-sys-sw{gap:5px}
+  .so-sys-sw li{height:30px;border-radius:6px}
+  .so-sys-n b{font-size:38px}
+  .so-sys-n span{font-size:18px}
+  .so-sys-p{font-size:15.5px}
+  .so-sys-key{grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:28px;padding:6px 24px 8px}
+  .so-sys-key li:last-child{grid-column:1/-1}
+  .so-sys-fine{font-size:13.5px}
+}
+@media(min-width:900px){
+  .so-sys-main{margin-top:26px;grid-template-areas:"fig open cmp" "col size size" "key key key"}
+  .so-sys-size{border-left:1px solid #DDE8F4;border-top:1px solid #DDE8F4;grid-template-columns:minmax(0,1fr);align-content:center;gap:8px}
+  .so-sys-tag{font-size:12.5px;padding:7px 10px 6px;border-radius:8px}
+  .so-sys-col{padding:18px 28px 20px}
+  .so-sys-size{padding:18px 26px 20px}
+  .so-sys-key{padding:8px 28px}
+  .so-sys-key li{padding:12px 0}
+  .so-sys-key b{font-size:17.5px}
+  .so-sys-key span span{font-size:15.5px}
+}
+@media(min-width:1100px){
+  .so-sys-key{grid-template-columns:repeat(5,minmax(0,1fr));column-gap:0;padding:0 10px}
+  .so-sys-key li{grid-template-columns:minmax(0,1fr);align-content:start;align-items:start;gap:10px;padding:20px 18px 22px;border-bottom:0;border-left:1px solid #DDE8F4}
+  .so-sys-key li:first-child{border-left:0}
+  .so-sys-key li:last-child{grid-column:auto}
+}
 .so-gal{position:relative;margin:26px 0 0;container-type:inline-size}
 .so-gal-h{font-size:clamp(1.3rem,5.6vw,1.7rem);font-weight:700;letter-spacing:-.022em;line-height:1.12;margin:0 0 12px;color:var(--so-ink);text-wrap:balance}
 .so-gal-grid{--g:6px;--c:calc((100cqw - 5*var(--g))/6);display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-auto-rows:30px;grid-auto-rows:calc(var(--c)*.56);gap:var(--g);margin:0;padding:0;list-style:none;grid-template-areas:"a a a a b b" "a a a a b b" "a a a a b b" "a a a a b b" "c c c h h h" "c c c h h h" "c c c h h h" "e e f f g g" "e e f f g g" "e e f f g g" "k k l l j j" "k k l l j j" "k k l l j j" "d d m m n n" "d d m m n n" "d d m m n n"}
@@ -1313,19 +1394,23 @@ main:has(> .pgtop){padding-top:0}
 }
 .jv-hero{background:#DCE7F1}
 .jv-hero .jv-in{background:linear-gradient(180deg,#0B61F4 0,#2F7FF5 64px,#7FB1F0 160px,#B9D0E8 270px,#DCE7F1 400px);padding-bottom:34px}
-.jv .jv-lede{display:block;font-size:17.5px;line-height:1.45;font-weight:600;color:var(--so-ink);margin:12px auto 0;max-width:31ch}
-.jv-vbox{position:relative;z-index:1;width:min(100%,330px);margin:22px auto 0;aspect-ratio:9/16;border-radius:30px;overflow:hidden;background:#0F2748;box-shadow:0 0 0 6px #fff,0 30px 50px -22px rgba(15,39,72,.55);isolation:isolate}
+.jv .jv-lede{display:block;font-size:16.5px;line-height:1.4;font-weight:600;color:var(--so-ink);margin:8px auto 0;max-width:32ch}
+.jv .jv-lockup{padding-bottom:30px}
+.jv .jv-lockup .so-lock{font-size:clamp(24px,7.4vw,40px)}
+.jv .jv-h1{font-size:clamp(1.45rem,6.6vw,2.15rem);margin-top:10px}
+.jv-hero .jv-in{padding-top:calc(82px + var(--so-ck,0px))}
+.jv-vbox{position:relative;z-index:1;height:min(560px,60svh);width:auto;max-width:100%;margin:16px auto 0;aspect-ratio:9/16;border-radius:30px;overflow:hidden;background:#0F2748;box-shadow:0 0 0 6px #fff,0 30px 50px -22px rgba(15,39,72,.55);isolation:isolate}
 .jv-video{display:block;width:100%;height:100%;object-fit:cover;background:#0F2748}
-.jv-play{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:14px;padding:0 16px 30px;border:0;margin:0;background:linear-gradient(180deg,rgba(8,30,70,0) 48%,rgba(8,30,70,.66) 100%);color:#fff;cursor:pointer;font:inherit;-webkit-tap-highlight-color:transparent;transition:opacity .28s var(--e-out)}
+.jv-play{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:12px;padding:24% 16px 0;border:0;margin:0;background:none;color:#fff;cursor:pointer;font:inherit;-webkit-tap-highlight-color:transparent;transition:opacity .28s var(--e-out)}
 .jv-play-c{display:grid;place-items:center;width:86px;height:86px;border-radius:50%;background:#FFD900;box-shadow:0 0 0 10px rgba(255,255,255,.42),0 16px 28px -8px rgba(0,0,0,.45);transition:transform .3s var(--so-spring)}
 .jv-play-c svg{width:34px;height:34px;margin-left:6px;fill:#0F2748}
-.jv-play-t{display:flex;flex-direction:column;align-items:center;font-weight:800;font-size:19px;line-height:1.15;text-shadow:0 1px 10px rgba(0,0,0,.4)}
-.jv-play-t small{font-weight:700;font-size:13.5px;margin-top:5px;opacity:.92}
+.jv-play-t{display:flex;flex-direction:column;align-items:center;font-weight:800;font-size:17px;line-height:1.15;background:rgba(15,39,72,.72);padding:8px 16px 9px;border-radius:14px}
+.jv-play-t small{font-weight:700;font-size:12.5px;margin-top:3px;color:#CFE6FF}
 .jv-play:hover .jv-play-c{transform:scale(1.07)}
 .jv-play:active .jv-play-c{transform:scale(.95)}
 .jv-play:focus-visible{outline:3px solid #FFD900;outline-offset:-8px;border-radius:30px}
 .jv-on .jv-play{opacity:0;pointer-events:none}
-.jv .jv-deal{z-index:2;margin-top:-24px}
+.jv .jv-deal{z-index:2;margin-top:18px}
 .jv .jv-price-l{min-width:0}
 .jv-price-l span{display:block;font-weight:800;font-size:16px;line-height:1.2;color:#fff;margin-top:5px}
 .jv .so-price-r{flex:none}
@@ -1339,7 +1424,8 @@ main:has(> .pgtop){padding-top:0}
 .jv-end-call:hover{color:#0B61F4}
 .jv-end-call:focus-visible{outline:3px solid #0B61F4;outline-offset:3px;border-radius:6px}
 @media(min-width:600px){
-  .jv-vbox{width:340px;margin-top:28px}
+  .jv-vbox{height:min(600px,62svh);margin-top:24px}
+  .jv-hero .jv-in{padding-top:calc(104px + var(--so-ck,0px))}
   .jv .jv-lede{font-size:19px}
 }
 @media(min-width:1000px){
@@ -1348,7 +1434,8 @@ main:has(> .pgtop){padding-top:0}
   .jv-lockup{grid-area:lock}
   .jv-h1{grid-area:h1}
   .jv .jv-lede{grid-area:lede;margin-left:0;max-width:30ch}
-  .jv-vbox{grid-area:vid;align-self:center;width:360px;margin:0}
+  .jv-vbox{grid-area:vid;align-self:center;height:min(640px,72svh);margin:0}
+  .jv-hero .jv-in{padding-top:calc(120px + var(--so-ck,0px))}
   .jv .jv-deal{grid-area:deal;margin:28px 0 0;max-width:460px}
   .jv-ticks{grid-area:ticks;justify-content:flex-start;align-self:start}
 }
@@ -1552,11 +1639,68 @@ main:has(> .pgtop){padding-top:0}
 <ul class="so-tr-seals so-rv" aria-label="Why Sydney homes choose us"><li style="--i:0"><a class="so-tr-a" href="/filtered-for-life" aria-label="Filtered for Life, lifetime warranty. Go to the Filtered for Life plan"><span class="so-tr-seal so-tr-seal--ffl" aria-hidden="true"></span><span class="so-tr-t"><b><span class="so-tr-w">Filtered for Life</span><span class="so-tr-n">Lifetime</span></b><small><span class="so-tr-w">Lifetime warranty</span><span class="so-tr-n">warranty</span></small></span></a></li><li style="--i:1"><a class="so-tr-a" href="https://search.google.com/local/reviews?placeid=ChIJETR1IheGoY4R18q6hxA3eCs" target="_blank" rel="noopener" aria-label="5.0 on Google, 36 Google reviews. Read them on Google, opens in a new tab"><span class="so-tr-seal so-tr-seal--google" aria-hidden="true"><svg class="so-tr-g" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.5 12.3c0-.9-.1-1.5-.3-2.2H12v4.1h6.5c-.1 1.1-.8 2.7-2.4 3.8l3.7 2.9c2.2-2 3.7-5 3.7-8.6Z"/><path fill="#34A853" d="M12 24c3.2 0 5.9-1.1 7.9-2.9l-3.7-2.9c-1 .7-2.4 1.2-4.2 1.2-3.1 0-5.8-2.1-6.8-5l-3.9 3C3.3 21.3 7.3 24 12 24Z"/><path fill="#FBBC05" d="M5.2 14.4A7.3 7.3 0 0 1 4.8 12c0-.8.2-1.6.4-2.4l-3.9-3A12 12 0 0 0 0 12c0 1.9.5 3.8 1.3 5.4l3.9-3Z"/><path fill="#EA4335" d="M12 4.6c2.2 0 3.7 1 4.6 1.8L20 3.2C17.9 1.2 15.2 0 12 0 7.3 0 3.3 2.7 1.3 6.6l3.9 3c1-2.9 3.7-5 6.8-5Z"/></svg></span><span class="so-tr-t"><b><span class="so-tr-w">5.0 on Google</span><span class="so-tr-n">5.0</span></b><small><span class="so-tr-w">36 Google reviews</span><span class="so-tr-n">Google</span></small></span></a></li><li style="--i:2"><a class="so-tr-a" href="/licensed-plumber-water-filter-sydney" aria-label="Licensed plumber, NSW licence 461511C. Go to our licensed plumber page"><span class="so-tr-seal so-tr-seal--blue" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 6.5a4 4 0 0 0-5.3 5.1L4 16.8V20h3.2l5.2-5.2a4 4 0 0 0 5.1-5.3l-2.4 2.4-2.8-.4-.4-2.8 2.6-2.2Z"/></svg></span><span class="so-tr-t"><b><span class="so-tr-w">Licensed plumber</span><span class="so-tr-n">Licensed</span></b><small><span class="so-tr-w">NSW Lic. 461511C</span><span class="so-tr-n">plumber</span></small></span></a></li><li style="--i:3"><a class="so-tr-a" href="/resources#areas-we-cover" aria-label="Sydney based, we install and service. Go to the areas we cover"><span class="so-tr-seal so-tr-seal--navy" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.4"/></svg></span><span class="so-tr-t"><b><span class="so-tr-w">Sydney based</span><span class="so-tr-n">Sydney</span></b><small><span class="so-tr-w">We install and service</span><span class="so-tr-n">based</span></small></span></a></li><li style="--i:4"><a class="so-tr-a" href="/watermark-certified-water-filter-sydney" aria-label="WaterMark certified. Go to every certificate"><span class="so-tr-seal so-tr-seal--wm" aria-hidden="true"><img src="/media/cert-watermark.webp" alt="" width="851" height="583" loading="lazy" decoding="async"></span><span class="so-tr-t"><b><span class="so-tr-w">WaterMark certified</span><span class="so-tr-n">WaterMark</span></b><small><span class="so-tr-w">Read every certificate</span><span class="so-tr-n">certified</span></small></span></a></li></ul>
 </div>
 </div>
+<section class="so-sec so-sys-sec" id="system" aria-label="The Pure Home Reserve system">
+<div class="so-w">
+<div class="so-sys">
+<p class="so-k so-rv">The cabinet</p>
+<h2 class="so-h2 so-sys-h so-rv" id="so-sys-h">Built to a higher standard.</h2>
+<div class="so-sys-main so-rv">
+<figure class="so-sys-fig">
+<img class="so-sys-img" src="/media/products/photos/reserve-colours/dover-white.webp" alt="The Pure Home Reserve, a white stainless steel cabinet with a rounded hood, a key lock front panel and a brass inlet on its side" width="1200" height="896" loading="lazy" decoding="async">
+<svg viewBox="0 0 1200 896" preserveAspectRatio="none" aria-hidden="true"><line x1="534" y1="167" x2="212" y2="108"/><line x1="795" y1="249" x2="1012" y2="180"/><line x1="372" y1="462" x2="165" y2="392"/><line x1="750" y1="819" x2="1004" y2="792"/></svg>
+<span class="so-sys-pins" aria-hidden="true"><i class="so-sys-dot" style="--x:46.67%;--y:19.20%"></i><i class="so-sys-dot" style="--x:64.17%;--y:28.68%"></i><i class="so-sys-dot" style="--x:33.08%;--y:52.46%"></i><i class="so-sys-dot" style="--x:60.33%;--y:91.74%"></i><i class="so-sys-pin" style="--x:17.67%;--y:12.05%">1</i><i class="so-sys-pin" style="--x:84.33%;--y:20.09%">2</i><i class="so-sys-pin" style="--x:13.75%;--y:43.75%">3</i><i class="so-sys-pin" style="--x:83.67%;--y:88.39%">5</i></span>
+</figure>
+<figure class="so-sys-open">
+<img class="so-sys-img" src="/media/summer-offer-2026/sys-open-480.webp" srcset="/media/summer-offer-2026/sys-open-480.webp 480w, /media/summer-offer-2026/sys-open-720.webp 720w, /media/summer-offer-2026/sys-open-960.webp 960w" sizes="(max-width:599px) 50vw, (max-width:1099px) 27vw, 280px" alt="An open Pure Home Reserve at a Sydney home, three full size black filter housings labelled 1st, 2nd and 3rd Stage" width="720" height="960" loading="lazy" decoding="async">
+<svg viewBox="0 0 720 960" preserveAspectRatio="none" aria-hidden="true"><line x1="355" y1="640" x2="610" y2="560"/></svg>
+<span class="so-sys-pins" aria-hidden="true"><i class="so-sys-dot" style="--x:49.31%;--y:66.67%"></i><i class="so-sys-pin" style="--x:84.72%;--y:58.33%">4</i></span>
+<figcaption>Inside</figcaption>
+</figure>
+<figure class="so-sys-cmp">
+<img class="so-sys-img" src="/media/summer-offer-2026/sys-compare-480.webp" srcset="/media/summer-offer-2026/sys-compare-480.webp 480w, /media/summer-offer-2026/sys-compare-720.webp 720w, /media/summer-offer-2026/sys-compare-960.webp 960w" sizes="(max-width:599px) 50vw, (max-width:1099px) 27vw, 280px" alt="Our 20 inch cartridge held up beside a 10 inch cartridge. Ours is twice as tall" width="720" height="960" loading="lazy" decoding="async">
+<span class="so-sys-tags" aria-hidden="true"><i class="so-sys-tag so-sys-tag-a" style="--x:6%;--y:16.5%">Ours 20&nbsp;inch</i><i class="so-sys-tag so-sys-tag-b" style="--x:68%;--y:29.5%">10&nbsp;inch</i></span>
+</figure>
+<div class="so-sys-size">
+<p class="so-sys-n"><b>20</b><span>inch cartridges</span></p>
+<p class="so-sys-p">Full size 20&nbsp;&times;&nbsp;4.5&nbsp;inch, for full flow and high capacity. Some systems use 10&nbsp;inch.</p>
+</div>
+<div class="so-sys-col">
+<p class="so-sys-n"><b>22</b><span>colours</span></p>
+<p class="so-sys-p">Matched to COLORBOND&reg;. Custom colours on&nbsp;request.</p>
+<ul class="so-sys-sw" role="img" aria-label="The 22 cabinet colours: Dover White, Surfmist, Southerly, Shale Grey, Evening Haze, Classic Cream, Paperbark, Dune, Bluegum, Windspray, Wallaby, Gully, Pale Eucalypt, Jasper, Basalt, Woodland Grey, Cottage Green, Manor Red, Deep Ocean, Ironstone, Monument, Night Sky"><li style="--c:#F4F3EE"></li><li style="--c:#E4E2D5"></li><li style="--c:#D2D1CB"></li><li style="--c:#BDBFBA"></li><li style="--c:#C5C2AA"></li><li style="--c:#E9DCB8"></li><li style="--c:#CABFA4"></li><li style="--c:#B1ADA3"></li><li style="--c:#969799"></li><li style="--c:#888B8A"></li><li style="--c:#7F7C78"></li><li style="--c:#857E73"></li><li style="--c:#7C846A"></li><li style="--c:#6C6153"></li><li style="--c:#6D6C6E"></li><li style="--c:#4B4C46"></li><li style="--c:#304C3C"></li><li style="--c:#5E1D0E"></li><li style="--c:#364152"></li><li style="--c:#3E434C"></li><li style="--c:#323233"></li><li style="--c:#000000"></li></ul>
+</div>
+<ol class="so-sys-key" aria-label="What the cabinet is made of"><li><i>1</i><span><b>40 kg of stainless steel</b><span>Corrosion resistant, with a UV&nbsp;stable powder&nbsp;coat.</span></span></li><li><i>2</i><span><b>Lead free brass</b><span>25&nbsp;mm inlet and outlet.</span></span></li><li><i>3</i><span><b>Key lock front panel</b><span>Keeps the cabinet closed and&nbsp;secure.</span></span></li><li><i>4</i><span><b>Three full size stages inside</b><span>With a gauge on every&nbsp;stage.</span></span></li><li><i>5</i><span><b>Freestanding, wall or frame mount</b><span>Pre-assembled, fitted at your&nbsp;mains.</span></span></li></ol>
+</div>
+<p class="so-fine so-sys-fine">Cabinet specifications as published by the manufacturer. Colours shown are a guide. COLORBOND&reg; and the colour names are registered trade marks of BlueScope Steel&nbsp;Limited.</p>
+</div>
+<h3 class="so-sub so-cuts-h so-rv">9 stages of filtration, inside 3 cartridges.</h3>
+<ol class="so-cuts" aria-label="The three cartridges, cut open">
+<li class="so-cut so-rv" data-so-cut><div class="so-cut-h"><div><p class="so-cut-k">Cartridge 1</p><h4>Sediment</h4></div><p class="so-cut-n"><b>3</b><span>stages</span></p></div>
+<figure class="so-cut-fig"><div class="so-cut-in"><img src="/media/summer-offer-2026/cut-sediment-520.webp" srcset="/media/summer-offer-2026/cut-sediment-520.webp 520w, /media/summer-offer-2026/cut-sediment-1000.webp 1000w" sizes="(max-width:599px) 80vw, (max-width:1199px) 30vw, 330px" alt="Sediment cartridge cut open to show its three layers" width="1000" height="1284" loading="lazy" decoding="async"><svg viewBox="0 0 1000 1284" preserveAspectRatio="none" aria-hidden="true"><line x1="321" y1="750" x2="60" y2="640"/><line x1="715" y1="520" x2="940" y2="430"/><line x1="640" y1="780" x2="940" y2="880"/></svg><span class="so-cut-pins" aria-hidden="true"><i class="so-dot" style="--x:32.1%;--y:58.4%"></i><i class="so-pin" style="--x:6.0%;--y:49.8%">1</i><i class="so-dot" style="--x:71.5%;--y:40.5%"></i><i class="so-pin" style="--x:94.0%;--y:33.5%">2</i><i class="so-dot" style="--x:64.0%;--y:60.7%"></i><i class="so-pin" style="--x:94.0%;--y:68.5%">3</i></span></div></figure>
+<ul class="so-cut-l"><li><i>1</i><span><b>Outer layer</b> <span>5&nbsp;micron</span></span></li><li><i>2</i><span><b>Middle layer</b> <span>2.5&nbsp;micron</span></span></li><li><i>3</i><span><b>Inner layer</b> <span>1&nbsp;micron</span></span></li></ul>
+<p class="so-cut-d">Catches sand, silt and rust first.</p></li>
+<li class="so-cut so-rv" data-so-cut style="--d:.08s"><div class="so-cut-h"><div><p class="so-cut-k">Cartridge 2</p><h4>Coconut carbon</h4></div><p class="so-cut-n"><b>1</b><span>stage</span></p></div>
+<figure class="so-cut-fig"><div class="so-cut-in"><img src="/media/summer-offer-2026/cut-carbon-520.webp" srcset="/media/summer-offer-2026/cut-carbon-520.webp 520w, /media/summer-offer-2026/cut-carbon-1000.webp 1000w" sizes="(max-width:599px) 80vw, (max-width:1199px) 30vw, 330px" alt="Coconut carbon cartridge cut open to show the solid carbon block" width="1000" height="1284" loading="lazy" decoding="async"><svg viewBox="0 0 1000 1284" preserveAspectRatio="none" aria-hidden="true"><line x1="705" y1="540" x2="930" y2="470"/></svg><span class="so-cut-pins" aria-hidden="true"><i class="so-dot" style="--x:70.5%;--y:42.1%"></i><i class="so-pin" style="--x:93.0%;--y:36.6%">4</i></span></div></figure>
+<ul class="so-cut-l"><li><i>4</i><span><b>Carbon block</b> <span>0.5&nbsp;micron</span></span></li><li class="so-cut-x"><span>About 2.45&nbsp;kg of coconut carbon.</span></li></ul>
+<p class="so-cut-d">Helps remove chlorine and chloramine.</p></li>
+<li class="so-cut so-rv" data-so-cut style="--d:.16s"><div class="so-cut-h"><div><p class="so-cut-k">Cartridge 3</p><h4 class="so-cut-logo"><img src="/media/summer-offer-2026/hydro-flow.svg" alt="0.22 micron Hydro-Flow" width="609" height="112" loading="lazy" decoding="async"></h4></div><p class="so-cut-n"><b>5</b><span>stages</span></p></div>
+<figure class="so-cut-fig"><div class="so-cut-in"><img src="/media/summer-offer-2026/cut-hydro-flow-520.webp" srcset="/media/summer-offer-2026/cut-hydro-flow-520.webp 520w, /media/summer-offer-2026/cut-hydro-flow-1000.webp 1000w" sizes="(max-width:599px) 80vw, (max-width:1199px) 30vw, 330px" alt="Hydro-Flow cartridge cut open to show the pleated fabric layers and two carbon cores" width="1000" height="1284" loading="lazy" decoding="async"><svg viewBox="0 0 1000 1284" preserveAspectRatio="none" aria-hidden="true"><line x1="305" y1="540" x2="150" y2="470"/><line x1="652" y1="446" x2="930" y2="330"/><line x1="573" y1="645" x2="930" y2="740"/></svg><span class="so-cut-pins" aria-hidden="true"><i class="so-dot" style="--x:30.5%;--y:42.1%"></i><i class="so-pin so-pin-w" style="--x:15.0%;--y:36.6%">5&#8202;6&#8202;7</i><i class="so-dot" style="--x:65.2%;--y:34.7%"></i><i class="so-pin" style="--x:93.0%;--y:25.7%">8</i><i class="so-dot" style="--x:57.3%;--y:50.2%"></i><i class="so-pin" style="--x:93.0%;--y:57.6%">9</i></span></div></figure>
+<ul class="so-cut-l"><li><i class="so-w3">5&#8202;6&#8202;7</i><span><b>Three fabric layers</b> <span>down to 0.22&nbsp;micron</span></span></li><li><i>8</i><span><b>First carbon core</b></span></li><li><i>9</i><span><b>Second carbon core</b></span></li></ul>
+<p class="so-cut-d">Helps remove PFAS and microplastics.</p></li>
+</ol>
+<div class="so-out">
+<h3 class="so-out-h so-rv">Helps take out</h3>
+<ul class="so-chips" data-so-chips><li class="so-chip so-chip-x" style="--i:0"><i class="so-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#so-i-x"/></svg></i><span>Chlorine</span></li><li class="so-chip so-chip-x" style="--i:1"><i class="so-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#so-i-x"/></svg></i><span>Chloramine</span></li><li class="so-chip so-chip-x" style="--i:2"><i class="so-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#so-i-x"/></svg></i><span>VOCs</span></li><li class="so-chip so-chip-x" style="--i:3"><i class="so-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#so-i-x"/></svg></i><span>Microplastics</span></li><li class="so-chip so-chip-x" style="--i:4"><i class="so-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#so-i-x"/></svg></i><span>PFAS</span></li><li class="so-chip so-chip-keep"><i class="so-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#so-i-tick"/></svg></i><span>Keeps the good minerals in</span></li></ul>
+<p class="so-lic so-rv"><i class="so-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#so-i-shield"/></svg></i><span>Installed at your mains by a licensed plumber. Lic. 461511C.</span></p>
+<p class="so-fine">Filtration performance as published by the manufacturer. The cut open pictures are illustrations, not to scale.</p>
+</div>
+</div>
+</section>
 <section class="so-sec so-water-sec" id="installs" aria-labelledby="jv-inst-h">
 <div class="so-w">
-<p class="so-k so-rv">The Pure Home Reserve</p>
+<p class="so-k so-rv">Real installs</p>
 <h2 class="so-h2 so-rv" id="jv-inst-h">Clean water at every tap and every shower.</h2>
-<p class="so-lede so-rv">It sits where the water comes into your home. Three cartridges. Nine&nbsp;stages. A 10 year manufacturer warranty.</p>
+<p class="so-lede so-rv">It sits where the water comes into your home, with a 10&nbsp;year manufacturer&nbsp;warranty.</p>
 <div class="so-gal">
 <h3 class="so-gal-h so-rv">Our most premium system, installed by Sydney&rsquo;s number one local filtration&nbsp;specialist.</h3>
 <ul class="so-gal-grid">
