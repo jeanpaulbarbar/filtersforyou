@@ -40,6 +40,11 @@
       "permanent": false
     },
     {
+      "source": "/whole-house-landing",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
       "source": "/pure-home",
       "destination": "/pure-home-water-filter-sydney",
       "statusCode": 301

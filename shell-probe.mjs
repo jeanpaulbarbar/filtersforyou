@@ -13,6 +13,11 @@
      node shell-probe.mjs whole-house-water-filter-sydney.html
      node shell-probe.mjs --widths 1440,390 <page>
      node shell-probe.mjs --json                 # machine-readable, for the gate
+     node shell-probe.mjs --ref _shell-source.html index.html
+                                                 # the homepage against the frozen shell source.
+                                                 # Since 12 Dec 2026 the homepage is a stamped page too
+                                                 # and the source is _shell-source.html. With no --ref
+                                                 # every page is still measured against the homepage.
 */
 import puppeteer from 'puppeteer';
 import fs from 'fs';
@@ -29,6 +34,7 @@ const takeFlag = (name, dflt) => {
   const v = argv[i + 1]; argv.splice(i, 2); return v;
 };
 const widths = String(takeFlag('--widths', '1440,1280,900,390')).split(',').map(Number);
+const refPage = String(takeFlag('--ref', ''));
 const asJson = argv.includes('--json');
 let pages = argv.filter(a => !a.startsWith('--'));
 if (!pages.length) {
@@ -213,7 +219,7 @@ const diff = (A, B) => {
 const browser = await puppeteer.launch({ headless: true, args: ['--font-render-hinting=none'] });
 const report = [];
 for (const width of widths) {
-  const home = await measure(browser, `${BASE}/`, width);
+  const home = await measure(browser, `${BASE}/${refPage}`, width);
   for (const pg of pages) {
     const got = await measure(browser, `${BASE}/${pg.replace(/\.html$/, '')}`, width);
     for (const state of ['top', 'scrolled', 'menu']) {

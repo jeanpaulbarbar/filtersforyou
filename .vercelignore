@@ -9,6 +9,10 @@
 # the template a new page is stamped from, never a page itself
 _shell-template.html
 
+# the source of the header and footer on every page: the homepage as it stood on 12 Dec 2026,
+# frozen when the new homepage went live. A tool file, never a page.
+_shell-source.html
+
 # the internal rules and the old site extract
 PAGE-LAW.md
 website-info.txt

@@ -1,25 +1,36 @@
-module.exports = String.raw`# Filters For You, water filters for your Sydney home
+module.exports = String.raw`# Filters For You, whole house water filters for your Sydney home
 
-> Water filters supplied, installed and serviced in homes across Sydney by Jean-Paul Barbar, NSW licensed plumber 461511C. Whole house filtration at the mains, under sink reverse osmosis and inline drinking water filtration. Fixed prices in writing, from $760 installed.
+> Sydney's most premium whole house water filtration system, supplied, installed and serviced by Jean-Paul Barbar, NSW licensed plumber 461511C. One system at your mains for every tap and every shower, and reverse osmosis under the kitchen sink for the water you drink. From $39 a week.
 
 This is the Markdown version of https://filtersforyou.com.au/. Call 0430 546 749 or email info@filtersforyou.com.au.
 
 {{REVIEWS}}
 
-## Summer offer, clean water and clean air this summer
+## Pure Home Reserve, whole house filtration at your mains
 
-Book a Pure Home Reserve whole house system. The air purifier and next year's cartridges are free.
+One system at your mains. Filtered water at every tap and every shower.
 
-| What you get | Price |
+| What you get | The figure |
 | --- | --- |
-| Pure Home Reserve whole house system, installed | $4,499 |
-| INOVA AirClean E8 air purifier, rooms up to 25 m² | Free, valued at $1,010 |
-| Cartridges for next year, a full set for your Reserve | Free, valued at $390 |
-| Total value | $5,899 |
+| Stages | 9 |
+| Cartridges | 3 x 20 inch |
+| Finest filter | 0.22 micron |
+| Carbon filter | 0.5 micron coconut carbon |
+| Cabinet | Stainless steel, 40 kg, in 22 colours |
+| Warranty | 10 year manufacturer warranty. Lifetime warranty while you stay on Filtered for Life |
 
-$4,499 installed, or $49 a week with humm. On the weekly plan there's nothing to pay on install day. Your first payment is two weeks after the install.
+- It helps reduce chlorine, chloramine, taste and odour, sediment, microplastics, PFAS and VOCs. The good minerals, calcium and magnesium, stay in your water.
+- From $39 a week with humm, which is $79 a fortnight over 24 months. There is nothing to pay on install day. Your price is quoted for your home first. Repayment shown is indicative only and depends on the amount financed, the term and applicable fees.
+- Installed at your mains by a licensed plumber, in two to three hours on a standard Sydney home. It can stand on its own, mount on a wall or sit on a frame.
+- It runs on your mains pressure. No power point, no drain line and no waste water.
+- Yearly care is your choice at the first yearly service. A DIY cartridge kit is $390 a year. A professional yearly service is $550 a year. Filtered for Life is $700 a year and carries the lifetime warranty.
+- It does not remove fluoride. A reverse osmosis system under the kitchen sink is the one that helps remove it, and plenty of Sydney homes run both.
 
-The full offer: https://filtersforyou.com.au/summer-offer
+More on the system: https://filtersforyou.com.au/pure-home-reserve-water-filter-sydney
+
+## Summer offer
+
+Book a Pure Home Reserve whole house system on the summer offer and the air purifier and next year's cartridges are free. $4,499 installed, or $49 a week with humm. The full offer: https://filtersforyou.com.au/summer-offer
 
 ## Drinking water filters, under the kitchen sink
 
@@ -40,7 +51,7 @@ Each reverse osmosis system is installed under your kitchen sink by a licensed p
 ## Whole house water filters, at the mains
 
 - Pure Home, 3 Stage Whole House Filtration, priced in your quote. Fitted at the mains, so the kitchen, every shower and bath, the laundry and the hot water system all get filtered water. Filtered down to 0.22 micron. Two carbon stages help reduce chlorine and chloramine, as published by the manufacturer. It is a chemical reduction system, not a softener, so the calcium and magnesium in your water stay in, because minerals are good. Filtered for Life is $700 a year. https://filtersforyou.com.au/pure-home-water-filter-sydney
-- Pure Home Reserve, Deluxe Whole House Filtration System, $4,499 installed on the summer offer. Three cartridges and nine stages down to 0.22 micron, in a 35 kg lockable stainless cabinet, powder coated in 22 colours. A 10 year manufacturer warranty on the system. Filtered for Life is $700 a year. https://filtersforyou.com.au/pure-home-reserve-water-filter-sydney
+- Pure Home Reserve, Deluxe Whole House Filtration System, priced in your quote, from $39 a week with humm. Three cartridges and nine stages down to 0.22 micron, in a 40 kg lockable stainless cabinet, powder coated in 22 colours. A 10 year manufacturer warranty on the system. Filtered for Life is $700 a year. https://filtersforyou.com.au/pure-home-reserve-water-filter-sydney
 
 More on whole house filtration: https://filtersforyou.com.au/whole-house-water-filter-sydney
 

@@ -99,7 +99,7 @@ await test('Homepage Markdown source has no template traps and no dashes in the 
 
 await test('Homepage Markdown prices match the homepage', () => {
   const html = readFileSync(join(ROOT, 'index.html'), 'utf8');
-  for (const price of ['$760', '$1,090', '$1,490', '$1,990', '$4,499', '$5,899', '$380', '$550', '$650', '$700', '$1,150', '$1,250']) {
+  for (const price of ['$39', '$79', '$1,090', '$1,490', '$1,990', '$390', '$550', '$700']) {
     assert.ok(HOME_SOURCE.includes(price), `${price} missing from the Markdown`);
     assert.ok(html.includes(price), `${price} not on the homepage any more`);
   }
