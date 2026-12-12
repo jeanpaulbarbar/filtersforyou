@@ -8,7 +8,7 @@ This is the Markdown version of https://filtersforyou.com.au/. Call 0430 546 749
 
 ## Pure Home Reserve, whole house filtration at your mains
 
-One system at your mains. Filtered water at every tap and every shower.
+Whole house filtration is one system fitted at your water main, where water enters your home, so every tap, shower, bath, laundry and appliance runs filtered water. The Pure Home Reserve is Sydney's most premium whole house filtration system: nine stages, down to 0.22 micron, inside a stainless steel cabinet.
 
 | What you get | The figure |
 | --- | --- |
@@ -27,10 +27,6 @@ One system at your mains. Filtered water at every tap and every shower.
 - It does not remove fluoride. A reverse osmosis system under the kitchen sink is the one that helps remove it, and plenty of Sydney homes run both.
 
 More on the system: https://filtersforyou.com.au/pure-home-reserve-water-filter-sydney
-
-## Summer offer
-
-Book a Pure Home Reserve whole house system on the summer offer and the air purifier and next year's cartridges are free. $4,499 installed, or $49 a week with humm. The full offer: https://filtersforyou.com.au/summer-offer
 
 ## Drinking water filters, under the kitchen sink
 
@@ -91,7 +87,7 @@ Refer a friend. When they install Pure Essential or above, your next year's cart
 
 ## Who installs it
 
-Jean-Paul holds NSW plumbing licence 461511C and installs every system himself. Each one is tested, commissioned and explained before we leave, and your price is in writing before we start. The person who quotes your system is the person who installs it and comes back to service it.
+Filters For You is run by Jean-Paul Barbar, who holds NSW plumbing licence 461511C. Every system is installed by a licensed plumber, then tested, commissioned and explained before we leave, and your price is in writing before we start.
 
 WaterMark is the Australian certification for plumbing products connected to the mains, and the reverse osmosis systems we install carry it. Their filtration media is manufactured in compliance with NSF/ANSI standards. https://filtersforyou.com.au/watermark-certified-water-filter-sydney
 
@@ -105,13 +101,25 @@ Spread the cost with humm. Up to 24 months interest free, on 12, 18 or 24 month 
 
 ## Questions
 
+### What is whole house filtration?
+
+One system fitted at your water main, where water enters your home, so every tap, shower, bath, laundry and appliance runs filtered water. The Pure Home Reserve does it in nine stages, down to 0.22 micron, inside a stainless steel cabinet.
+
+### Who installs premium whole house filtration in Sydney?
+
+Filters For You, a Sydney water filtration business run by Jean-Paul Barbar, NSW licensed plumber 461511C. We supply, install and service the Pure Home Reserve across Sydney, and every home is quoted first, in writing.
+
+### How much does whole house filtration cost?
+
+Every home is quoted first. From $39 a week with humm, which is $79 a fortnight over 24 months. There is nothing to pay on install day. Repayment shown is indicative only and depends on the amount financed, the term and applicable fees.
+
 ### How much does water filter installation cost in Sydney?
 
 Every price includes supply and installation by a licensed plumber. Pure Flow is $760 installed. Reverse osmosis starts at $1,090 for the 4 stage Pure Essential, then $1,490 for the 7 stage hydrogen rich Pure Premium and $1,990 for the smart Pure Luxe. The whole house system at the mains and Pure Home Reserve are both priced in your quote. Your price is quoted in writing before we start.
 
 ### Do you need a licensed plumber to install a water filter in NSW?
 
-Yes. Anything connected to the mains plumbing has to be installed by a licensed plumber. Jean-Paul Barbar holds NSW plumbing licence 461511C and does the installs himself.
+Yes. Anything connected to the mains plumbing has to be installed by a licensed plumber. Filters For You is run by Jean-Paul Barbar, who holds NSW plumbing licence 461511C, and every Filters For You water filter installation is done by a licensed plumber.
 
 ### What does the lifetime warranty cover?
 
