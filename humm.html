@@ -627,6 +627,10 @@ html:not(.hm-js) #hm .rc-sys--quote{display:none}
 #hm .rclist .tot dd{font-size:clamp(1.3rem,2vw,1.6rem);color:var(--ink-blue)}
 #hm .rcres.term .rchint{display:none}
 #hm .rcres.term .rclist{display:block}
+#hm .rcday{display:none;margin:0;font-size:14px;line-height:1.4;font-weight:600;color:var(--ink)}
+#hm .rcday b{font-weight:800}
+#hm .rcres.term .rcday{display:block}
+#hm .rcres.asking .rcday,#hm .rcres.finished .rcday{display:none}
 #hm .rcgo{display:grid;gap:8px}
 #hm .rcgo .btn,#hm .rcask .btn{--bg:var(--ink-blue);--fg:#fff;--bgh:var(--tang);--fgh:#fff;--ringh:transparent;width:100%;justify-content:center;font-size:17px;min-height:56px}
 #hm .rcgo .btn i,#hm .rcask .btn i{background:rgba(255,255,255,.16)}
@@ -1374,11 +1378,11 @@ html:not(.hm-js) #hm .fq[open] .chev{transform:rotate(180deg)}
         <p class="rchint" id="rcHint" aria-live="polite">Tap a term to see the bill: what it costs and what it adds up to.</p>
         <dl class="rclist" id="rcList" aria-live="polite">
           <div><dt>System cost</dt><dd id="rcRowSys">&mdash;</dd></div>
-          <div><dt>Merchant fee<small>the cost of having this plan available to you</small></dt><dd id="rcRowMf">&mdash;</dd></div>
-          <div><dt>Establishment fee</dt><dd id="rcRowEst">&mdash;</dd></div>
-          <div><dt>Monthly fee, separate<small id="rcRowAcctSub"></small></dt><dd id="rcRowAcct">&mdash;</dd></div>
+          <div><dt>Establishment and merchant fee<small>humm&rsquo;s establishment fee and the cost of having this plan</small></dt><dd id="rcRowMf">&mdash;</dd></div>
+          <div><dt>Monthly account fee<small id="rcRowAcctSub"></small></dt><dd id="rcRowAcct">&mdash;</dd></div>
           <div class="tot"><dt>Total amount payable<small id="rcRowPer"></small></dt><dd id="rcRowTot">&mdash;</dd></div>
         </dl>
+        <p class="rcday" id="rcDay" aria-live="polite"></p>
         <div class="rcgo">
           <button class="btn" type="button" id="rcGo"><i><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></i><span>Request this <span class="hm-l3">payment </span>plan</span></button>
           <p class="rcnote">We call you, confirm the price in writing, and send you humm&rsquo;s link to apply.</p>
@@ -1425,16 +1429,14 @@ html:not(.hm-js) #hm .fq[open] .chev{transform:rotate(180deg)}
         <div class="hm-ex__bill">
           <dl class="hm-bill" data-hm-bill>
             <div style="--i:0"><dt><a href="/pure-premium-water-filter-sydney">Pure Premium</a>, installed<small>the listed price, including GST</small></dt><dd>$1,490.00</dd></div>
-            <div style="--i:1"><dt>Merchant fee<small>the cost of having this plan available to you</small></dt><dd>$156.41</dd></div>
-            <div class="sub" style="--i:2"><dt>Price with humm</dt><dd>$1,646.41</dd></div>
-            <div style="--i:3"><dt>Establishment fee<small>humm&rsquo;s, added to the amount financed</small></dt><dd>$80.00</dd></div>
-            <div class="sub" style="--i:4"><dt>Amount financed<small>repaid over 52 fortnights</small></dt><dd>$1,726.41</dd></div>
-            <div style="--i:5"><dt>Monthly fee, separate<small>$9.95 a month for 24 months, billed by humm</small></dt><dd>$238.80</dd></div>
-            <div class="tot" style="--i:6"><dt>Total amount payable</dt><dd>$1,965.21</dd></div>
+            <div style="--i:1"><dt>Establishment and merchant fee<small>humm&rsquo;s $80 establishment fee and the cost of having this plan</small></dt><dd>$236.41</dd></div>
+            <div class="sub" style="--i:2"><dt>Amount financed<small>repaid over 52 fortnights</small></dt><dd>$1,726.41</dd></div>
+            <div style="--i:3"><dt>Monthly account fee<small>a month for 24 months, billed by humm</small></dt><dd>$9.95</dd></div>
+            <div class="tot" style="--i:4"><dt>Total amount payable<small>over 24 months</small></dt><dd>$1,965.21</dd></div>
           </dl>
           <div class="hm-ftn">
             <b class="hm-ftn__n"><span class="wm"><span data-hm-up>$34</span></span></b>
-            <span class="hm-ftn__t"><b>a fortnight for 24 months</b><span>$1,726.41 over 52 fortnights is $33.20. We round the fortnightly figure up to the next whole dollar. The amount financed is the exact figure shown.</span></span>
+            <span class="hm-ftn__t"><b>a fortnight for 24 months</b><span>About $2.43 a day, less than a bottle of water. $1,726.41 over 52 fortnights is $33.20. We round the fortnightly figure up to the next whole dollar. The amount financed is the exact figure shown.</span></span>
           </div>
           <p class="hm-ex__note">Repayment shown is indicative only and depends on the amount financed, the term and applicable fees.</p>
         </div>
@@ -2941,7 +2943,7 @@ if (typeof module !== 'undefined' && module.exports) { module.exports = HummCalc
   var sendLbl = document.getElementById('rcSendLabel');
   var row = {
     sys: document.getElementById('rcRowSys'), mf: document.getElementById('rcRowMf'),
-    est: document.getElementById('rcRowEst'), acct: document.getElementById('rcRowAcct'),
+    acct: document.getElementById('rcRowAcct'), day: document.getElementById('rcDay'),
     acctSub: document.getElementById('rcRowAcctSub'), tot: document.getElementById('rcRowTot'),
     per: document.getElementById('rcRowPer')
   };
@@ -3050,11 +3052,10 @@ if (typeof module !== 'undefined' && module.exports) { module.exports = HummCalc
       } else {
         var q = termQuote(term);
         row.sys.textContent = money(combo.total);
-        row.mf.textContent = money(q.merchant_fee);
-        row.est.textContent = money(q.establishment_fee);
+        row.mf.textContent = money(Math.round((q.merchant_fee + q.establishment_fee) * 100) / 100);
         if (q.account_fee_monthly != null) {
-          row.acct.textContent = money(q.account_fee_monthly * q.months);
-          row.acctSub.textContent = money(q.account_fee_monthly) + ' a month for ' + q.months + ' months';
+          row.acct.textContent = money(q.account_fee_monthly);
+          row.acctSub.textContent = 'a month for ' + q.months + ' months, billed by humm';
           row.tot.textContent = money(q.total_amount_payable);
         } else {
           row.acct.textContent = 'humm’s monthly fee';
@@ -3062,6 +3063,11 @@ if (typeof module !== 'undefined' && module.exports) { module.exports = HummCalc
           row.tot.textContent = money(q.total_financed) + ' plus the monthly fee';
         }
         row.per.textContent = whole(q.fortnightly_displayed) + ' a fortnight for ' + q.months + ' months';
+        var perDay = Math.round(q.fortnightly_displayed / 14 * 100) / 100;
+        row.day.textContent = '';
+        var dayB = document.createElement('b'); dayB.textContent = 'About ' + money(perDay) + ' a day';
+        row.day.appendChild(dayB);
+        row.day.appendChild(document.createTextNode(perDay > 6 ? '.' : perDay >= 3 ? ', around the price of a bottle of water.' : ', less than a bottle of water.'));
         res.classList.add('term');
       }
     });
