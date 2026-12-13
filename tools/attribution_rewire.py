@@ -203,7 +203,6 @@ TARGETS = [
     "reverse-osmosis-water-filter-sydney.html",
     "reverse-osmosis-vs-whole-house-water-filter-sydney.html",
     "watermark-certified-water-filter-sydney.html",
-    "whole-house-water-filter-sydney.html",
 ]
 
 

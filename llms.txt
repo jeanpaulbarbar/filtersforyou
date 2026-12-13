@@ -37,7 +37,7 @@ Machine readable copies:
 
 1. https://filtersforyou.com.au | Homepage | Sydney's most premium whole house water filtration system, the Pure Home Reserve. Nine stages in three 20 inch cartridges down to 0.22 micron, in a stainless steel cabinet in 22 colours, supplied and installed at the mains by licensed plumber Jean-Paul Barbar (NSW licence 461511C), from $39 a week with humm. Reverse osmosis under the kitchen sink from $1,090 installed.
 2. https://filtersforyou.com.au/water-filter-systems | Water Filter Systems | Every system and both Deluxe packages: Pure Flow, Pure Essential, Pure Premium, Pure Luxe, Pure Home, Pure Home Reserve, Deluxe Home and Deluxe Home Reserve, plus three way mixers and filter taps.
-3. https://filtersforyou.com.au/whole-house-water-filter-sydney | Whole House Water Filtration System Sydney | Pure Home and Pure Home Reserve, fitted at the mains so every tap, shower, bath and appliance runs filtered. Filtered down to 0.22 micron. Helps reduce chlorine and chloramine, as published by the manufacturer. Calcium and magnesium stay in.
+3. https://filtersforyou.com.au/pure-home-water-filter-sydney | Pure Home Whole House Water Filter Sydney | The 3 stage whole house system, fitted at the mains so every tap, shower, bath and appliance runs filtered. Filtered down to 0.22 micron. Helps reduce chlorine and chloramine, as published by the manufacturer. Calcium and magnesium stay in. Priced in your quote.
 4. https://filtersforyou.com.au/reverse-osmosis-water-filter-sydney | Reverse Osmosis Water Filters Sydney | Pure Essential $1,090, Pure Premium $1,490 and Pure Luxe $1,990, installed under the kitchen sink. A 0.0001 micron membrane helps remove up to 99% of dissolved contaminants, then a neutral, alkaline or hydrogen rich finish goes back in.
 5. https://filtersforyou.com.au/under-sink-water-filter-sydney | Under Sink Water Filter Sydney | Drinking water filtration under the kitchen sink: Pure Flow inline filtration on your existing mixer at $760, and reverse osmosis from $1,090.
 6. https://filtersforyou.com.au/service-plans | Water Filter Service Plans Sydney | Three ways to look after every system, each year: a DIY cartridge kit, a yearly service, or the Filtered for Life plan with the lifetime warranty. Prices for every system.
@@ -195,7 +195,7 @@ Right across Sydney, from our base in Croydon Park: the Inner West, Inner City a
 
 - Homepage: https://filtersforyou.com.au
 - Water Filter Systems: https://filtersforyou.com.au/water-filter-systems
-- Whole House: https://filtersforyou.com.au/whole-house-water-filter-sydney
+- Whole House: https://filtersforyou.com.au
 - Under Sink: https://filtersforyou.com.au/under-sink-water-filter-sydney
 - Reverse Osmosis: https://filtersforyou.com.au/reverse-osmosis-water-filter-sydney
 - Filter Taps and Mixers: https://filtersforyou.com.au/faucets-and-mixers-sydney

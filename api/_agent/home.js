@@ -49,7 +49,7 @@ Each reverse osmosis system is installed under your kitchen sink by a licensed p
 - Pure Home, 3 Stage Whole House Filtration, priced in your quote. Fitted at the mains, so the kitchen, every shower and bath, the laundry and the hot water system all get filtered water. Filtered down to 0.22 micron. Two carbon stages help reduce chlorine and chloramine, as published by the manufacturer. It is a chemical reduction system, not a softener, so the calcium and magnesium in your water stay in, because minerals are good. Filtered for Life is $700 a year. https://filtersforyou.com.au/pure-home-water-filter-sydney
 - Pure Home Reserve, Deluxe Whole House Filtration System, priced in your quote, from $39 a week with humm. Three cartridges and nine stages down to 0.22 micron, in a 40 kg lockable stainless cabinet, powder coated in 22 colours. A 10 year manufacturer warranty on the system. Filtered for Life is $700 a year. https://filtersforyou.com.au/pure-home-reserve-water-filter-sydney
 
-More on whole house filtration: https://filtersforyou.com.au/whole-house-water-filter-sydney
+Whole house or reverse osmosis, and when a home needs both: https://filtersforyou.com.au/reverse-osmosis-vs-whole-house-water-filter-sydney
 
 ## Deluxe packages
 

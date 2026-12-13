@@ -13,7 +13,7 @@ const all = readdirSync('.').filter(f => f.endsWith('.html') && !f.startsWith('_
 const N = Number(process.env.N || 24);
 const pick = [
   'index.html', 'contact.html', 'humm.html', 'about.html',
-  'faucets-and-mixers-sydney.html', 'whole-house-water-filter-sydney.html',
+  'faucets-and-mixers-sydney.html', 'pure-home-reserve-water-filter-sydney.html',
   'reverse-osmosis-water-filter-sydney.html', 'watermark-certified-water-filter-sydney.html',
   'reverse-osmosis-vs-whole-house-water-filter-sydney.html',
 ];

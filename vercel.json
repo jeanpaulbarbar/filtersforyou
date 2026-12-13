@@ -40,6 +40,16 @@
       "permanent": false
     },
     {
+      "source": "/whole-house-water-filter-sydney",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/whole-house-water-filter-sydney.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
       "source": "/pure-home",
       "destination": "/pure-home-water-filter-sydney",
       "statusCode": 301

@@ -10,7 +10,7 @@
    font, box or paint value.
 
      node shell-probe.mjs                        # every page carrying the markers
-     node shell-probe.mjs whole-house-water-filter-sydney.html
+     node shell-probe.mjs reverse-osmosis-water-filter-sydney.html
      node shell-probe.mjs --widths 1440,390 <page>
      node shell-probe.mjs --json                 # machine-readable, for the gate
      node shell-probe.mjs --ref _shell-source.html index.html
