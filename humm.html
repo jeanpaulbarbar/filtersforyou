@@ -596,6 +596,9 @@ html:not(.fb-js) #hm .rc-sys + .rc-sys{margin-top:12px;padding-top:12px;border-t
 #hm .rc-extra input{width:100%;min-width:0;min-height:44px;font:inherit;font-size:17px;font-weight:800;color:var(--ink);border:0;border-bottom:2px solid var(--rule);background:transparent;padding:0;outline:0;-moz-appearance:textfield;transition:border-color .3s ease-in-out}
 #hm .rc-extra input::-webkit-outer-spin-button,#hm .rc-extra input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
 #hm .rc-extra input:focus{border-color:var(--ink-blue)}
+#hm .rc-card.is-quote > .rc-extra{display:none}
+html:not(.hm-js) #hm .rc-sys--quote{display:none}
+@media (max-width:379px){#hm .rc-card .fb-ppick{grid-template-columns:repeat(6,minmax(0,1fr))}#hm .rc-card .fb-ppick__t{grid-column:span 2}#hm .rc-card .fb-ppick__t:nth-child(4){grid-column:2 / span 2}}
 
 #hm .rcres{background:#fff;color:var(--ink);border-radius:var(--r-card);box-shadow:var(--shadow-lg);overflow:hidden}
 #hm .rcres__in{padding:18px 16px 16px;display:grid;gap:12px;align-content:start}
@@ -628,6 +631,8 @@ html:not(.fb-js) #hm .rc-sys + .rc-sys{margin-top:12px;padding-top:12px;border-t
 #hm .rcgo .btn,#hm .rcask .btn{--bg:var(--ink-blue);--fg:#fff;--bgh:var(--tang);--fgh:#fff;--ringh:transparent;width:100%;justify-content:center;font-size:17px;min-height:56px}
 #hm .rcgo .btn i,#hm .rcask .btn i{background:rgba(255,255,255,.16)}
 #hm .rcgo .btn:disabled{opacity:.4;cursor:not-allowed}
+#hm .rcres.no-go .rcgo{display:none}
+#hm .rchint a{color:var(--blue);font-weight:700;white-space:nowrap}
 #hm .rcnote{font-size:12.5px;line-height:1.4;color:var(--muted);margin:0;text-align:center}
 #hm .rcnojs{font-size:14px;line-height:1.45;color:var(--ink);margin:0}
 #hm .rcnojs a{color:var(--blue);font-weight:700}
@@ -1352,8 +1357,8 @@ html:not(.hm-js) #hm .fq[open] .chev{transform:rotate(180deg)}
         <h2 class="rcttl" id="rcTitle">Repayments<br>Calculator</h2>
         <p class="rclede">Pick a system. Every humm term shows side by side, interest free up to $10,000. Whole house systems are priced in your quote, with the same terms.</p>
         <div class="rc-card fb">
-          <div class="fb-ppick" data-fb-picker="rcSys" role="group" aria-label="Choose a system" style="--n:4;--pn:4"><button type="button" class="fb-ppick__t" data-fb-pick="flow" aria-pressed="false" aria-controls="rcSys"><span class="fb-ppick__img" style="--ar:400/400"><img src="/media/systems-hub/range-v2/flow-card.webp" srcset="/media/systems-hub/range-v2/flow-thumb.webp 160w, /media/systems-hub/range-v2/flow-card.webp 400w" sizes="(max-width:699px) 23vw, 150px" width="400" height="400" alt="" loading="lazy" decoding="async"></span><span class="fb-ppick__n"><span class="fb-sr">Pure </span>Flow</span></button><button type="button" class="fb-ppick__t" data-fb-pick="essential" aria-pressed="false" aria-controls="rcSys"><span class="fb-ppick__img" style="--ar:400/400"><img src="/media/systems-hub/range-v2/essential-card.webp" srcset="/media/systems-hub/range-v2/essential-thumb.webp 160w, /media/systems-hub/range-v2/essential-card.webp 400w" sizes="(max-width:699px) 23vw, 150px" width="400" height="400" alt="" loading="lazy" decoding="async"></span><span class="fb-ppick__n"><span class="fb-sr">Pure </span>Essential</span></button><button type="button" class="fb-ppick__t" data-fb-pick="premium" aria-pressed="true" aria-controls="rcSys"><span class="fb-ppick__img" style="--ar:400/400"><img src="/media/systems-hub/range-v2/premium-card.webp" srcset="/media/systems-hub/range-v2/premium-thumb.webp 160w, /media/systems-hub/range-v2/premium-card.webp 400w" sizes="(max-width:699px) 23vw, 150px" width="400" height="400" alt="" loading="lazy" decoding="async"></span><span class="fb-ppick__n"><span class="fb-sr">Pure </span>Premium</span></button><button type="button" class="fb-ppick__t" data-fb-pick="luxe" aria-pressed="false" aria-controls="rcSys"><span class="fb-ppick__img" style="--ar:400/400"><img src="/media/systems-hub/range-v2/luxe-card.webp" srcset="/media/systems-hub/range-v2/luxe-thumb.webp 160w, /media/systems-hub/range-v2/luxe-card.webp 400w" sizes="(max-width:699px) 23vw, 150px" width="400" height="400" alt="" loading="lazy" decoding="async"></span><span class="fb-ppick__n"><span class="fb-sr">Pure </span>Luxe</span></button></div>
-          <div class="rc-syss" id="rcSys" data-fb-panels aria-live="polite"><div class="rc-sys" data-fb-panel="flow" data-name="Pure Flow" data-price="760" data-from="0" data-url="/pure-flow-water-filter-sydney" data-img="/media/products/photos/landing/flow-card.webp" data-line="Three in one inline filtration. Keeps your kitchen mixer."><a class="rc-card__name" href="/pure-flow-water-filter-sydney"><span>Pure Flow</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a><span class="rc-card__line">Three in one inline filtration. Keeps your kitchen mixer.</span><span class="rc-card__price"><span class="pre"></span><b>$760</b> installed</span></div><div class="rc-sys" data-fb-panel="essential" data-name="Pure Essential" data-price="1090" data-from="0" data-url="/pure-essential-water-filter-sydney" data-img="/media/products/photos/landing/essential-card.webp" data-line="Four stage neutralising reverse osmosis."><a class="rc-card__name" href="/pure-essential-water-filter-sydney"><span>Pure Essential</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a><span class="rc-card__line">Four stage neutralising reverse osmosis.</span><span class="rc-card__price"><span class="pre"></span><b>$1,090</b> installed</span></div><div class="rc-sys is-on" data-fb-panel="premium" data-name="Pure Premium" data-price="1490" data-from="0" data-url="/pure-premium-water-filter-sydney" data-img="/media/products/photos/landing/premium-card.webp" data-line="Seven stage hydrogen rich alkaline reverse osmosis."><a class="rc-card__name" href="/pure-premium-water-filter-sydney"><span>Pure Premium</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a><span class="rc-card__line">Seven stage hydrogen rich alkaline reverse osmosis.</span><span class="rc-card__price"><span class="pre"></span><b>$1,490</b> installed</span></div><div class="rc-sys" data-fb-panel="luxe" data-name="Pure Luxe" data-price="1990" data-from="0" data-url="/pure-luxe-water-filter-sydney" data-img="/media/products/photos/landing/luxe-card.webp" data-line="Smart five stage alkaline reverse osmosis."><a class="rc-card__name" href="/pure-luxe-water-filter-sydney"><span>Pure Luxe</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a><span class="rc-card__line">Smart five stage alkaline reverse osmosis.</span><span class="rc-card__price"><span class="pre"></span><b>$1,990</b> installed</span></div></div>
+          <div class="fb-ppick" data-fb-picker="rcSys" role="group" aria-label="Choose a system" style="--n:5;--pn:5"><button type="button" class="fb-ppick__t" data-fb-pick="flow" aria-pressed="false" aria-controls="rcSys"><span class="fb-ppick__img" style="--ar:400/400"><img src="/media/systems-hub/range-v2/flow-card.webp" srcset="/media/systems-hub/range-v2/flow-thumb.webp 160w, /media/systems-hub/range-v2/flow-card.webp 400w" sizes="(max-width:699px) 23vw, 150px" width="400" height="400" alt="" loading="lazy" decoding="async"></span><span class="fb-ppick__n"><span class="fb-sr">Pure </span>Flow</span></button><button type="button" class="fb-ppick__t" data-fb-pick="essential" aria-pressed="false" aria-controls="rcSys"><span class="fb-ppick__img" style="--ar:400/400"><img src="/media/systems-hub/range-v2/essential-card.webp" srcset="/media/systems-hub/range-v2/essential-thumb.webp 160w, /media/systems-hub/range-v2/essential-card.webp 400w" sizes="(max-width:699px) 23vw, 150px" width="400" height="400" alt="" loading="lazy" decoding="async"></span><span class="fb-ppick__n"><span class="fb-sr">Pure </span>Essential</span></button><button type="button" class="fb-ppick__t" data-fb-pick="premium" aria-pressed="true" aria-controls="rcSys"><span class="fb-ppick__img" style="--ar:400/400"><img src="/media/systems-hub/range-v2/premium-card.webp" srcset="/media/systems-hub/range-v2/premium-thumb.webp 160w, /media/systems-hub/range-v2/premium-card.webp 400w" sizes="(max-width:699px) 23vw, 150px" width="400" height="400" alt="" loading="lazy" decoding="async"></span><span class="fb-ppick__n"><span class="fb-sr">Pure </span>Premium</span></button><button type="button" class="fb-ppick__t" data-fb-pick="luxe" aria-pressed="false" aria-controls="rcSys"><span class="fb-ppick__img" style="--ar:400/400"><img src="/media/systems-hub/range-v2/luxe-card.webp" srcset="/media/systems-hub/range-v2/luxe-thumb.webp 160w, /media/systems-hub/range-v2/luxe-card.webp 400w" sizes="(max-width:699px) 23vw, 150px" width="400" height="400" alt="" loading="lazy" decoding="async"></span><span class="fb-ppick__n"><span class="fb-sr">Pure </span>Luxe</span></button><button type="button" class="fb-ppick__t" data-fb-pick="reserve-quote" aria-pressed="false" aria-controls="rcSys"><span class="fb-ppick__img" style="--ar:400/400"><img src="/media/systems-hub/range-v2/reserve-card.webp" srcset="/media/systems-hub/range-v2/reserve-thumb.webp 160w, /media/systems-hub/range-v2/reserve-card.webp 400w" sizes="(max-width:699px) 23vw, 150px" width="400" height="400" alt="" loading="lazy" decoding="async"></span><span class="fb-ppick__n"><span class="fb-sr">Pure </span><span class="fb-sr">Home </span>Reserve quote</span></button></div>
+          <div class="rc-syss" id="rcSys" data-fb-panels aria-live="polite"><div class="rc-sys" data-fb-panel="flow" data-name="Pure Flow" data-price="760" data-from="0" data-url="/pure-flow-water-filter-sydney" data-img="/media/products/photos/landing/flow-card.webp" data-line="Three in one inline filtration. Keeps your kitchen mixer."><a class="rc-card__name" href="/pure-flow-water-filter-sydney"><span>Pure Flow</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a><span class="rc-card__line">Three in one inline filtration. Keeps your kitchen mixer.</span><span class="rc-card__price"><span class="pre"></span><b>$760</b> installed</span></div><div class="rc-sys" data-fb-panel="essential" data-name="Pure Essential" data-price="1090" data-from="0" data-url="/pure-essential-water-filter-sydney" data-img="/media/products/photos/landing/essential-card.webp" data-line="Four stage neutralising reverse osmosis."><a class="rc-card__name" href="/pure-essential-water-filter-sydney"><span>Pure Essential</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a><span class="rc-card__line">Four stage neutralising reverse osmosis.</span><span class="rc-card__price"><span class="pre"></span><b>$1,090</b> installed</span></div><div class="rc-sys is-on" data-fb-panel="premium" data-name="Pure Premium" data-price="1490" data-from="0" data-url="/pure-premium-water-filter-sydney" data-img="/media/products/photos/landing/premium-card.webp" data-line="Seven stage hydrogen rich alkaline reverse osmosis."><a class="rc-card__name" href="/pure-premium-water-filter-sydney"><span>Pure Premium</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a><span class="rc-card__line">Seven stage hydrogen rich alkaline reverse osmosis.</span><span class="rc-card__price"><span class="pre"></span><b>$1,490</b> installed</span></div><div class="rc-sys" data-fb-panel="luxe" data-name="Pure Luxe" data-price="1990" data-from="0" data-url="/pure-luxe-water-filter-sydney" data-img="/media/products/photos/landing/luxe-card.webp" data-line="Smart five stage alkaline reverse osmosis."><a class="rc-card__name" href="/pure-luxe-water-filter-sydney"><span>Pure Luxe</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a><span class="rc-card__line">Smart five stage alkaline reverse osmosis.</span><span class="rc-card__price"><span class="pre"></span><b>$1,990</b> installed</span></div><div class="rc-sys rc-sys--quote" data-fb-panel="reserve-quote" data-quote="1" data-name="Pure Home Reserve" data-price="0" data-from="0" data-url="/pure-home-reserve-water-filter-sydney" data-img="/media/systems-hub/range-v2/reserve-card.webp" data-line="Whole house filtration in a lockable cabinet, priced in your quote."><a class="rc-card__name" href="/pure-home-reserve-water-filter-sydney"><span>Pure Home Reserve</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a><span class="rc-card__line">Whole house filtration in a lockable cabinet, priced in your quote.</span><div class="rc-extra"><b>Your quoted price</b><label><span aria-hidden="true">$</span><input type="text" id="rcQuote" inputmode="numeric" autocomplete="off" maxlength="9" placeholder="0" aria-label="Pure Home Reserve, your quoted price, in whole dollars" aria-describedby="rcHint"></label></div></div></div>
           <div class="rc-extra"><b>Adding a tap or an extra?</b><label><span aria-hidden="true">$</span><input type="number" id="rcExtra" inputmode="decimal" min="0" step="1" placeholder="0" aria-label="Anything else, in dollars"></label></div>
         </div>
       </div>
@@ -1549,6 +1554,7 @@ html:not(.hm-js) #hm .fq[open] .chev{transform:rotate(180deg)}
         <a class="ul" href="privacy-policy">Privacy</a>
         <a class="ul" href="terms-and-conditions">Terms</a>
         <a class="ul" href="refund-policy">Refunds</a>
+        <a class="ul" href="neighbours">Neighbourhood</a>
       </nav>
     </div>
     
@@ -2898,7 +2904,7 @@ if (typeof module !== 'undefined' && module.exports) { module.exports = HummCalc
   var range = { combo_rule: { extra_system_discount: 0, taps_discounted: false }, products: [], extras: { free_entry_field: true, free_entry_label: 'Anything else' } };
   panels.forEach(function (c) {
     var d = c.dataset;
-    var p = { key: d.fbPanel, name: d.name, price: parseFloat(d.price), from: d.from === '1', url: d.url, img: d.img, line: d.line, atomic: true };
+    var p = { key: d.fbPanel, name: d.name, price: parseFloat(d.price), from: d.from === '1', url: d.url, img: d.img, line: d.line, atomic: true, quote: d.quote === '1' };
     byKey[p.key] = p; range.products.push(p);
   });
 
@@ -2912,7 +2918,8 @@ if (typeof module !== 'undefined' && module.exports) { module.exports = HummCalc
   function paintBar() {
     if (!bar || !chosen) return;
     $('#hmBarName').textContent = chosen.name;
-    $('#hmBarPrice').innerHTML = '<span class="hm-l4">Installed </span>' + priceText(chosen);
+    if (chosen.quote) { var qa = quoteAmt(); $('#hmBarPrice').textContent = qa.kind === 'ok' ? 'Your quote ' + whole(qa.n) : 'Your quoted price'; }
+    else $('#hmBarPrice').innerHTML = '<span class="hm-l4">Installed </span>' + priceText(chosen);
     var im = $('.hm-bar__img img', bar);
     if (im.getAttribute('src') !== chosen.img) im.src = chosen.img;
   }
@@ -2920,6 +2927,8 @@ if (typeof module !== 'undefined' && module.exports) { module.exports = HummCalc
   if (!calcOK) { if (bar) bar.hidden = true; return; }
 
   var extraIn = document.getElementById('rcExtra');
+  var quoteIn = document.getElementById('rcQuote');
+  var card = $('.rc-card', root);
   var terms = $$('.rcterm', root);
   var priceEl = document.getElementById('rcPrice');
   var hint = document.getElementById('rcHint');
@@ -2957,7 +2966,37 @@ if (typeof module !== 'undefined' && module.exports) { module.exports = HummCalc
     span.classList.remove('up'); void span.offsetWidth; span.classList.add('up');
   }
   function termQuote(m) { var q = null; if (quote) quote.terms.forEach(function (x) { if (x.months === m) q = x; }); return q; }
-  function extraAmt() { return Math.max(0, parseFloat(extraIn && extraIn.value) || 0); }
+  function extraAmt() { if (chosen && chosen.quote) return 0; return Math.max(0, parseFloat(extraIn && extraIn.value) || 0); }
+  function quoteAmt() {
+    var raw = ((quoteIn && quoteIn.value) || '').replace(/[\s,$]/g, '');
+    if (!raw) return { kind: 'blank' };
+    if (!/^\d+$/.test(raw)) return { kind: 'bad' };
+    var n = parseInt(raw, 10), tiers = fees.interest_free.terms, cap = tiers[tiers.length - 1].max_financed;
+    if (n > cap) return { kind: 'over', n: n, cap: cap };
+    return { kind: 'ok', n: n };
+  }
+  function noQuote(qa, quiet) {
+    combo = null; quote = null; term = null;
+    res.classList.remove('term', 'has-extra');
+    res.classList.add('no-go');
+    rise(priceEl, '—', quiet);
+    var over = qa.kind === 'over';
+    terms.forEach(function (t) {
+      var m = +t.getAttribute('data-months');
+      t.disabled = true;
+      rise($('.wm > span', t), '—', quiet);
+      $('.rcper', t).textContent = over ? 'over ' + whole(qa.cap) : 'a fortnight';
+      t.setAttribute('aria-label', m + ' months: ' + (over ? 'over humm’s ' + whole(qa.cap) + ' interest free limit' : 'type your quoted price first'));
+      t.setAttribute('aria-pressed', 'false');
+    });
+    if (over) {
+      hint.textContent = 'That is over humm’s ' + whole(qa.cap) + ' interest free limit. Call us on ';
+      var a = document.createElement('a'); a.href = 'tel:0430546749'; a.textContent = '0430 546 749';
+      hint.appendChild(a); hint.appendChild(document.createTextNode(' and we take you through it.'));
+    } else {
+      hint.textContent = qa.kind === 'bad' ? 'Whole dollars only, like 4350.' : 'Type the price from your quote, in whole dollars, to see every term.';
+    }
+  }
 
   function setModel(key, opts) {
     opts = opts || {};
@@ -2966,16 +3005,22 @@ if (typeof module !== 'undefined' && module.exports) { module.exports = HummCalc
     chosen = p;
     paintBar();
     render(opts.quiet);
+    if (p.quote && !opts.quiet && quoteIn) setTimeout(function () { quoteIn.focus({ preventScroll: true }); }, 60);
     if (!opts.quiet) window.ffyTrack && window.ffyTrack('repay_pick', { system: key, on: true });
   }
 
   function render(quiet) {
+    var qa = chosen.quote ? quoteAmt() : null;
+    if (card) card.classList.toggle('is-quote', !!chosen.quote);
+    if (qa && qa.kind !== 'ok') { soft(function () { noQuote(qa, quiet); }); return; }
+    if (qa) chosen.price = qa.n;
     soft(function () {
       var extra = extraAmt();
       res.classList.remove('term');
       res.classList.toggle('has-extra', extra > 0);
       combo = HummCalc.comboPrice([chosen.key], extra, range);
       quote = HummCalc.quote(combo.total, fees);
+      res.classList.toggle('no-go', !!qa && quote.mode === 'below_minimum');
       rise(priceEl, whole(combo.total), quiet);
       var ok = quote.mode === 'interest_free';
       terms.forEach(function (t) {
@@ -3027,6 +3072,14 @@ if (typeof module !== 'undefined' && module.exports) { module.exports = HummCalc
     if (k && byKey[k] && (!chosen || chosen.key !== k)) setModel(k);
   });
   if (extraIn) extraIn.addEventListener('input', function () { render(); });
+  if (quoteIn) quoteIn.addEventListener('input', function () {
+    if (!chosen || !chosen.quote) return;
+    render(); paintBar();
+    if (res.classList.contains('asking')) {
+      if (combo && !res.classList.contains('no-go')) askSum.textContent = planText();
+      else soft(function () { res.classList.remove('asking'); });
+    }
+  });
 
   terms.forEach(function (t) {
     t.addEventListener('click', function () {
@@ -3041,7 +3094,8 @@ if (typeof module !== 'undefined' && module.exports) { module.exports = HummCalc
   function planText() {
     var parts = [chosen.name], extra = extraAmt();
     if (extra) parts.push('extras ' + whole(extra));
-    var s = parts.join(' + ') + ' at ' + whole(combo.total) + ' installed';
+    var s = chosen.quote ? chosen.name + ', your quoted price ' + whole(combo.total)
+      : parts.join(' + ') + ' at ' + whole(combo.total) + ' installed';
     if (quote && quote.mode === 'interest_free') {
       if (term !== null) {
         var q = termQuote(term);
@@ -3072,7 +3126,7 @@ if (typeof module !== 'undefined' && module.exports) { module.exports = HummCalc
   var sending = false;
   form.addEventListener('submit', function (e) {
     e.preventDefault();
-    if (sending) return;
+    if (sending || !combo) return;
     var err = document.getElementById('rcErr');
     var checks = [
       ['name', function (v) { return v.length >= 2; }, 'Your name, please.'],
@@ -3089,11 +3143,13 @@ if (typeof module !== 'undefined' && module.exports) { module.exports = HummCalc
     err.hidden = true;
     var phEl = form.querySelector('input[name="phone"]'); phEl.value = phEl.value.replace(/[\s()-]/g, '');
     var extra = extraAmt() > 0;
+    var sysLabel = chosen.quote ? chosen.name + ', quoted price ' + whole(combo.total) : chosen.name;
     hid('subject', 'Payment plan request');
     hid('_subject', 'Payment plan request: ' + chosen.name);
-    hid('system', chosen.name);
+    hid('system', sysLabel);
     hid('term_months', term === null ? '' : String(term));
-    hid('message', 'Payment plan request from the repayments calculator. Chosen: ' + chosen.name
+    hid('message', 'Payment plan request from the repayments calculator. Chosen: ' + sysLabel
+      + (chosen.quote ? ', the price they typed in from their quote' : '')
       + (extra ? ', plus an extra they entered' : '')
       + (term === null ? '. No term picked yet.' : '. Term picked: ' + term + ' months.')
       + ' Call to confirm the figures in writing, then send the application link.');
