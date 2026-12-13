@@ -2204,7 +2204,7 @@ body.dopen .drawer{transition:transform .5s var(--e-out),visibility 0s 0s}
 .nb-cards h3{margin:0;font-size:21px;font-weight:700;letter-spacing:-.018em;line-height:1.2;color:var(--ink)}
 .nb-cards p{margin:8px 0 0;font-size:17px;font-weight:500;line-height:1.45;color:var(--muted)}
 .nb-test{margin-top:26px}
-.nb-test .wh-dlx-ph img{object-position:50% 8%}
+.nb-test .wh-dlx-ph img{object-position:50% 50%}
 .nb-test .wh-d2{color:#fff}
 .nb-test .wh-d2 em{color:var(--yellow)}
 .nb-test .wh-lede{color:rgba(255,255,255,.92)}
@@ -2352,61 +2352,53 @@ body.dopen .drawer{transition:transform .5s var(--e-out),visibility 0s 0s}
 .nb-fin-copper{background:linear-gradient(135deg,#D79A6E,#A5603A)}
 .nb-fin-n{margin:10px 0 0;font-size:13.5px;font-weight:500;color:var(--muted)}
 
-.nb-calc fieldset{margin:16px 0 0;padding:0;border:0;min-width:0}
-.nb-calc legend{padding:0;margin:0 0 8px}
-.nb-opt,.nb-chk{position:relative;display:flex;align-items:center;gap:12px;margin:0 0 8px;padding:13px 14px;border-radius:16px;background:#fff;box-shadow:inset 0 0 0 1.5px var(--wh-line);cursor:pointer;transition:box-shadow .25s var(--e-out),background-color .25s var(--e-out)}
-.nb-opt input,.nb-chk input{position:absolute;opacity:0;pointer-events:none}
-.nb-opt::before,.nb-chk::before{content:"";flex:none;width:22px;height:22px;border-radius:50%;box-shadow:inset 0 0 0 2px #B9C7DC;background:#fff;transition:box-shadow .2s var(--e-out),background-color .2s var(--e-out)}
-.nb-chk::before{border-radius:7px}
-.nb-opt span,.nb-chk span{flex:1 1 auto;min-width:0;display:grid;gap:2px;font-size:15.5px;font-weight:700;line-height:1.25;color:var(--ink)}
-.nb-opt small,.nb-chk small{font-size:13.5px;font-weight:500;color:var(--muted)}
-.nb-opt em,.nb-chk em{flex:none;font-style:normal;font-size:17px;font-weight:800;letter-spacing:-.02em;color:var(--ink)}
-.nb-opt:has(input:checked),.nb-chk:has(input:checked){background:var(--wh-s2);box-shadow:inset 0 0 0 2px var(--blue)}
-.nb-opt:has(input:checked)::before{box-shadow:inset 0 0 0 7px var(--blue)}
-.nb-chk:has(input:checked)::before{background:var(--blue) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='m5.5 12.6 4.2 4.2 8.8-9.4' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat;box-shadow:none}
-.nb-opt:has(input:focus-visible),.nb-chk:has(input:focus-visible){outline:3px solid var(--blue);outline-offset:2px}
-.nb-opt:active,.nb-chk:active{transform:scale(.99)}
-.nb-chk.is-off{opacity:.45;cursor:default}
-.nb-field{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 8px;padding:10px 10px 10px 14px;border-radius:16px;background:#fff;box-shadow:inset 0 0 0 1.5px var(--wh-line);font-size:15.5px;font-weight:700;color:var(--ink)}
-.nb-field[hidden]{display:none}
-.nb-money{display:flex;align-items:center;flex:none;width:128px;height:46px;padding:0 12px;border-radius:12px;background:var(--wh-s2);box-shadow:inset 0 0 0 1.5px #C9D8EC}
-.nb-money:focus-within{box-shadow:inset 0 0 0 2px var(--blue)}
-.nb-money i{font-style:normal;font-weight:800;color:var(--muted)}
-.nb-money input{width:100%;min-width:0;margin:0 0 0 4px;padding:0;border:0;background:none;font:inherit;font-size:18px;font-weight:800;color:var(--ink);outline:none}
-.nb-total{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:14px 0 0;padding:14px 0 0;border-top:1px solid var(--wh-line)}
-.nb-total span{font-size:15px;font-weight:700;color:var(--muted)}
-.nb-total b{font-size:30px;font-weight:800;letter-spacing:-.035em;color:var(--ink)}
-.nb-hummrow{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:16px}
-.nb-hummrow .nb-pk{margin:0}
-.nb-humm{display:block;width:64px;height:auto}
-.nb-terms{display:grid;gap:8px;margin:10px 0 0;padding:0;list-style:none}
-.nb-terms li{display:grid;grid-template-columns:auto 1fr;column-gap:12px;align-items:baseline;padding:13px 14px;border-radius:16px;background:var(--wh-s2);box-shadow:inset 0 0 0 1px var(--wh-line)}
-.nb-terms p{margin:0}
-.nb-t-m{grid-column:1 / -1;font-family:var(--badge);font-size:11.5px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:var(--muted)}
-.nb-t-w{grid-row:2 / span 3;align-self:center;font-size:14px;font-weight:700;color:var(--ink);white-space:nowrap}
-.nb-t-w b{display:block;font-size:30px;font-weight:800;letter-spacing:-.04em;line-height:1.05;color:var(--blue)}
-.nb-t-f,.nb-t-d,.nb-t-t{font-size:13.5px;font-weight:600;line-height:1.35;color:var(--ink);text-align:right}
-.nb-t-t{font-weight:500;color:var(--muted)}
-.nb-terms li.is-off{grid-template-columns:1fr;opacity:.7}
-.nb-terms li.is-off .nb-t-f{text-align:left;font-weight:500;color:var(--muted)}
-.nb-six{margin:8px 0 0;font-size:13px;font-weight:500;color:var(--muted)}
-.nb-bottle{margin:12px 0 0;padding:12px 14px;border-radius:14px;background:#FFFBE0;box-shadow:inset 0 0 0 1.5px var(--yellow);font-size:15.5px;font-weight:600;line-height:1.4;color:var(--ink)}
-.nb-bottle b{font-weight:800}
-.nb-six[hidden],.nb-bottle[hidden],.nb-was[hidden]{display:none}
-@media(min-width:560px){
-  .nb-terms{grid-template-columns:repeat(3,minmax(0,1fr))}
-  .nb-terms li{grid-template-columns:1fr;row-gap:3px;text-align:left}
-  .nb-t-w{grid-row:auto}
-  .nb-t-f,.nb-t-d,.nb-t-t{text-align:left}
-  .nb-t-w b{font-size:27px}
-}
+
+.nb-set{display:flex;gap:8px;margin-top:2px}
+.nb-sel{position:relative;flex:1 1 auto;min-width:0}
+.nb-sel select{appearance:none;-webkit-appearance:none;width:100%;height:48px;margin:0;padding:0 34px 0 13px;border:0;border-radius:999px;background:var(--wh-s2);box-shadow:inset 0 0 0 1.5px #C9D8EC;font:inherit;font-size:14px;font-weight:700;letter-spacing:-.01em;color:var(--ink);text-overflow:ellipsis;cursor:pointer}
+.nb-sel select:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.nb-sel svg{position:absolute;right:12px;top:50%;width:18px;height:18px;margin-top:-9px;color:var(--blue);pointer-events:none}
+.nb-cust{display:flex;align-items:center;flex:none;width:112px;height:48px;padding:0 12px;border-radius:999px;background:#fff;box-shadow:inset 0 0 0 2px var(--blue)}
+.nb-cust[hidden]{display:none}
+.nb-cust i{font-style:normal;font-weight:800;color:var(--muted)}
+.nb-cust input{width:100%;min-width:0;margin:0 0 0 3px;padding:0;border:0;background:none;font:inherit;font-size:17px;font-weight:800;color:var(--ink);outline:none}
+.nb-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.nb-chip{appearance:none;display:inline-flex;align-items:center;gap:6px;height:38px;margin:0;padding:0 14px;border:0;border-radius:999px;background:#fff;box-shadow:inset 0 0 0 1.5px #C9D8EC;font:inherit;font-size:14px;font-weight:700;color:var(--ink);cursor:pointer;transition:background-color .25s var(--e-out),box-shadow .25s var(--e-out),color .25s var(--e-out)}
+.nb-chip b{font-weight:800;color:var(--blue)}
+.nb-chip[aria-pressed="true"]{background:var(--blue);box-shadow:none;color:#fff}
+.nb-chip[aria-pressed="true"] b{color:var(--yellow)}
+.nb-chip:disabled{opacity:.4;cursor:default}
+.nb-chip:focus-visible,.nb-term:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.nb-chip:active:not(:disabled),.nb-term:active{transform:scale(.97)}
+.nb-hrow{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:14px}
+.nb-hrow .nb-pk{margin:0}
+.nb-humm{display:block;flex:none;width:54px;height:auto}
+.nb-terms{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;margin-top:8px;padding:4px;border-radius:999px;background:var(--wh-s2);box-shadow:inset 0 0 0 1px var(--wh-line)}
+.nb-term{appearance:none;height:38px;margin:0;padding:0 4px;border:0;border-radius:999px;background:transparent;font:inherit;font-size:14px;font-weight:700;color:var(--muted);cursor:pointer;transition:background-color .25s var(--e-out),color .25s var(--e-out)}
+.nb-term[aria-pressed="true"]{background:var(--blue);color:#fff}
+.nb-week.nb-na b{font-size:30px}
+.nb-calc .nb-week{margin-top:8px}
+.nb-calc .nb-zero{margin-top:12px;padding:12px 14px;gap:6px}
+.nb-calc .nb-zero li{font-size:15.5px}
+.nb-calc .nb-out{margin-top:12px;padding:12px 16px}
+.nb-calc .nb-hterms{margin-top:10px}
 @media(min-width:900px){
-  .nb-price .wh-w{grid-template-columns:minmax(0,1fr) minmax(0,600px)}
-  .nb-price .wh-build-fig{align-self:start}
-  .nb-calc .nb-terms{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .nb-calc.wh-card{padding-top:22px;padding-bottom:16px}
+  .nb-calc .nb-zero{display:flex;flex-wrap:wrap;gap:6px 16px;padding:10px 14px}
+  .nb-calc .nb-zero li{font-size:14.5px}
+  .nb-calc .nb-hrow{margin-top:10px}
+  .nb-calc .nb-week{margin-top:4px}
+  .nb-calc .nb-fort{margin-top:6px;font-size:16px}
+  .nb-calc .nb-out{margin-top:10px;padding:10px 16px}
+  .nb-calc .nb-hterms{margin-top:8px}
 }
-@media(min-width:900px) and (max-width:1099px){
-  .nb-price .wh-w{grid-template-columns:minmax(0,1fr) minmax(0,520px)}
+@media(min-width:720px){
+  .nb-sel select{font-size:15px;padding-right:40px}
+}
+@media(max-width:359px){
+  .nb-sel select{font-size:13px;padding:0 30px 0 12px}
+  .nb-chip{padding:0 11px;font-size:13px}
+  .nb-term{font-size:13px}
 }
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Your neighbours' price | Filters For You","url":"https://filtersforyou.com.au/neighbours","description":"Whole house filtration from Filters For You. The Pure Home Reserve, every tap in the house, at the neighbours' price.","isPartOf":{"@type":"WebSite","name":"Filters For You","url":"https://filtersforyou.com.au"}}</script>
@@ -2606,11 +2598,11 @@ body.dopen .drawer{transition:transform .5s var(--e-out),visibility 0s 0s}
 <li class="wh-rv"><i class="nb-ci"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V9l5-3v15M10 21V4l6 3v14M16 21v-9l3 1.5V21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></i><h3>Treated for the city</h3><p>Sydney Water treats for the city, and they do it well. We purify for your&nbsp;home.</p></li>
 </ul>
 <div class="wh-dlx nb-test wh-rv">
-<figure class="wh-dlx-ph"><img src="/media/whole-house-landing/picks/pick-08-800.webp" srcset="/media/whole-house-landing/picks/pick-08-800.webp 800w, /media/whole-house-landing/picks/pick-08-1600.webp 1600w" sizes="(max-width:899px) 100vw, 560px" alt="Jean-Paul from Filters For You standing beside a finished Pure Home Reserve in Box Hill" width="1600" height="2133" loading="lazy" decoding="async"></figure>
+<figure class="wh-dlx-ph"><img src="/media/neighbours/chlorine-test-720.webp" srcset="/media/neighbours/chlorine-test-720.webp 720w, /media/neighbours/chlorine-test-1080.webp 1080w" sizes="(max-width:899px) 100vw, 560px" alt="Our chlorine test at a Sydney home. The tap water has turned pink, the filtered water is clear" width="1080" height="1060" loading="lazy" decoding="async"></figure>
 <div class="wh-dlx-t">
 <h3 class="wh-d2">If you like, we can test your water <em>right&nbsp;now.</em></h3>
 <p class="wh-lede">It takes a minute at your kitchen tap, and you see the result&nbsp;yourself.</p>
-<ul class="wh-ticks"><li><i class="wh-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#wh-i-tick"/></svg></i>We fill a tube at your tap</li><li><i class="wh-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#wh-i-tick"/></svg></i>We add the test drops</li><li><i class="wh-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#wh-i-tick"/></svg></i>Pink means chlorine is in the water</li></ul>
+<ul class="wh-ticks"><li><i class="wh-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#wh-i-tick"/></svg></i>We fill a cup at your tap</li><li><i class="wh-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#wh-i-tick"/></svg></i>We add the test drops</li><li><i class="wh-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#wh-i-tick"/></svg></i>Pink means chlorine is in the water</li></ul>
 </div>
 </div>
 </div>
@@ -2814,34 +2806,31 @@ body.dopen .drawer{transition:transform .5s var(--e-out),visibility 0s 0s}
 <figcaption><span>Your Pure Home Reserve</span><b data-wh-colname>Dover White</b></figcaption>
 </figure>
 <div class="wh-card nb-pcard nb-calc wh-rv" data-nb-calc>
-<p class="wh-card-what">Pure Home Reserve <span>installed by a licensed plumber</span></p>
-<fieldset class="nb-opts">
-<legend class="nb-pk">Choose the setup</legend>
-<label class="nb-opt"><input type="radio" name="nb-sys" value="3600" data-key="side" checked><span><b>Whole house</b><small>Mounted on the side of your home</small></span><em>$3,600</em></label>
-<label class="nb-opt"><input type="radio" name="nb-sys" value="3750" data-key="free"><span><b>Whole house</b><small>Freestanding mount</small></span><em>$3,750</em></label>
-<label class="nb-opt"><input type="radio" name="nb-sys" value="4350" data-key="ro-side" data-ro><span><b>Whole house plus alkaline RO</b><small>Mounted on the side of your home</small></span><em>$4,350</em></label>
-<label class="nb-opt"><input type="radio" name="nb-sys" value="4500" data-key="ro-free" data-ro><span><b>Whole house plus alkaline RO</b><small>Freestanding mount</small></span><em>$4,500</em></label>
-<label class="nb-opt"><input type="radio" name="nb-sys" value="custom" data-key="custom" data-ro><span><b>Custom price</b><small>Type the price you quoted</small></span></label>
-<label class="nb-field" data-nb-customrow hidden><span>Custom price, installed</span><span class="nb-money"><i>$</i><input type="text" inputmode="numeric" autocomplete="off" maxlength="6" placeholder="3600" data-nb-custom></span></label>
-</fieldset>
-<fieldset class="nb-extras">
-<legend class="nb-pk">Extras</legend>
-<label class="nb-chk"><input type="checkbox" data-nb-colour><span>Cabinet colour other than white</span><em>+$150</em></label>
-<label class="nb-chk" data-nb-taprow><input type="checkbox" data-nb-tap disabled><span>Tap finish other than chrome<small>With the alkaline RO</small></span><em>+$150</em></label>
-<label class="nb-field"><span>Add a tap or an extra</span><span class="nb-money"><i>$</i><input type="text" inputmode="numeric" autocomplete="off" maxlength="5" placeholder="0" data-nb-extra></span></label>
-</fieldset>
-<p class="nb-total"><span>Your price, installed</span><b data-nb-total>$3,600</b></p>
-<div class="nb-hummrow"><p class="nb-pk">Interest free with humm, up to $10,000</p><img class="nb-humm" src="/media/humm/humm-tag-tang.webp" alt="humm" width="480" height="161" loading="lazy" decoding="async"></div>
-<ul class="nb-terms" data-nb-terms>
-<li><p class="nb-t-m">12 months</p><p class="nb-t-w"><b>$76</b> a week</p><p class="nb-t-f">$152 a fortnight</p><p class="nb-t-d">About $10.86 a day</p><p class="nb-t-t">Total payable $4,057.92</p></li>
-<li><p class="nb-t-m">18 months</p><p class="nb-t-w"><b>$51</b> a week</p><p class="nb-t-f">$102 a fortnight</p><p class="nb-t-d">About $7.29 a day</p><p class="nb-t-t">Total payable $4,150.99</p></li>
-<li><p class="nb-t-m">24 months</p><p class="nb-t-w"><b>$39.50</b> a week</p><p class="nb-t-f">$79 a fortnight</p><p class="nb-t-d">About $5.64 a day</p><p class="nb-t-t">Total payable $4,296.70</p></li>
-</ul>
-<p class="nb-six" data-nb-six>6 months is not available above $2,000 financed.</p>
-<p class="nb-bottle" data-nb-bottle>From about <b data-nb-day>$5.64</b> a day. Around the price of a bottle of&nbsp;water.</p>
+<div class="nb-set">
+<label class="nb-sel"><span class="wh-sr">Choose the setup</span><select data-nb-sel autocomplete="off">
+<option value="3600" data-key="side" selected>$3,600 &middot; Whole house, side mount</option>
+<option value="3750" data-key="free">$3,750 &middot; Whole house, freestanding</option>
+<option value="4350" data-key="ro-side" data-ro>$4,350 &middot; Plus alkaline RO, side</option>
+<option value="4500" data-key="ro-free" data-ro>$4,500 &middot; Plus RO, freestanding</option>
+<option value="custom" data-key="custom" data-ro>Custom price</option>
+</select><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#wh-i-chev"/></svg></label>
+<label class="nb-cust" data-nb-custrow hidden><span class="wh-sr">Custom price in dollars</span><i aria-hidden="true">$</i><input type="text" inputmode="numeric" autocomplete="off" maxlength="6" placeholder="3600" data-nb-custom></label>
+</div>
+<div class="nb-chips" role="group" aria-label="Extras">
+<button type="button" class="nb-chip" aria-pressed="false" data-nb-colour>Colour <b>+$150</b></button>
+<button type="button" class="nb-chip" aria-pressed="false" data-nb-tap disabled>Tap finish <b>+$150</b></button>
+</div>
+<div class="nb-hrow"><p class="nb-pk">Interest free with humm, up to $10,000</p><img class="nb-humm" src="/media/humm/humm-tag-tang.webp" alt="humm" width="480" height="161" loading="lazy" decoding="async"></div>
+<div class="nb-terms" role="group" aria-label="Months to pay">
+<button type="button" class="nb-term" aria-pressed="false" data-m="12">12 months</button>
+<button type="button" class="nb-term" aria-pressed="false" data-m="18">18 months</button>
+<button type="button" class="nb-term" aria-pressed="true" data-m="24">24 months</button>
+</div>
+<p class="nb-week" aria-live="polite"><b data-nb-week>$39.50</b><span>a week</span></p>
+<p class="nb-fort" data-nb-fort>That&rsquo;s $79 a fortnight over 24 months. About $5.64 a&nbsp;day, around the price of a bottle of&nbsp;water.</p>
 <ul class="nb-zero"><li><i class="wh-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#wh-i-tick"/></svg></i>Pay nothing today</li><li><i class="wh-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#wh-i-tick"/></svg></i>Nothing on install day</li><li><i class="wh-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#wh-i-tick"/></svg></i>First repayment two weeks after the&nbsp;install</li></ul>
-<p class="nb-hterms">Monthly account fee $9.95. Interest free on purchases up to $10,000. Repayment shown is indicative only and depends on the amount financed, the term and applicable fees.</p>
-<div class="nb-out"><p class="nb-out-k">Or pay outright</p><p class="nb-out-p"><span class="nb-was" data-nb-was>Quoted value <s>$4,200</s></span><b data-nb-outright>$3,600</b></p></div>
+<p class="nb-hterms"><span data-nb-pay>Total payable $4,296.70 over 24 months.</span> Monthly account fee $9.95. Interest free on purchases up to $10,000. <span data-nb-six>6 months is not available above $2,000 financed.</span> Repayment shown is indicative only and depends on the amount financed, the term and applicable fees.</p>
+<div class="nb-out"><p class="nb-out-k">Or pay outright</p><p class="nb-out-p"><span class="nb-was" data-nb-was>Quoted value <s>$4,200</s></span><b data-nb-out>$3,600</b></p></div>
 </div>
 <p class="wh-terms">Payment plan to approved applicants only; fees, terms, minimum amounts and conditions apply. Payment plan provided by Once Credit Pty Limited ABN 99 112 319 632, Australian Credit Licence No. 386194. Once Credit Pty Limited is a member of humm group.</p>
 </div>
@@ -4746,55 +4735,60 @@ body.dopen .drawer{transition:transform .5s var(--e-out),visibility 0s 0s}
     var financed = halfUp(listC / (1 - spec.merchant_service_fee_pct / 100));
     var total = financed + est;
     var fortnights = months / 12 * (fees.fortnights_per_year || 26);
-    var fn = Math.ceil(total / fortnights / 100);
-    var ok = financed <= cap && listC >= toCents(fees.interest_free.min_purchase);
-    return {months: months, ok: ok, cap: spec.max_financed, fortnight: fn,
+    return {ok: financed <= cap && listC >= toCents(fees.interest_free.min_purchase), cap: spec.max_financed,
+            fortnight: Math.ceil(total / fortnights / 100),
             payable: total + toCents(fees.account_keeping_fee.amount) * months};
   }
 
-  var radios = [].slice.call(box.querySelectorAll('input[name="nb-sys"]'));
-  var customRow = box.querySelector('[data-nb-customrow]'), custom = box.querySelector('[data-nb-custom]');
-  var colour = box.querySelector('[data-nb-colour]'), tap = box.querySelector('[data-nb-tap]'), tapRow = box.querySelector('[data-nb-taprow]');
-  var extra = box.querySelector('[data-nb-extra]');
-  var totalEl = box.querySelector('[data-nb-total]'), termsEl = box.querySelector('[data-nb-terms]');
-  var six = box.querySelector('[data-nb-six]'), bottle = box.querySelector('[data-nb-bottle]'), dayEl = box.querySelector('[data-nb-day]');
-  var was = box.querySelector('[data-nb-was]'), outright = box.querySelector('[data-nb-outright]');
+  var sel = box.querySelector('[data-nb-sel]');
+  var custRow = box.querySelector('[data-nb-custrow]'), cust = box.querySelector('[data-nb-custom]');
+  var colour = box.querySelector('[data-nb-colour]'), tap = box.querySelector('[data-nb-tap]');
+  var terms = [].slice.call(box.querySelectorAll('.nb-term'));
+  var weekEl = box.querySelector('[data-nb-week]'), fortEl = box.querySelector('[data-nb-fort]');
+  var payEl = box.querySelector('[data-nb-pay]'), sixEl = box.querySelector('[data-nb-six]');
+  var was = box.querySelector('[data-nb-was]'), outEl = box.querySelector('[data-nb-out]');
+  var months = 24;
 
+  function on(b){ return b.getAttribute('aria-pressed') === 'true'; }
   function digits(el){ var v = (el.value || '').replace(/[^0-9]/g, ''); if (v !== el.value) el.value = v; return v ? parseInt(v, 10) : 0; }
 
   function paint(){
-    var r = radios.filter(function(x){ return x.checked; })[0] || radios[0];
-    var key = r.getAttribute('data-key'), ro = r.hasAttribute('data-ro');
-    customRow.hidden = key !== 'custom';
+    var o = sel.options[sel.selectedIndex];
+    var key = o.getAttribute('data-key'), ro = o.hasAttribute('data-ro');
+    custRow.hidden = key !== 'custom';
+    box.classList.toggle('nb-custom-on', key === 'custom');
     tap.disabled = !ro;
-    if (!ro) tap.checked = false;
-    tapRow.classList.toggle('is-off', !ro);
-    var base = key === 'custom' ? digits(custom) : parseInt(r.value, 10);
-    var add = (colour.checked ? 150 : 0) + (tap.checked ? 150 : 0) + digits(extra);
+    if (!ro) tap.setAttribute('aria-pressed', 'false');
+    var base = key === 'custom' ? digits(cust) : parseInt(o.value, 10);
+    var add = (on(colour) ? 150 : 0) + (on(tap) ? 150 : 0);
     var price = base + add;
-    totalEl.textContent = whole(price);
-    outright.textContent = whole(price);
+    outEl.textContent = price > 0 ? whole(price) : '$0';
     was.hidden = !(key === 'side' && add === 0);
-    var html = '', best = null;
-    [12, 18, 24].forEach(function(m){
-      var t = term(price, m);
-      if (!t || price <= 0){ html += '<li class="is-off"><p class="nb-t-m">' + m + ' months</p><p class="nb-t-f">Type a price above</p></li>'; return; }
-      if (!t.ok){ html += '<li class="is-off"><p class="nb-t-m">' + m + ' months</p><p class="nb-t-f">Not available above ' + whole(t.cap) + ' financed</p></li>'; return; }
-      var wk = t.fortnight * 50, day = Math.round(t.fortnight * 100 / 14);
-      if (best === null || day < best) best = day;
-      html += '<li><p class="nb-t-m">' + m + ' months</p><p class="nb-t-w"><b>' + dollars(wk) + '</b> a week</p><p class="nb-t-f">' + whole(t.fortnight) + ' a fortnight</p><p class="nb-t-d">About ' + money(day) + ' a day</p><p class="nb-t-t">Total payable ' + money(t.payable) + '</p></li>';
-    });
-    termsEl.innerHTML = html;
-    var s6 = term(price, 6);
-    six.hidden = !(s6 && !s6.ok && price > 0);
-    if (s6) six.textContent = '6 months is not available above ' + whole(s6.cap) + ' financed.';
-    bottle.hidden = !(best !== null && best < 600);
-    if (best !== null) dayEl.textContent = money(best);
+    terms.forEach(function(b){ b.setAttribute('aria-pressed', String(+b.getAttribute('data-m') === months)); });
+    var t = price > 0 ? term(price, months) : null;
+    weekEl.parentNode.classList.toggle('nb-na', !(t && t.ok));
+    if (!t){
+      weekEl.textContent = '$0';
+      fortEl.textContent = 'Type the price you quoted above.';
+      payEl.textContent = '';
+    } else if (!t.ok){
+      weekEl.textContent = 'Not available';
+      fortEl.textContent = months + ' months is not available above ' + whole(t.cap) + ' financed. Try another term.';
+      payEl.textContent = '';
+    } else {
+      var day = Math.round(t.fortnight * 100 / 14);
+      weekEl.textContent = dollars(t.fortnight * 50);
+      fortEl.textContent = 'That’s ' + whole(t.fortnight) + ' a fortnight over ' + months + ' months. About ' + money(day) + ' a day' + (day < 600 ? ', around the price of a bottle of water.' : '.');
+      payEl.textContent = 'Total payable ' + money(t.payable) + ' over ' + months + ' months.';
+    }
+    var s6 = price > 0 ? term(price, 6) : null;
+    sixEl.textContent = s6 && !s6.ok ? '6 months is not available above ' + whole(s6.cap) + ' financed.' : '';
   }
 
-  radios.forEach(function(x){ x.addEventListener('change', function(){ paint(); if (x.getAttribute('data-key') === 'custom' && custom) custom.focus({preventScroll: true}); }); });
-  [custom, extra].forEach(function(el){ el.addEventListener('input', paint); });
-  [colour, tap].forEach(function(el){ el.addEventListener('change', paint); });
+  sel.addEventListener('change', function(){ paint(); if (!custRow.hidden) cust.focus({preventScroll: true}); });
+  cust.addEventListener('input', paint);
+  [colour, tap].forEach(function(b){ b.addEventListener('click', function(){ if (b.disabled) return; b.setAttribute('aria-pressed', String(!on(b))); paint(); }); });
+  terms.forEach(function(b){ b.addEventListener('click', function(){ months = +b.getAttribute('data-m'); paint(); }); });
   paint();
 })();
 </script>
