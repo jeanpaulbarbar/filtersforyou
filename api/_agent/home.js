@@ -1,6 +1,6 @@
 module.exports = String.raw`# Filters For You, whole house water filters for your Sydney home
 
-> Sydney's most premium whole house water filtration system, supplied, installed and serviced by Filters For You, run by Jean-Paul Barbar, NSW licensed plumber 461511C. One system at your mains for every tap and every shower, and reverse osmosis under the kitchen sink for the water you drink. From $39 a week.
+> Filters For You supplies, installs and services premium whole house water filtration systems in Sydney. Jean-Paul Barbar, NSW licensed plumber 461511C, runs the local team. The Pure Home Reserve filters water at the mains for every tap and shower. Get an installed price for your home in writing.
 
 This is the Markdown version of https://filtersforyou.com.au/. Call 0430 546 749 or email info@filtersforyou.com.au.
 
@@ -8,15 +8,22 @@ This is the Markdown version of https://filtersforyou.com.au/. Call 0430 546 749
 
 ## Pure Home Reserve, whole house filtration at your mains
 
-Whole house filtration is one system fitted at your water main, where water enters your home, so every tap, shower, bath, laundry and appliance runs filtered water. The Pure Home Reserve is Sydney's most premium whole house filtration system: nine stages, down to 0.22 micron, inside a stainless steel cabinet.
+Water flows through three cartridges inside the Pure Home Reserve. The nine stages of filtration are counted as follows.
+
+1. Stages 1 to 3. The grooved sediment cartridge catches grit, rust and fine silt through 5, 2.5 and 1 micron layers.
+2. Stage 4. A 0.5 micron coconut carbon block helps reduce chlorine, chloramine, taste and odour.
+3. Stages 5 to 9. The Hydro-Flow cartridge combines three layers of fabric with two carbon cores. The inner fabric has a nominal particle rating of 0.22 micron. Results depend on water quality and flow.
+
+[See all nine stages](https://filtersforyou.com.au/#inside) · [Reserve specification sheet (PDF)](https://filtersforyou.com.au/guides/reserve.pdf) · [Compare whole house filters](https://filtersforyou.com.au/#difference)
 
 | What you get | The figure |
 | --- | --- |
 | Stages | 9 |
-| Cartridges | 3 x 20 inch |
-| Finest filter | 0.22 micron |
+| Cartridges | 3 cartridges, each 20 × 4.5 inches |
+| Finest particle rating | 0.22 micron, nominal |
 | Carbon filter | 0.5 micron coconut carbon |
-| Cabinet | Stainless steel, 40 kg, in 22 colours |
+| Cabinet | Enclosed stainless steel cabinet with 2.5 mm panels, two anti-vandal locks and 22 colours |
+| Housing seals | Two O-rings on each housing |
 | Warranty | 10 year manufacturer warranty. Lifetime warranty while you stay on Filtered for Life |
 
 - It helps reduce chlorine, chloramine, taste and odour, sediment, microplastics, PFAS and VOCs. The good minerals, calcium and magnesium, stay in your water.
@@ -103,11 +110,11 @@ Spread the cost with humm. Up to 24 months interest free, on 12, 18 or 24 month 
 
 ### What is whole house filtration?
 
-One system fitted at your water main, where water enters your home, so every tap, shower, bath, laundry and appliance runs filtered water. The Pure Home Reserve does it in nine stages, down to 0.22 micron, inside a stainless steel cabinet.
+One system fitted at your water main, where water enters your home, so every tap, shower, bath, laundry and appliance runs filtered water. The Pure Home Reserve uses nine stages in three cartridges. Its finest particle rating is a nominal 0.22 micron.
 
 ### Who installs premium whole house filtration in Sydney?
 
-Filters For You, a Sydney water filtration business run by Jean-Paul Barbar, NSW licensed plumber 461511C. We supply, install and service the Pure Home Reserve across Sydney, and every home is quoted first, in writing.
+Filters For You provides whole house water filter installation and servicing across Sydney. Jean-Paul Barbar, NSW licensed plumber 461511C, runs our local team. We quote your Pure Home Reserve in writing before we start.
 
 ### How much does whole house filtration cost?
 
@@ -141,7 +148,8 @@ Sydney tap water is treated to meet the Australian Drinking Water Guidelines, so
 
 - Call 0430 546 749.
 - Email info@filtersforyou.com.au.
-- Ask for a quote online: https://filtersforyou.com.au/contact
+- [Get an installed price for the Pure Home Reserve or Deluxe package](https://filtersforyou.com.au/#claim)
+- [Contact Filters For You](https://filtersforyou.com.au/contact)
 
 Tell us your suburb or postcode and the system you are thinking about. A guess is fine. A person replies, usually the same day.
 
