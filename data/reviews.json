@@ -1,9 +1,15 @@
 {
   "source": "Google Business Profile",
   "profile_url": "https://search.google.com/local/reviews?placeid=ChIJETR1IheGoY4R18q6hxA3eCs",
-  "count": 42,
+  "count": 43,
   "rating": 5.0,
   "newest": [
+    {
+      "name": "Rimon S.",
+      "stars": 5,
+      "date": "2026-12-18",
+      "text": "I had the premium whole home system plus a 7 stage reverse osmosis filter in the kitchen installed yesterday. One of the best decisions we ever made. The water immediately smelled and tasted so much better. Jean-Paul was amazing to deal with and his enthusiasm and belief in his work showed through the amount of time he took to explain everything.\n\nThe only disappointment was not getting it installed sooner."
+    },
     {
       "name": "sajish R.",
       "stars": 5,
@@ -69,12 +75,6 @@
       "stars": 5,
       "date": "2026-09-02",
       "text": "Exceptional quality of work and product"
-    },
-    {
-      "name": "Clare Y.",
-      "stars": 5,
-      "date": "2026-09-02",
-      "text": "Very professional and knowledgeable - went above and beyond to ensure we were happy with the service. Highly recommend Jean Paul & Kayla if you’re looking for water filters tailored to your home and needs"
     }
   ]
 }
