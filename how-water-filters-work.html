@@ -180,6 +180,13 @@ body.mopen .hdr{transform:none}
 .hdr .ph{display:none;font-weight:600;font-size:17px;align-items:center;min-height:44px;text-decoration:none;color:inherit}
 @media (min-width:760px){.hdr .ph{display:inline-flex}}
 @media (max-width:759px){.hdr .btn{display:none}}
+.hdr .ph-i{display:none}
+@media (max-width:759px){.hdr .ph{display:inline-grid;place-items:center;width:48px;height:48px;min-height:0;border-radius:50%;background:rgba(255,255,255,.14);box-shadow:inset 0 0 0 1px rgba(255,255,255,.28);transition:background .3s ease-in-out,box-shadow .3s ease-in-out,color .3s ease-in-out}
+.hdr .ph span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.hdr .ph-i{display:block;width:21px;height:21px}
+.hdr .ph:focus-visible{outline:2px solid var(--yellow);outline-offset:3px}
+.hdr.solid .ph{background:var(--mist)}
+body.mopen .hdr .ph{background:var(--mist);box-shadow:none}}
 .hdr .btn-sm{min-height:54px;font-size:16.5px;padding:0 24px 0 8px}
 .hdr .btn-sm i{width:38px;height:38px;flex:0 0 38px}
 .hdr .burger{display:inline-grid;place-items:center;width:48px;height:48px;border-radius:50%;
@@ -555,7 +562,7 @@ main:has(> .pgtop){padding-top:0}
 </span>
 </nav>
 <div class="r">
-<a class="ph ul" href="tel:0430546749">0430 546 749</a>
+<a class="ph ul" href="tel:0430546749"><svg class="ph-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5h3l1.5 4-2 1.3a11.5 11.5 0 0 0 6.1 6.1l1.3-2 4 1.5v3a2 2 0 0 1-2 2A15.9 15.9 0 0 1 4.6 5.5a2 2 0 0 1 2-2Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></svg><span>0430 546 749</span></a>
 <button class="btn btn-sm js-open" data-sys="" type="button"><i><svg aria-hidden="true" fill="none" viewbox="0 0 16 16"><path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path></svg></i>Book now</button>
 <button aria-controls="msheet" aria-expanded="false" aria-label="Open menu" class="burger" id="burger" type="button"><span aria-hidden="true" class="bars"><span></span><span></span><span></span></span></button>
 </div>
