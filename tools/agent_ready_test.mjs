@@ -243,7 +243,7 @@ if (base) {
     assert.doesNotMatch(r.headers.get('content-type') || '', /markdown/);
   });
 
-  for (const path of ['/about', '/summer-offer', '/reverse-osmosis-water-filter-sydney', '/llms.txt', '/sitemap.xml', '/robots.txt']) {
+  for (const path of ['/about', '/service-plans', '/reverse-osmosis-water-filter-sydney', '/llms.txt', '/sitemap.xml', '/robots.txt']) {
     await test(`Existing ${path} is untouched for an agent asking for Markdown`, async () => {
       const r = await get(path, 'text/markdown, text/html, */*');
       await r.text();

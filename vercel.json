@@ -50,6 +50,16 @@
       "statusCode": 301
     },
     {
+      "source": "/summer-offer",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/summer-offer.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
       "source": "/pure-home",
       "destination": "/pure-home-water-filter-sydney",
       "statusCode": 301
