@@ -1,9 +1,15 @@
 {
   "source": "Google Business Profile",
   "profile_url": "https://search.google.com/local/reviews?placeid=ChIJETR1IheGoY4R18q6hxA3eCs",
-  "count": 44,
+  "count": 45,
   "rating": 5.0,
   "newest": [
+    {
+      "name": "Michael. S.",
+      "stars": 5,
+      "date": "2026-12-22",
+      "text": "Huge thanks to Jean-Paul and his partner at Filters For You! Super happy with the filtration system they installed. Everything was smooth, professional, and easy from start to finish. Would definitely recommend them. Thank you!"
+    },
     {
       "name": "Rimon S.",
       "stars": 5,
@@ -69,12 +75,6 @@
       "stars": 5,
       "date": "2026-10-09",
       "text": "Such a great team. JP and Kayla are fantastic. Would highly recommend"
-    },
-    {
-      "name": "sudhish M.",
-      "stars": 5,
-      "date": "2026-09-02",
-      "text": "Exceptional quality of work and product"
     }
   ]
 }
