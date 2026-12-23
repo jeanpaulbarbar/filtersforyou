@@ -1,9 +1,15 @@
 {
   "source": "Google Business Profile",
   "profile_url": "https://search.google.com/local/reviews?placeid=ChIJETR1IheGoY4R18q6hxA3eCs",
-  "count": 45,
+  "count": 46,
   "rating": 5.0,
   "newest": [
+    {
+      "name": "Trifffo",
+      "stars": 5,
+      "date": "2026-12-23",
+      "text": "We couldn’t be happier with the service from Filters For You! Kayla and John-Paul are truly a dream team. From start to finish, they were punctual, super organised, and completely professional.\nThey recently installed both our whole-house filtration system and an under-sink alkaline water system, and the quality of their workmanship is second to none. They worked so neatly, kept everything spotless, and left our home looking great.\nOn top of the outstanding installation, the whole setup represents fantastic value for money. If you're looking for clean, great-tasting water and a team you can rely on, I cannot recommend Kayla, John-Paul, and Filters For You highly enough!!"
+    },
     {
       "name": "Michael. S.",
       "stars": 5,
@@ -69,12 +75,6 @@
       "stars": 5,
       "date": "2026-10-26",
       "text": "Great service and quick and easy install. My Water tastes great now!!"
-    },
-    {
-      "name": "Justin M.",
-      "stars": 5,
-      "date": "2026-10-09",
-      "text": "Such a great team. JP and Kayla are fantastic. Would highly recommend"
     }
   ]
 }
